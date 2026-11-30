@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T10:47:45.045478+09:00",
-  "generated_at_display": "2026-11-29 10:47 KST",
+  "generated_at": "2026-11-30T11:20:30.617205+09:00",
+  "generated_at_display": "2026-11-30 11:20 KST",
   "regions": [
     {
       "key": "ALL",
@@ -70,26 +70,26 @@
       },
       "headlines": [
         {
-          "title": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용",
+          "title": "이렇게 재밌는 거 왜 아무도 안 알려줌?",
+          "source": "대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUmh0NTJPYVRPbnV6QnFxV1dLYi1XS1N3Nkd6Rm5uWnlNQ21VM3BEaDQ2T2hJYWM1ZWxRazVGMGM4Wm84eWNPZVlGSm83VG9EX2NQc1ZvV0F4SzFGSEhEanN5UmtSdlBWRFhMTkFIR0tlVmlVcXdWa011azJNMmNKQWV2aUZRMms5WUE?oc=5",
+          "summary": "이렇게 재밌는 거 왜 아무도 안 알려줌? - 영상 | 멀티미디어&nbsp;&nbsp;대한민국 정책브리핑",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "[인사] 한국신문협회",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QVjdjaGxWU3ZZT1hBblpKZXNTcm0wbzdqYWxFYmhCLThnY21mRl9LYjNYNlE5czNKMUthMlk4UVgtWDBvZDRLRDNWQ3BueUIyeFBuYWJuS2ZEVjDSAWBBVV95cUxObnhnb0ZzanQ1Z1VtQkRrMFpkTGtqNmhpT2FBZ191am9jWklud3lURWRjclJBQWVFUkU4SE5GU1VaS3REZEZzV2xmRG9YVzZsUXlwU1NIcFZLamV5dHNobTM?oc=5",
-          "summary": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용&nbsp;&nbsp;연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Xa001X092UDgyaG1WcmR5aDByT0ZsdlBmQXU2OGhVdmYzT1JDUjl5akZqbHZ3ajYzOElfZm5ITFY4UlNTU1NBd3FnUEdvTHJMZnRFNm1heFVKdHFFaG1xMtIBYEFVX3lxTE9Xa001X092UDgyaG1WcmR5aDByT0ZsdlBmQXU2OGhVdmYzT1JDUjl5akZqbHZ3ajYzOElfZm5ITFY4UlNTU1NBd3FnUEdvTHJMZnRFNm1heFVKdHFFaG1xMg?oc=5",
+          "summary": "[인사] 한국신문협회&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "한국숲인성교육개발원 숲해설가들, 감사장 받아",
-          "source": "충청뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KWkZTVWVRdFhPNllGUHE3WE5BYktYZ0FGZUVTX3VmUjlFZjJCN0hpc3BfeWJEOEFDQTJGY3hLTzVNRUFFeDBtV0tXZFRpZWRIcTdrNHlNMnczRHFHTHN6UGhzWXdwSHdFRy1VTg?oc=5",
-          "summary": "한국숲인성교육개발원 숲해설가들, 감사장 받아&nbsp;&nbsp;충청뉴스",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "\"한국 취업이 너무 어렵고\"...일본 일자리 찾는 청년들 [자막뉴스]",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlNGdKZ3dXRFlBMVdDbjlfWXA5bk9OaWRzZGVreUNDRDBGZEhLeWdyUHRnQjhmNnBHckxxM0NyTERibG05TW9LMzFSaXcwOE40SldfOHJsN1RlNUJ2VEE?oc=5",
-          "summary": "\"한국 취업이 너무 어렵고\"...일본 일자리 찾는 청년들 [자막뉴스]&nbsp;&nbsp;YTN",
+          "title": "[인사] 한국농촌경제연구원",
+          "source": "연합뉴스 한민족센터",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fcDVKSzdVMENMU3lPUGMtajBfMmVLOERCTUxrbFZkX3FzX0hRTzRPd0t1aWhDQXFCNmlodm02WlY4S21jMTB4U21yRWRYQmcyam1ub1d1alVJQ1NqdTJiakdmV3VGeHVLcFUyY3FyRzQ4WllZ?oc=5",
+          "summary": "[인사] 한국농촌경제연구원&nbsp;&nbsp;연합뉴스 한민족센터",
           "lang": "ko",
           "translated": false
         }
@@ -172,8 +172,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 200.74,
-        "change_pct": -0.43,
+        "current_rate": 201.02,
+        "change_pct": -0.29,
         "history_labels": [
           "12월",
           "1월",
@@ -200,32 +200,32 @@
           204.74,
           201.48,
           200.87,
-          200.74
+          201.02
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "\"12월 초 북중정상회담 가능성…단둥 철로 주변 가림막 등장\"",
+          "title": "\"자해 행위\" 미 언론도 강력 비판...중국도 보복 예고 [자막뉴스]",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iN2EyME9zaWhwamR4TGtMenZRUjdieThPMjN2QlJWMlliX25EQkF0NE9MWFdjZTJpVGd5Z1dOMThLVTI1R2RvTFZadGR0a0hxQ1U5d2pCOG9qbW9BVnpxQWl2SQ?oc=5",
+          "summary": "\"자해 행위\" 미 언론도 강력 비판...중국도 보복 예고 [자막뉴스]&nbsp;&nbsp;YTN",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "北 \"김정은, 시진핑 초청에 의해 곧 중국 방문\"",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yb19UM2VjZnY1Mm5XR1dscmp3amRHb0tGQ3ZZeWVRTmRTSGktaURYMkZzRlZNMFpNM0t3SW9jR3ZIR0JFaWc3QWo4STlWeU9oRDkxMmF3RklZZGRzUXhWNw?oc=5",
-          "summary": "\"12월 초 북중정상회담 가능성…단둥 철로 주변 가림막 등장\"&nbsp;&nbsp;연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQTURKRUhMRkJ0M193dlNHRndmemZNWVZuMUgzbWlkWjBwdTJfNkRVazkzamNacVlQczM1QnlLVU1kdUxvVkI5QzR4dVZMc0doTHMzWWdfTmpPWnPSAWBBVV95cUxOQ3ZxdDJXR01hM3ZacXJZdUxkUWhEUnhkY1p6c0lWNVhiWXp0TTdtbzU3R3dWQVF4MXZwYUN6VHBsRXRwTWlvcWJJcUE3NG90QmY0bVhKaFFNTzVWeThYZ2c?oc=5",
+          "summary": "北 \"김정은, 시진핑 초청에 의해 곧 중국 방문\"&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "장기화 하는 中·日 갈등…내년 정치 일정 등 변곡점",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiVlZZTWthSXhTMC1WdmJYaFFSSG9PdEV0RmNNR3dLSGh0cWt6TzM1VUl5OWJpNWZYZTdSNmFWeXMyZm96TmFsWXZlYWVtcUVmZ2c5ZkN4QlZMMk9DbnUwS1hZMzRuM1h4aFhKaFlB0gFuQVVfeXFMUGJWVllNa2FJeFMwLVZ2YlhoUVJIb090RXRGY01Hd0tIaHRxa3pPMzVVSXk5Ymk1ZlhlN1I2YVZ5czJmb3pOYWxZdmVhZW1xRWZnZzlmQ3hCVkwyT0NudTBLWFkzNG4zWHhoWEpoWUE?oc=5",
-          "summary": "장기화 하는 中·日 갈등…내년 정치 일정 등 변곡점 - 머니투데이&nbsp;&nbsp;머니투데이",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9od2JLZGdLMElaLTFvR3l3VjJwX0xNMW1jMURqNjhDaTY2WHNUcFZCMFZfSGxXSW1kRk85UUs5a3g2SC1ldm1nTW1TZXl1enotaU5Dcnp0bnNoakFzSmh5Y0FhYUJ2dw?oc=5",
-          "summary": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?&nbsp;&nbsp;KBS 뉴스",
+          "title": "[속보] 北 \"김정은, 시진핑 초청으로 곧 중국 방문\"",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UZzJIVnNhc3ZIeEJIRllLekZJNzZNSDE1a05fUWVCdkFVcFk5Rlh2clJObmVzTWl5bEo0QzFZX0xFVnA1cWpBdmJLTXFXRGNwRFB1QnpxTE1tLV81Rnc1a2VBLUpaMkU?oc=5",
+          "summary": "[속보] 北 \"김정은, 시진핑 초청으로 곧 중국 방문\"&nbsp;&nbsp;연합뉴스TV",
           "lang": "ko",
           "translated": false
         }
@@ -235,10 +235,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국…",
-          "desc": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국 신규 역전&nbsp;&nbsp;다나와 자동차",
-          "source": "다나와 자동차",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2T1ZxUnktb2tXYVRPTUdWS01fQ0JwWXl2T0lidXk4T0VGY0E0OTNiVEtOa2xnaFh1M3ZvMnpmLXZUNW1ERGhrWWhxWXFQTTNZTjJ4SXZibl94N0ZNTkRLRzlkLVNBUW1PTnZYdjFNNnc4QQ?oc=5",
+          "title": "BYD 성공에 자신감…지커·샤오펑·체리까지 [중국車 공습 ① 현대차·기아 안방 노린…",
+          "desc": "BYD 성공에 자신감…지커·샤오펑·체리까지 [중국車 공습 ① 현대차·기아 안방 노린다]&nbsp;&nbsp;한국금융신문",
+          "source": "한국금융신문",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FMi1WSnl0MzBjRUE4WkxBZ2RUc2V6LS1FbEJURjgwQmNhalk4NUZRMWlQdmdhSEJiUlhFaWZxQllmVkJ0T3hsR1p6VVJaSXltLWR4WW1mbXpVcFYzUmRzbTFJX21QWHoyei1GVGVMSVZ1WXpOS1kyOV92Y2c?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -307,8 +307,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1333.9,
-        "change_pct": -0.72,
+        "current_rate": 1337.36,
+        "change_pct": -0.46,
         "history_labels": [
           "12월",
           "1월",
@@ -335,32 +335,32 @@
           1377.11,
           1350.5,
           1337.98,
-          1333.9
+          1337.36
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "[특파원시선] '날씨세'와 이상기후 사이",
+          "title": "트럼프, '좌파 총리 실각' 스페인 총선 결과에 \"훌륭한 뉴스\"",
           "source": "연합뉴스 한민족센터",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMmZGaTRNVmZsNWxySkFZQnU3VjRMVS1YcDI1SjlJQ0V0dmppcFZ3T3dGZmlEam5lOEF4Xy12d2hVbUFIeWJiMHBQcUxGb2JTbEQ1c20xdkk4UTFyUzJpNmNIeTBhb05oTHFLZkdhYjROTElS?oc=5",
-          "summary": "[특파원시선] '날씨세'와 이상기후 사이&nbsp;&nbsp;연합뉴스 한민족센터",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wQTJZbGVTbEo0Vm5MOXBLbVpDeFdMOTdsa0NYemhsZFI1WGYwOS14TnYwRDZodkU3c3g3MC15emNUTkdUTGJYNUh4N0E4cFlEVDVQTUZyVmFVWUNsaTYwOXFBQTh1WDQ3YVRxU3d6MElUdXp6?oc=5",
+          "summary": "트럼프, '좌파 총리 실각' 스페인 총선 결과에 \"훌륭한 뉴스\"&nbsp;&nbsp;연합뉴스 한민족센터",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "美 LA 인근 해상 규모 5.0 지진…착륙하던 비행기 재이륙 소동(종합)",
+          "title": "첨단기술 바탕 '사람·신뢰'로…미국 남부 스마트시티의 진화",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nbDJEN2tfa2NJck1waDlTWjZTS3Axc0dvYm1pVW9OMVFpRXV3NUFocW11WHBJekxDU1BGT0UwekpTR0dFQVZ0MEJwTjRSaWg2elJEcUhkdHBvSEXSAWBBVV95cUxOYkJTRG9FVWlXWjFiN3VDby1lS2VkRENrR29MTVhMaHdWQ3ZVVTFZZExJVU5mX1B5UXpNN0QtNTF6OFZxcVl5TFFIV3BLcXlLaHdBVHN2bng0Qmk2VGxOckY?oc=5",
-          "summary": "美 LA 인근 해상 규모 5.0 지진…착륙하던 비행기 재이륙 소동(종합)&nbsp;&nbsp;연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xWFlhQTd2MjUyY2tmZjhpcjdUei1wdlQ2SFozdHdaOGdWUEpOcEUyRWNhMktzdXNWa0lxTHpDRXlFcWZ0OUUycHl4OXJ3SVV6aUZVSHRxWWsxLTZmM005NtIBYEFVX3lxTE5xWFlhQTd2MjUyY2tmZjhpcjdUei1wdlQ2SFozdHdaOGdWUEpOcEUyRWNhMktzdXNWa0lxTHpDRXlFcWZ0OUUycHl4OXJ3SVV6aUZVSHRxWWsxLTZmM005Ng?oc=5",
+          "summary": "첨단기술 바탕 '사람·신뢰'로…미국 남부 스마트시티의 진화&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "미국이 막은 엔비디아 '블랙웰'...결국 중국에서 발견 [자막뉴스]",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5seklmRjI5YS1KQk00dV93aGpsYUc2UV9wZEJydHBhekxaU3o1S2psM2lsR1MtWVUtdWVMb05MYlViSHlUcVZuckFkTER5eUJvY0lOVFJSRjVObThROHc?oc=5",
-          "summary": "미국이 막은 엔비디아 '블랙웰'...결국 중국에서 발견 [자막뉴스]&nbsp;&nbsp;YTN",
+          "title": "“미국 국립공원 예약, 시간 여유 많은 부유층 더 유리”",
+          "source": "월간산",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrcFVnNzkzZExuMy04bGZabkhxR1BtNGQ3RC1jQk5iaVFvZ1pIcFhLdkdlTnVqS1MtVDdsbG1ldHJLRUJUZlJqS05oWmlJMHJIQXZyaHJYTmNfTGNYbnM1ZTB2X0dlQWfSAWpBVV95cUxON2NqR01YM08xTkprSkNIaHFEcmVEZkJKa3pHZGdhT2NjcnowRXBtN2FVUGtGaEFVWWZ1djN2UEpnbDZrLXc0UzJtNDNkQW01eVZwWWJyNGNGS1dmanRtdl8xMWRMMzlPOS13?oc=5",
+          "summary": "“미국 국립공원 예약, 시간 여유 많은 부유층 더 유리”&nbsp;&nbsp;월간산",
           "lang": "ko",
           "translated": false
         }
@@ -382,22 +382,22 @@
           "category": "HR & LABOR",
           "tag": "노동법·인력",
           "tag_class": "bg-indigo-100 text-indigo-700",
-          "title": "Minimum Wages in China: A Complete Guide",
-          "desc": "Minimum Wages in China: A Complete Guide&nbsp;&nbsp;China Briefing",
-          "source": "China Briefing",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPaDVQb2NYUkFYeUZ1aUhCOEFtOG9YUVB3R1IwUFMySWEzenNXalhVOHVrbUpVN0JtVXZiQXpEMHhWVzV0VHVCRHFhUnRwWFkzY0ZXMU1fVkhTN3Btb0lubFZraDFJVGs?oc=5",
+          "title": "If AI Takes the Jobs, Who Will Pay the Taxes?",
+          "desc": "If AI Takes the Jobs, Who Will Pay the Taxes?&nbsp;&nbsp;RAND",
+          "source": "RAND",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GUG4tUnVpYksyNDVBYk5nb3Z4eXM5X2ppYXpEbU4xMTV3amNSN2FyenNNUGM5VjlTbkpoUFhERHNXd3RTMUhHSWNjZDdCNVpWQWVvcENFbTdrM3JjLWtmeGVyZ3NRc1U?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Minimum Wages in China: A Complete Guide"
+          "original_title": "If AI Takes the Jobs, Who Will Pay the Taxes?"
         },
         {
           "category": "ECONOMY",
           "tag": "경기·금리",
           "tag_class": "bg-emerald-100 text-emerald-700",
-          "title": "11월 23~27일 한국·미국 증시 주요 일정｜미국 PCE·한국 금통위·델 AI 서…",
-          "desc": "11월 23~27일 한국·미국 증시 주요 일정｜미국 PCE·한국 금통위·델 AI 서버 실적까지&nbsp;&nbsp;네이버 프리…",
-          "source": "네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YVmxmakRDNGxHVmYzY21rVEJtaFRaREc5bnZHT3NPQ0dndHExUzlmME5ZX0lQQ2g1ZmV0UDY1V3Y0NHY2VHY5NVVSSHp2SkVXT0JacHRVN29TMkNiY1NBcG9XODMzbHNWZWJCb3BTZUt0TU1Ray0teGJqRl91QQ?oc=5",
+          "title": "증시는 폭락했는데, 연준은 금리 올린다?[11/23~27 투자캘린더]｜Global…",
+          "desc": "증시는 폭락했는데, 연준은 금리 올린다?[11/23~27 투자캘린더]｜Global Money Club&nbsp;&nbsp;중앙…",
+          "source": "중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Yem1nQU4tOTdtLTk2dGxSdjRSSnMtcWdqSmdiZnhubFBtaGxuMkhWVjU5SkYzTWxweTl5QWhKUWYzV2tYOVhSemNIb0FaQ1AwRGdZY2o2YzVqbTg?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -438,8 +438,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 944.0,
-        "change_pct": -0.08,
+        "current_rate": 937.32,
+        "change_pct": -0.71,
         "history_labels": [
           "12월",
           "1월",
@@ -466,32 +466,32 @@
           990.76,
           952.01,
           955.94,
-          944.0
+          937.32
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "“절망에 빠진 이들 노려“…캐나다 ’독극물 판매상’에 25년 구형",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tWkNWVmJFY3B4ZnREZnJTZ2pPaGUtaEdtYkRNVkRUbGFITGhhQ2trc2NSbFFXUUZoaDhsa0VWc3VjUmROM2p0bUR0cVNWWDdJbEtwRXVKbGNPTW41czVXVUpQUVJYNUE?oc=5",
-          "summary": "“절망에 빠진 이들 노려“…캐나다 ’독극물 판매상’에 25년 구형&nbsp;&nbsp;연합뉴스TV",
+          "title": "캐나다, 12월 1일부터 美 접경 오지 통행 규정 강화",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObzFVNHBOczRXSkNBRlFXeWxBYVQ0WHExMk5yNFhqSGhNQmZpNWFlZEJScGJxRWlmZ3N0aExjV1BJSnBTZ0QwMGoyVGR0a1B2N3hwYThJbDJhQzR3YzdQWkNrUXZ3Mi1SY1BJWUlnWkNDV1pJMWVSQ3RTY0Rla1Z4MnRGWGlxWUhG?oc=5",
+          "summary": "캐나다, 12월 1일부터 美 접경 오지 통행 규정 강화&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "캐나다 대법원, 퀘벡주 ‘공직자 히잡 착용 금지법’ 효력 인정",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXa0NBNTBOQ2VJNF94R25wM2oxemZoQzUwNG1oYmVqUG5mWEFtVTc0N25FZzl1Q2hmZ1JITEg1UnNzbHFOWjdGQVZQSnhNQ3FPX1U0eXh1bElkUdIBX0FVX3lxTE9LeG1Lek13UTB6VEtVeFc3QkdmNHRYbDFzbk44VXNrVUxXVVNDbGVtZlFORTVyN1FPU0c1THFZVnQ4eDdkUEJkSEpXYU5SYU55TWE1VjhqekZvbVNjTTdZ?oc=5",
-          "summary": "캐나다 대법원, 퀘벡주 ‘공직자 히잡 착용 금지법’ 효력 인정&nbsp;&nbsp;경향신문",
+          "title": "캐나다 | 장보기부터 여행까지… 2027년 캐나다 최고의 신용카드는",
+          "source": "밴쿠버 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zM2k0RTkxUHRaZVJYUzlETUkxMWM4djZOMXlaUUhFM050ZUtXY2Q0SHNhQXhMUmM1SEdDU2RvREp3dmdNcUhGOS1QWjdON0JlZXVxbk52TkFidHNQTkVSRTEzSy1jbThtbjNJZWhSN2pzQlFOY28w?oc=5",
+          "summary": "캐나다 | 장보기부터 여행까지… 2027년 캐나다 최고의 신용카드는&nbsp;&nbsp;밴쿠버 중앙일보",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "김윤석·구교환 ‘폭설’, 캐나다 리메이크 확정…홍의정 감독 직접 연출",
-          "source": "스포츠동아",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtOHVqRkd5Rmd0R2QyWEZObjVwMTdYVGZURkdMd0tDODVpRnE3NW55di05YUtGemNZdWlab0kyTE9zS1pjMEpDWEhGUWt4T1ZtY2ZWMmJMYmZYZzJnQkJWTWcyX3BKaS1lUFUzUUd3?oc=5",
-          "summary": "김윤석·구교환 ‘폭설’, 캐나다 리메이크 확정…홍의정 감독 직접 연출&nbsp;&nbsp;스포츠동아",
+          "title": "‘왕따 논란’ 31기 옥순 “폐결절+악플 고소로 캐나다 취업 무산”",
+          "source": "스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkNG5sSHFRQXdESXJ4czlEVlRlNmo2aTRnNkhQd0ZHVDVjY0M3emJJRG1XZzVTcWhPY2hJbmUxOGtXZFZsLXowN2hqYlpJUmVhUDY4cExNUGhOQVdwSFHSAWNBVV95cUxNWmRRTzh6T0gyVkdLZUVkcVNYS0hnY1FkaWRxSjdzWFZicXJIT2ZWVjhPUjFMWnJ4VTdXTjdCZ0VfLVpSRUJxQ1d4WUlMMlRNMHdnMnJSWmdvQ2lmYUZrOWZvdUE?oc=5",
+          "summary": "‘왕따 논란’ 31기 옥순 “폐결절+악플 고소로 캐나다 취업 무산”&nbsp;&nbsp;스포츠경향",
           "lang": "ko",
           "translated": false
         }
@@ -501,10 +501,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "아라미드 섬유 강화재 시장 2035년 전망: 경량화와 방탄 수요가 성장 견인",
-          "desc": "아라미드 섬유 강화재 시장 2035년 전망: 경량화와 방탄 수요가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;IndexB…",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmZkMk1tdXhnd0lRWmRhVnZvMkkzWUZfYXU1aV96cmJoWUxyMGpOWWJaX3pEb1VfdDZuVHRseU9XbDdZbkZSVU5Edmdac0hMNHNXU19rYmpadW1MX1FzV3lQcW1jNzMtRW9qRmFCd2JLUWx5eG4wYlVMN1dEbkl3TExwdGFCS1hJejRWaFFLbmdGQ29qdmNyVmI5dXl3MGVLeHdkbEhBZVRienlrOXN4RHNWQ2pZdHhaXzcwd0VVOUU1OFB3OE4xbGxaaW80Ynk3Z0p2b2EtbHE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -537,13 +537,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "The cost of tariffs goes beyond the tariff its…",
-          "desc": "The cost of tariffs goes beyond the tariff itself&nbsp;&nbsp;Supply Ch…",
-          "source": "Supply Chain Management Review",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2FSXzN5S0V5VUtCeHJvYXNRVllaWHdVUUtoYnhSbWFBSEdxZ21tbWQ4azMwTXQ4X1hBeVFhNXZFWjZaeDBESTJpUmtOOU00a3VFcm8yMW5NdWFlVVEta1FjRDJrbXI0dks2ZzBYVFJqaTBBV2Nlcy1PcGpqSjNPTk5B?oc=5",
-          "lang": "en",
-          "translated": true,
-          "original_title": "The cost of tariffs goes beyond the tariff itself"
+          "title": "산업부, ‘통상법무정책’ 제12호 발간···철강 규제·희토류 공급망 심층 분석",
+          "desc": "산업부, ‘통상법무정책’ 제12호 발간···철강 규제·희토류 공급망 심층 분석&nbsp;&nbsp;서울파이낸스",
+          "source": "서울파이낸스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44U3EwX3A2ZzRoajAzM1k5MG1hVjE3U183QWdTSHF1WDhQb1lZTkVnaVJtN2xzd0JuTGpfTWFGM3NXVmNXM2k1OXN2NjJOd01SQ2tRU2JKWUJEMjE2eVZ0Wjh4WkphLUpzS0E?oc=5",
+          "lang": "ko",
+          "translated": false,
+          "original_title": ""
         }
       ]
     },
@@ -571,8 +571,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1473.29,
-        "change_pct": 0.01,
+        "current_rate": 1458.4,
+        "change_pct": -1.01,
         "history_labels": [
           "12월",
           "1월",
@@ -599,32 +599,32 @@
           1579.97,
           1531.43,
           1495.9,
-          1473.29
+          1458.4
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "테슬라, 독일 로봇 부품 설비업체 인수 추진",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkFFMWJxX0x6Q3hEQXZnUVJLa1o3Q2JiMTJRSDhiUmZMaHZyMExtTlJLdi0ycHlrSmIyODVfYTB1TWg0NnBEOFRvZU04eDduNTJkNVhBUng0bjE0Y0g2YURqX1F3TWhObkJROGhOSGlhYmltYlMzdkJHQ3o2NER6UUd5LXFoQk16?oc=5",
-          "summary": "테슬라, 독일 로봇 부품 설비업체 인수 추진&nbsp;&nbsp;글로벌이코노믹",
+          "title": "[금융가 이모저모] \"독일보단 영국\"…금융위가 내딘 '쇄신' 나침판 |",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcVkzME1CcVR1QXMzXzdaZWdNNVg3NXFVYndkNlMxRVFsODUwVXdmWHhfLVF3N3p3UnRONU1MRWlHZ1FrU0w1aVg2R0pJZW55cUFzUzZQdGgzelg4ZTdxMnQ1ZG1pNEhYaEx6T2l4dUozcGFJ?oc=5",
+          "summary": "[금융가 이모저모] \"독일보단 영국\"…금융위가 내딘 '쇄신' 나침판 |&nbsp;&nbsp;연합인포맥스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "독일 여행객, 휴가는 지키고 현지 소비 줄인다",
-          "source": "뉴스트래블",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZeFc2N1VNb3U2U0R4Z09hSkhJRlVBLWtOUU0wc0c4UnpBUkJURHFkQmlLa2NYb0xiNFZrOW5tRzNUNjlrTS1Qdm9BdHVweWZjYWhrMlNKYW0zMzVTcGw3aUptTHdudw?oc=5",
-          "summary": "독일 여행객, 휴가는 지키고 현지 소비 줄인다&nbsp;&nbsp;뉴스트래블",
+          "title": "보이텔스바흐 50년…독일은 왜 주문처럼 외우는가 [세계의 창]",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KeUVoZXdSQlNELTRjYTBWblNQOFJUYkwyVlg5RnNJaVBUSWcxS2ZRa1hienFpTFg1WVVfbjc2SjV5c2ZLRXJESEc2cEVhbW5mLWhvVVU4SG9lYjBrX3E0MTdHbl81QQ?oc=5",
+          "summary": "보이텔스바흐 50년…독일은 왜 주문처럼 외우는가 [세계의 창]&nbsp;&nbsp;한겨레",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "김민재 혼자 '최고 평점 1점' 받았다! 독일 현지 \"뒤에서 모조리 걷어내\"... 상대 진영에선 폭풍 드리블, 키미히 퇴장에도 뮌헨 무실점",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80akFuQWdTdUtkUEdwSUtTSHZiRnNtSDZRUUZHRk9kN1NnYUNvdFpsSHpjVW5mRUJ0eUcweHVWWFVQTkxGOW1qWXNCazhDNFh6N1JYNFQ1LWJMUHlUanBsSVdxSTNKTnBGc0JncEI5QdIBb0FVX3lxTE80akFuQWdTdUtkUEdwSUtTSHZiRnNtSDZRUUZHRk9kN1NnYUNvdFpsSHpjVW5mRUJ0eUcweHVWWFVQTkxGOW1qWXNCazhDNFh6N1JYNFQ1LWJMUHlUanBsSVdxSTNKTnBGc0JncEI5QQ?oc=5",
-          "summary": "김민재 혼자 '최고 평점 1점' 받았다! 독일 현지 \"뒤에서 모조리 걷어내\"... 상대 진영에선 폭풍 드리블, 키미히 퇴장에도…",
+          "title": "외교부 유럽국장, 독일 방문...한-독 정상회담 후속 조치 점검",
+          "source": "SPN 서울평양뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtd3ZQTTVRS29yQ2NxUURZT0VqNXJHdW01Uzh4RkpVaVhKN0p5MERLTncza0xUaVFsRXFNUDVrZklxUlFKMW8xRWFWNHFwZ0p0N0ZNNXloT0lYUGpfQmhweUZLQ0RkcUlLVk04?oc=5",
+          "summary": "외교부 유럽국장, 독일 방문...한-독 정상회담 후속 조치 점검&nbsp;&nbsp;SPN 서울평양뉴스",
           "lang": "ko",
           "translated": false
         }
@@ -634,10 +634,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국…",
-          "desc": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국 신규 역전&nbsp;&nbsp;다나와 자동차",
-          "source": "다나와 자동차",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2T1ZxUnktb2tXYVRPTUdWS01fQ0JwWXl2T0lidXk4T0VGY0E0OTNiVEtOa2xnaFh1M3ZvMnpmLXZUNW1ERGhrWWhxWXFQTTNZTjJ4SXZibl94N0ZNTkRLRzlkLVNBUW1PTnZYdjFNNnc4QQ?oc=5",
+          "title": "'독일 車산업 구원투수' 테슬라, 4조4000억 투입해 '사이버캡' 생산 거점 구축",
+          "desc": "'독일 車산업 구원투수' 테슬라, 4조4000억 투입해 '사이버캡' 생산 거점 구축&nbsp;&nbsp;더구루",
+          "source": "더구루",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VX2dwYVI2TFB6QW5SbmFZOUJzQWYyb0xmUWwzLUlybHVBcnI5cUtDUWVjdEZPWjFUNmhfNEtCbW5CZUlzTnhaekxXcGFGek92UDVPeHNUTEszYmd4QlE?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -658,13 +658,13 @@
           "category": "ECONOMY",
           "tag": "경기·금리",
           "tag_class": "bg-emerald-100 text-emerald-700",
-          "title": "Euro zone growth holds steady but France's dee…",
-          "desc": "Euro zone growth holds steady but France's deepening downturn clouds o…",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOEhfNVZTQlltZUg0ejVieWVmYU9HcnlPVVYzZGFiUnRLS0pTa1V1WC13RHVwWEI5MWsxNWN6Ti0wcWhhczJQN0Z5bTlnazdzd013Sm16Ulk5MnpheVJkNlI5anF5SE5Jb1ZwazJfVEVGU2pMZjNjbkNWUXR3ME1ZdTBuZHowWmRDd01sZWdNQmVSRVAwbHJSbEtPcE5FY0V0SDhoUC13UDRFRmFJLTgtOTEzbGFObElkTVkyVWsyYkdEdw?oc=5",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Euro zone growth holds steady but France's deepening downturn clouds outlook, PMI shows"
+          "title": "[오늘 주요 경제·암호화폐 일정] 韓 10월 소매판매 外",
+          "desc": "[오늘 주요 경제·암호화폐 일정] 韓 10월 소매판매 外&nbsp;&nbsp;블루밍비트",
+          "source": "블루밍비트",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCY0xvcTRYemhVQWFOLUM1dUVpR0tuNzJXNTl1Y25lTTZTVklGMDJJT0JiNDJhcUVwWW5LbXZZZjRmRTJWTERQci14NXFKVEZi?oc=5",
+          "lang": "ko",
+          "translated": false,
+          "original_title": ""
         },
         {
           "category": "MANAGEMENT",
@@ -703,8 +703,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 3.94,
-        "change_pct": -0.72,
+        "current_rate": 3.95,
+        "change_pct": -0.52,
         "history_labels": [
           "12월",
           "1월",
@@ -731,32 +731,32 @@
           4.38,
           4.18,
           4.1,
-          3.94
+          3.95
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
           "title": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6dS1qazFMLWpkNVdiaFg3dkdXQXBMeFVBNHhuWWVuWFRZT0xmVkNwQlVWNV9BcTRXMWRWTFBnNmdCN2FvVVZQQlRaZ0lxbFlWRkE?oc=5",
-          "summary": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최&nbsp;&nbsp;매일경제 마켓",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvSU10RXNrUTFaUG91RHFlcjdmWXl0RWpHWUI4c1k0MDdMUzhBWUxJdEFpd0xxUEFPVDFNZ3RDNkdDSi01TTBRSkh6T0RNNVpQMjV5NVA3ZER0M2hm?oc=5",
+          "summary": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최&nbsp;&nbsp;뉴스핌",
           "lang": "ko",
           "translated": false
         },
         {
           "title": "SK온, 헝가리서 발달장애인 음악축제 3년째 개최",
-          "source": "스트레이트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCemJLTDVtaGtfd3JYQ2FyV1dWZ1BYMU5HdGFOUWtLN1JPUzl2VEhMd0Z3d25sNTZwZzdNYXI4Z3FyZ1UwbkpRSTNPRURHMjBzVlRiaXczaG15QTFrY0dmN0lZYWJOUF9ueEVDaW1fWFZBVm_SAXdBVV95cUxQNEh2VnhrZmZvMlNfUmJfSndnZnZRSXF4cWY5UEdQQzhxSjkwNEVPSDF0Y2ZkRW1wckZwRkRjdDdzQXltODFEY2hxT1pJWEFXanFMQm1ScUQxTlVNWUFRT2pXOEhsbkozTWxqdVRZV21JNHV4UEc3Zw?oc=5",
-          "summary": "SK온, 헝가리서 발달장애인 음악축제 3년째 개최&nbsp;&nbsp;스트레이트뉴스",
+          "source": "테크월드",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtV0dzUmtmYnEwTlhvNm4xQWcteUpWbk9ydkpBaW5JR2hrTGNHQ2dfZ0x2SDVVR2dMN3BkVUhMRzhJSXI2VFpNV0hsTWJTenF0TXpuQkZTMzFUM2dyaUtQdWJVR3hrbW16?oc=5",
+          "summary": "SK온, 헝가리서 발달장애인 음악축제 3년째 개최&nbsp;&nbsp;테크월드",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "SK온, 헝가리서 3년째 발달장애인 음악축제 열어",
-          "source": "뉴스웍스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oZkRCQ0oyeEF5bzcxS2ZqRFlBRkVVZi1obWdfTHVzOGEyMGgzMnBoY3pCUGVrQ1Fac01lbUNmR1ZNelB6VjhiakxGRE5GVnFpNEpuMi1QOUR1M3dlUlllSDVyUkVHVDlHYzY3TVRvSdIBc0FVX3lxTE9hc191VzZJZ1g5WDdiYVNqY2ZyOFZNbVR2d21jQVpKMGZOTDlTOEl5X2lyYjdMNkdncmd4MC1QR2xhaGhMeTUtVWROVXRHbHlGcEtHSXVKX3Qwd05OR200dHgxVGVVbnJqNHpFZHd6QmhKd28?oc=5",
-          "summary": "SK온, 헝가리서 3년째 발달장애인 음악축제 열어&nbsp;&nbsp;뉴스웍스",
+          "title": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최",
+          "source": "디일렉",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yR0hCUnEwcDJsdEdoeHdKSGg2am9KUUNyb1FvTFRFSUNMeE1ycTlUYVJkMU5YcWxyMFhKSW9UYzRxMHlGcDJPc2RLZWJ6SUxDZ3NsbW5naEhJOG9oTVpfOHE5VTZxQQ?oc=5",
+          "summary": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최&nbsp;&nbsp;디일렉",
           "lang": "ko",
           "translated": false
         }
@@ -802,13 +802,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "Updates on the evolving tariff landscape for p…",
-          "desc": "Updates on the evolving tariff landscape for pharmaceutical and medica…",
-          "source": "PwC",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYl9YTmtiX3NGZ194OHZsblVEenZxN1hUYjhyZ2V3cE5pV25fY0x4bnBKNzB3WHhWUlhlNU5vSW5nd3pCS2VTblM2dlFCdWU1ZC1aQXI3UEdlTU45OThMQ3RfREduc2ZFdk1PRXpQRnhyaUp2c3RTaF83ZExBZ3Q2TjBuQ2FvQ0ZOZkgycWlQcUZiUXBaYm91NUJXRXM0UGtwMmhoSDBPOW5IQ1dUbFRTQw?oc=5",
+          "title": "US tariff uncertainty forces businesses to ret…",
+          "desc": "US tariff uncertainty forces businesses to rethink global supply chain…",
+          "source": "Air Cargo Week",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93cW9qbmp0b0JoUm9SaXhLR1dvemlLOHJVNzZGZFpzQkVGc2Z1eDl0d2dJRlZGcTZzbkVLaEkydEZHc0NMeFZpdVdRSWtVaU1zajl0SWVGMVcxMloyMDFRVWdXNENFaWY3UERNUzRPMA?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Updates on the evolving tariff landscape for pharmaceutical and medical device companies"
+          "original_title": "US tariff uncertainty forces businesses to rethink global supply chains"
         }
       ]
     },
@@ -834,8 +834,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1762.64,
-        "change_pct": 0.1,
+        "current_rate": 1747.33,
+        "change_pct": -0.87,
         "history_labels": [
           "12월",
           "1월",
@@ -862,32 +862,32 @@
           1864.69,
           1787.63,
           1788.95,
-          1762.64
+          1747.33
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "영국 초등생 챗GPT 매일 쓴다, AI 앰배서더 32명",
-          "source": "디지털포용뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PODJ4c1JxYXFSS3N5UjRSbFlGUUh5LTBGM2MxbDRKVlA2V2c3ZU9OVkFXOWxLazkybkdZSjhSNGUzMGI5bUVMNWt4MTJfdw?oc=5",
-          "summary": "영국 초등생 챗GPT 매일 쓴다, AI 앰배서더 32명&nbsp;&nbsp;디지털포용뉴스",
+          "title": "영국, OTT 구독자에 BBC 수신료 부과 검토",
+          "source": "지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wOXdhRUVyUzBuRjV6T2JaalJ5RmtpY2c5MTRtaUR4UWdvMm1QdDdXWHVvX1FoczZtVklMXzhEcl9OVDM2eUhsUnJ1NHhWRndFQWY2RVZB?oc=5",
+          "summary": "영국, OTT 구독자에 BBC 수신료 부과 검토&nbsp;&nbsp;지디넷코리아",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "국제법정, ‘포클랜드 제도 영국 석유개발 중단’ 아르헨 요구 기각",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5leTVRc3h4a2dfdktRZFJ6SXJ4YTVQc1BycjM2MWZqSml6ajVISkgxbC1sTDdoaURtcnlBR1h6NFVpMG9aTVB4WHctd1dmWFBRRUdZX24wVlFzS2M?oc=5",
-          "summary": "국제법정, ‘포클랜드 제도 영국 석유개발 중단’ 아르헨 요구 기각&nbsp;&nbsp;KBS 뉴스",
+          "title": "[금융가 이모저모] \"독일보단 영국\"…금융위가 내딘 '쇄신' 나침판",
+          "source": "KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMVkxRmFxM2QzTFF2dzJRemxLQWJlanpMb2NJU002MGdkalFBUjZoQ2RNY2lhZVNwWjBDTXkxS2xuNFlmWDVTRnN6RXVoQU1NbGRaWElmYUVpSGhDZERjOXo3Ymh1MDJNMVpKYWRzQkg3Zw?oc=5",
+          "summary": "[금융가 이모저모] \"독일보단 영국\"…금융위가 내딘 '쇄신' 나침판&nbsp;&nbsp;KB Think",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "국제법정, '포클랜드 제도 英석유개발 중단' 아르헨 요구 기각",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SNIBYEFVX3lxTE1wU2tnVldEZFZuaml4Mk9aZ0NOWlJDeUtIODUyWDlzOGRmTXp4bEFIY1NzM3hYTERvM0s0Vk5ZXzJLRndxS3JqRnRwMXNqaVh5WVMwak40R3ExUUMxSGJ2SA?oc=5",
-          "summary": "국제법정, '포클랜드 제도 英석유개발 중단' 아르헨 요구 기각&nbsp;&nbsp;연합뉴스",
+          "title": "[영국] 바할레, 영국 더비셔 밀턴하수처리장 개선 사업 수주",
+          "source": "워터저널",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90Rm1MSk5fanFUXzF1M0l6SWxSaVB6TzR2UWhjd1RFcDRYdWtLM0dNUnZOaGtWajNNNzBRQ1dWVkxrcWluSUNsckNVeUozclhicWhBOTFzMTFVclNsX0hZRWtZLXRlUVA2cTVKZFhDZ1Rhd9IBdkFVX3lxTE5WVFFrYjhFU0JNaS11c3ZaX3MteDZjVUl5dFhIMzliM2pEV1lzT3ZIS3gwWnlCekdlTnk3NzU4RWdabDhyMXp0NGFSNkJrR0dLUjZobFoyV0NlTVY0UVNzR2JVSEFSRjNFdFVDVTJOUmVTc0tJOVE?oc=5",
+          "summary": "[영국] 바할레, 영국 더비셔 밀턴하수처리장 개선 사업 수주&nbsp;&nbsp;워터저널",
           "lang": "ko",
           "translated": false
         }
@@ -965,8 +965,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1473.29,
-        "change_pct": 0.01,
+        "current_rate": 1458.4,
+        "change_pct": -1.01,
         "history_labels": [
           "12월",
           "1월",
@@ -993,32 +993,32 @@
           1579.97,
           1531.43,
           1495.9,
-          1473.29
+          1458.4
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "프랑스 시위, 쌀쌀한 날씨에 참가자 급감…4만5천명 거리로",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fakxQLWlXSy05My02OFJlbDhWWXpiZWJBRFdmbUpSUDgyQ2pXWjFkS01ZZThxRnBibzhTM19FNTEzcFQ5QW9aekpXeW9PWUY0ZDRMbGo0bzZYcmRvOEw2OdIBYEFVX3lxTE5fakxQLWlXSy05My02OFJlbDhWWXpiZWJBRFdmbUpSUDgyQ2pXWjFkS01ZZThxRnBibzhTM19FNTEzcFQ5QW9aekpXeW9PWUY0ZDRMbGo0bzZYcmRvOEw2OQ?oc=5",
-          "summary": "프랑스 시위, 쌀쌀한 날씨에 참가자 급감…4만5천명 거리로&nbsp;&nbsp;연합뉴스",
+          "title": "[밤 사이 해외뉴스 영상] 프랑스 경제, 2분기 연속 역성장…폭염에 에어버스 생산 차질",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBta3N5VXhiTHJ4Nl9DdG44ZVdKLTFpZTJoTmY5NGp4Nmw1TTBJRXBTdGNLVWcyWnhZVm9aX3dSTFVpTDBYRmpkYVZEOUZxa2R6ZUFqekZNX2V0Zw?oc=5",
+          "summary": "[밤 사이 해외뉴스 영상] 프랑스 경제, 2분기 연속 역성장…폭염에 에어버스 생산 차질&nbsp;&nbsp;한국경제",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "프랑스 시위, 쌀쌀한 날씨에 참가자 줄어…4만5천명 거리로",
+          "title": "“1천년 된 유적이었어?“…칠레 ’아타카마 거인’ 침입 프랑스 러너들",
           "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLNVFxVDlHLUlrRmxPd0tPa0hKWVk1V0ZwMHRnWXVKVW5YZGRBVkh5ZU1BMm1Xa3lyUjh5MGlILWd2cndwU1o1N2FCTkthZUJ0R0VCMWZyRVA2OXJsSWJ4TlFjVXExZlk?oc=5",
-          "summary": "프랑스 시위, 쌀쌀한 날씨에 참가자 줄어…4만5천명 거리로&nbsp;&nbsp;연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQNTN4MnBTTTJWbkdjQk1MTE9QV3luUHNaQk85UUt1TzcwckN1T1dvNFRpX3dSWnVpYWNiMnlLRzd4bXVfdUZnWlQ5ZUl3cU56R1NHcE1UX3I1bTNsa0hHRnMyS002Qm8?oc=5",
+          "summary": "“1천년 된 유적이었어?“…칠레 ’아타카마 거인’ 침입 프랑스 러너들&nbsp;&nbsp;연합뉴스TV",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "신용평가사 S&P, 프랑스 신용등급 전망 '부정적' 강등",
-          "source": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iYU5qTTJBSW5SblV0emNzZVA4OWNCRkFmeU84MWJtWThkRENZOEtYWnJUSmRlNzdoZUx5WEhJUHdtQnFBbTBaU2laRExNbmpJLTdGa1R5QjhXZw?oc=5",
-          "summary": "신용평가사 S&amp;P, 프랑스 신용등급 전망 '부정적' 강등&nbsp;&nbsp;파이낸셜뉴스",
+          "title": "수원특례시의회, 프랑스군 참전 추념식 참석",
+          "source": "뉴스피크",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2V0wzejJKck9oRzZuWGEtd2RLcUpDZUdkd3p3WEZvdDBJQVdpVFB5UzNqTjVHbjlqZXdycWY2MDltZ3FyNm9VZW1ZWHNGLUpFVElJV0U2cmtpVHlhR1NyWXQ5X3ZMV0tl?oc=5",
+          "summary": "수원특례시의회, 프랑스군 참전 추념식 참석&nbsp;&nbsp;뉴스피크",
           "lang": "ko",
           "translated": false
         }
@@ -1031,7 +1031,7 @@
           "title": "르노 그룹, 전기차 수요 대응 위해 프랑스 공장 2,000명 채용",
           "desc": "르노 그룹, 전기차 수요 대응 위해 프랑스 공장 2,000명 채용&nbsp;&nbsp;다나와 자동차",
           "source": "다나와 자동차",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MSldsWjU2aFpKQW5CeFRvY3djaXlXN2Fnb3lvZU5iZmRPVE9vMDBrVWhDb1VfREtsa2pMSVhubUVlYTFaRU83R0s3el9mbjlOeUlHOWc4ZWMxZWF1cDJTbnF5Z0lQVEFwbUE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41NElpc2xaQ2pqOHFxQjZ3cDBLaURYbGhVd2hPTFZ6eFJjUmUzaUZUS3ZsckE5THdPeXp3c0hGOG9MOGlhb1RvdEtkRTBWUnJQYzZfTHUyLU5tY2hlSWpoVXlVbGNPR0pYZ3NrOHNhdw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -1096,8 +1096,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1473.29,
-        "change_pct": 0.01,
+        "current_rate": 1458.4,
+        "change_pct": -1.01,
         "history_labels": [
           "12월",
           "1월",
@@ -1124,32 +1124,32 @@
           1579.97,
           1531.43,
           1495.9,
-          1473.29
+          1458.4
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "무제티 단복식 2타점, 이탈리아 4년 연속 결승 진출 [데이비스컵 파이널8]",
+          "title": "이탈리아 벼랑 끝까지 몰아붙인 한국 테니스의 숨은 공신들",
           "source": "테니스코리아",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVUJBWGhMRTBvTEVjM3B5d1FSbG5FWmFNSnFYSHpjdGtSaGhud0wzMzBqTExPU1NWQ3NZYXFnOWhsVkZOYzFIY0F3ZUpUaGlVQkJmNF8zd2dyTk8zZld6aGJEeXlDQkRtQ0E?oc=5",
-          "summary": "무제티 단복식 2타점, 이탈리아 4년 연속 결승 진출 [데이비스컵 파이널8]&nbsp;&nbsp;테니스코리아",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uX0k0WUFzZGlMMkpILUh3MGIyUU9jR004ZktxRnI1NGZIREhKY3VoQlozSS1CWllobnh3eXZfTWswbGhybmJJMXh1bkFqY3BaX2RXM2FGeV9xZnhDWkFwM1JuUm9QVGozVGc?oc=5",
+          "summary": "이탈리아 벼랑 끝까지 몰아붙인 한국 테니스의 숨은 공신들&nbsp;&nbsp;테니스코리아",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "이탈리아와 스페인의 데이비스컵 결승",
+          "title": "이탈리아, 데이비스컵 4연패 위업",
           "source": "테니스피플",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBySDVQWFJnX0VtaDZ3Zk15Qm52XzZldk9tbk00d3hEWlRHSzFxUWRDVm83MmUwVExIUnVwdTVZSHNFZmJjdmNfZkFQUUx6U1hpTWJEc0M5djV4d3R3Q2p5ZzZEMG1VOU94ZHZkcA?oc=5",
-          "summary": "이탈리아와 스페인의 데이비스컵 결승&nbsp;&nbsp;테니스피플",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkanc0WnNWUXZUdV9admV0bXBydkNWR0N4TDlZdXBPUlA5YjBEUmlVbDZ4VTRKYXF4T1ctUndwX1BDQlhDSXZ2R1lGYndzVnRtd1NDVFZCS0xaalFDME1mbW1feW1yVFZfZUtINg?oc=5",
+          "summary": "이탈리아, 데이비스컵 4연패 위업&nbsp;&nbsp;테니스피플",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "한강 '작별하지 않는다', 연극으로 이탈리아 무대에",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFNmlRcElMZ0Q0MXNCZmVmeUN6ZkplV3cycElXTDBQMnM4cmgtN1FuMl9tbXhROE5uX2p6ajgxOVdIZHN3THdVTV81c1p6X0VFX0pkM2xzZVZoTknSAWBBVV95cUxPTmVaQm5kZHA3anNRV2p3dU9hY3l2aDdnSmtDTmRvZjl6dUFvR1diRkFSaGRHaDlPVUhxMUdNbWxqT0FieVFwSHV4UkhETXM0dGcxbHJHUG9tVmMxSzhoUlU?oc=5",
-          "summary": "한강 '작별하지 않는다', 연극으로 이탈리아 무대에&nbsp;&nbsp;연합뉴스",
+          "title": "韓 꺾은 이탈리아, 알카라스 버틴 스페인 누르고 데이비스컵 최초 4연패",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRU9PdUpqRmEyTXZOUXhLLUlDOHhXdk5MSGpJVDI1djlxNmI5ZFFVQ09GbWE1a1NSd3A0Q0lpU1JHYVB5WTd4S0RKZFV4dk5NYVdFLWtrQndzdWxMRVE?oc=5",
+          "summary": "韓 꺾은 이탈리아, 알카라스 버틴 스페인 누르고 데이비스컵 최초 4연패&nbsp;&nbsp;뉴스1",
           "lang": "ko",
           "translated": false
         }
@@ -1159,10 +1159,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국…",
-          "desc": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국 신규 역전&nbsp;&nbsp;다나와 자동차",
-          "source": "다나와 자동차",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2T1ZxUnktb2tXYVRPTUdWS01fQ0JwWXl2T0lidXk4T0VGY0E0OTNiVEtOa2xnaFh1M3ZvMnpmLXZUNW1ERGhrWWhxWXFQTTNZTjJ4SXZibl94N0ZNTkRLRzlkLVNBUW1PTnZYdjFNNnc4QQ?oc=5",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
+          "source": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -1227,8 +1227,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1473.29,
-        "change_pct": 0.01,
+        "current_rate": 1458.4,
+        "change_pct": -1.01,
         "history_labels": [
           "12월",
           "1월",
@@ -1255,32 +1255,32 @@
           1579.97,
           1531.43,
           1495.9,
-          1473.29
+          1458.4
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "스페인 총선 돌입…보수·극우 연합으로 정권 교체 유력",
+          "title": "스페인도 극우 바람…내년 유럽 정치 지형 예고편?",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BRmFETVBvX2NTbjUyeHU4V0ZlZnRfM0xlQVU1WUtUQVpLNE1ub0JNMk91UUFUNGtxazdWc0ozUy1wYWRueXZpQm9oZ01uRG1mdWNUaUlRcUw1T2M4RHNQQtIBYEFVX3lxTE1BRmFETVBvX2NTbjUyeHU4V0ZlZnRfM0xlQVU1WUtUQVpLNE1ub0JNMk91UUFUNGtxazdWc0ozUy1wYWRueXZpQm9oZ01uRG1mdWNUaUlRcUw1T2M4RHNQQg?oc=5",
-          "summary": "스페인 총선 돌입…보수·극우 연합으로 정권 교체 유력&nbsp;&nbsp;연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3ODhfODZYcDFwTmZLdWZ1WFRvY0JhckpVNHQxZm9TeS1DRXRHN0RWa3pKY3JPa3l2YTNzS1hZVkNVVFZ0TE13c3NpdWdwZjNlM3RBaThEa3FKSG_SAWBBVV95cUxOMXhLUDA5QTN3OXlEcDNpUUFyVERsdjN5d0JwS1ZpMndpa014VGRMQmlRXzd4RWpVd1J4dDA3U0tyUWp5Yzg0YXRXU0gxUVgzRmJydU1zUmJDQ1hSbDYyN2g?oc=5",
+          "summary": "스페인도 극우 바람…내년 유럽 정치 지형 예고편?&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtETlFmQmg4QVljZ0MxSnlJWHpkQk9GOFd1T3BJcE0?oc=5",
-          "summary": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력&nbsp;&nbsp;연합뉴스TV",
+          "title": "스페인 민주화 이후 첫 극우 정당 집권…경제·외교 지형 바뀌나",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oZk1oc2NhTWpKZkxYY1hQYXVUR2tGOFB3NUo0YzRXcjBhSkhja3U5bjBCUEFJLXB2N3o0dzJxc2ZweW5DcXh1a1RpLVlqSWl0cHVOQUJZSllDYmtWWlM1aElmTEhkTUkwNFFhcFJ5WUY?oc=5",
+          "summary": "스페인 민주화 이후 첫 극우 정당 집권…경제·외교 지형 바뀌나&nbsp;&nbsp;연합인포맥스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "스페인 조기 총선 실시…8년 만에 정권 교체 가능성",
-          "source": "서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Q0NCYV8zdlhIeEQ4MXptOTlJRTYtcG4xZVFiN0htb2RRNU9vNWhRcEtSV2VpTTFHTWwzaFprRzRZbU9FWTYxT1REWHlQUzBfNTRmTG5tRDZUdzE5QjhPMFRfeEE?oc=5",
-          "summary": "스페인 조기 총선 실시…8년 만에 정권 교체 가능성&nbsp;&nbsp;서울경제TV",
+          "title": "스페인 차기총리 유력 페이호…자수성가한 관료 출신 리더",
+          "source": "연합뉴스 한민족센터",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54SzZJMUp6S3poWDBjV0FPX2hSdUt4OS1BM041Wm1IUWtXcVI3WVUwemptdEp5QWgzVVNxQ0R1b2x3Z21PUDZhSmo0Vi1zSm1VQ1RoRF9qejdFbVFXdjBFSVE5T0VJTGxvRTN4MkVVck9ZSXAz?oc=5",
+          "summary": "스페인 차기총리 유력 페이호…자수성가한 관료 출신 리더&nbsp;&nbsp;연합뉴스 한민족센터",
           "lang": "ko",
           "translated": false
         }
@@ -1358,8 +1358,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 327.12,
-        "change_pct": -0.72,
+        "current_rate": 326.71,
+        "change_pct": -0.84,
         "history_labels": [
           "12월",
           "1월",
@@ -1386,32 +1386,32 @@
           367.94,
           350.9,
           341.07,
-          327.12
+          326.71
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "\"안 쓰면 바보\"…폴란드군, '美 기술의존' 우려에도 팔란티어 AI 계약",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xX1hkeTRiM01fR0Nndk1GVHhNaTQ5bXJhOUZEOWl6c28wQ3h1emJZRTROelEybjdfdnFiNGdBSDNQaVJPeVNRUmVBVmlOT2FWRjBn?oc=5",
-          "summary": "\"안 쓰면 바보\"…폴란드군, '美 기술의존' 우려에도 팔란티어 AI 계약&nbsp;&nbsp;뉴스1",
+          "title": "폴란드, 우크라 무기 기금 출연 멈추고 65억 달러 한국 K2 전차 택했다",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHNOSGJSQ1BrNENZUWJMaWxZb090QkR0eVB6YldPbGZ0T01qLUNsSkRwSG05MEpfSzV4by1pS1FPX3Vual93YlB5Rm1iVkJnREt2TXB3ZVNkSW42TjlZYnZOa2Rqakk0SlZSb2JNUzNkcTdKZU5peXZ1VE1tYWZXSEVGeDE3VW1J?oc=5",
+          "summary": "폴란드, 우크라 무기 기금 출연 멈추고 65억 달러 한국 K2 전차 택했다&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "폴란드, ‘원격 차단’ 논란에도 팔란티어와 군용 AI 계약",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XamM5c1dVaS00djlWYUFOZFMtejFtTUtoN2lpRzRJS2Y2cWpDcWh1UlZnTzM4MmJJVWljVW9rOHdhZTN0M3V0bHN2V0tDeUFZenY1MTFpUlZlbG8?oc=5",
-          "summary": "폴란드, ‘원격 차단’ 논란에도 팔란티어와 군용 AI 계약&nbsp;&nbsp;KBS 뉴스",
+          "title": "폴란드, 팔란티어와 4000억원 규모 군사 AI 계약…드론·위성·레이더 통합 지휘체계 구축",
+          "source": "드론매거진 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zT3owZi1mNURDbXlEZHNBWEQzMl9OVS13dWJwVFI3Z19wZERRTjRFQk5tbC11R1lHYm5SSDNqeG92YllscWpiUXJnNEpKa3ktQzRHY0JzdmhDX1FscktmR1BhdXM?oc=5",
+          "summary": "폴란드, 팔란티어와 4000억원 규모 군사 AI 계약…드론·위성·레이더 통합 지휘체계 구축&nbsp;&nbsp;드론매거진 뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "폴란드, '원격차단 위험' 논란에도 팔란티어와 군용 AI 계약",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YQVdHTW4tUER0UFNCX0RUckt6ZlNSLWZGMFBjY0MyVFZkU290MjRYQ2trV3FmZDM3S2Q1MkxqMmoyYUNVLXN0TE9zUm9JZnhOaEwzbWdiUERNM03SAWBBVV95cUxPRVd1VUM0b2tuQUVvN3dKckIxUHBxcVBPdVE4MDVubkdsZkJuMGp4bzFxVzRSSEJxZHF2c3FqQXFENmlBSkFsMTI4amFRdlRCTXI0T1NwemZsTDNsV24wdVY?oc=5",
-          "summary": "폴란드, '원격차단 위험' 논란에도 팔란티어와 군용 AI 계약&nbsp;&nbsp;연합뉴스",
+          "title": "폴란드, 한화 천무 '美 해상 시험발사 성공' 주목",
+          "source": "더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fQXZpNFJTUXRkNm9MU3N1VUctYWhORW9jVHlXd1RpVk92a0xUUWRldTBFUDZoVVR5clhjc1hNRG9GNk5zZ0EyVDUyMTh4d0xFb2FsTWRQNVpTbmx3bTRncll5NA?oc=5",
+          "summary": "폴란드, 한화 천무 '美 해상 시험발사 성공' 주목&nbsp;&nbsp;더구루",
           "lang": "ko",
           "translated": false
         }
@@ -1489,8 +1489,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 59.96,
-        "change_pct": -0.72,
+        "current_rate": 59.76,
+        "change_pct": -1.05,
         "history_labels": [
           "12월",
           "1월",
@@ -1517,32 +1517,32 @@
           66.17,
           62.77,
           61.5,
-          59.96
+          59.76
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "체코 원전 발주처도 \"일정·비용 변함없다\"…한수원, 현지 방송서 현대·삼성 직접 거론",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkhWVlh1VzIwMWZFc2V6Xzczc1pULWE4am9wUTJvcjhIZW5Gbld1Vm1WdVJneXA5bW51YTZndEJyY29Yd0ZIMGtnelM0ZFVUVGpTNFVCVVFCUFZjUDNjU2VOLUw4bzFDc01wWmdZNGZUcU5WLXhhcEtncHMxRWdQVnJUSEhjWUUx?oc=5",
-          "summary": "체코 원전 발주처도 \"일정·비용 변함없다\"…한수원, 현지 방송서 현대·삼성 직접 거론&nbsp;&nbsp;글로벌이코노믹",
+          "title": "[분석] 체코 원전 시공사 재선정 돌입…현대건설·삼성물산 다시 손잡나",
+          "source": "이코노미톡뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80QXNMUkljZkpnQWFhS21Bd0tYR0s3MXhYaFdKNFliVHFkODI4dnRJME5lYzlJc0NZNzU2OVlnQk1KbG5ZQWM5T2U4aUpSZkMtOWMtaFJQaTdvc0VTcm95ZFU3bGdwa05kNENYODJn?oc=5",
+          "summary": "[분석] 체코 원전 시공사 재선정 돌입…현대건설·삼성물산 다시 손잡나&nbsp;&nbsp;이코노미톡뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "정부·한수원 체코원전 ‘납기 준수’ 의지…시공 재입찰 순항이 관건",
-          "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRE9ZeVVJak5hSFpyRlVWaGtCRFZULW1Ycm5jaWxsckhNWC1ubmpUQU4yUVVrSXpfQWVvQmVwU21CZFIycmNPbEpJU3ZlZUFmTVlJaDlHeTFlR0E?oc=5",
-          "summary": "정부·한수원 체코원전 ‘납기 준수’ 의지…시공 재입찰 순항이 관건&nbsp;&nbsp;에너지경제신문",
+          "title": "\"26조 체코 원전, 공사비 확정방식으론 단군이래 최대 적자 우려”",
+          "source": "땅집고",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWEtudnhVWVR2Y1FQSUdZVlgzcXlpTVdjVEJtQ2ZZc0NsZGZ1VS1SV1F2b2RfdDhseEpHaTdKV0UzZ01mcFRpTV92VVpCUVFCbXJRUm9RRFpyUmFGVU5aOHBUcVJFQlZtQ2tvTlI4WFdQYk5IMHNoOWcwS0NQcTDSAXNBVV95cUxNd3ItUGJzRWJuRmRvMGhzaG9uWGNRWlI4akFkR2tEWFJhS3lkdG1UemhBQXZsSkZ0WDJKeUFia29MSWkzV2ZBVmhDeUJLZmZLSGpqRTJwa2hWeDZVcm5ZZmZ4NVJhUnJrc0JtaWdJZzQ2ZTNr?oc=5",
+          "summary": "\"26조 체코 원전, 공사비 확정방식으론 단군이래 최대 적자 우려”&nbsp;&nbsp;땅집고",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "한수원, 체코 원전사업 이행 속도전",
-          "source": "경북매일",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQzc1NkMwTS1nZnExcXNWbVlvX0lKUm52dnpyZWdUempTUktrWEozc1YxakJVT0xUZGZySHdyaVdtZlJMYUxFUVgzUmM5MDhYNlFueE5QbWtEQQ?oc=5",
-          "summary": "한수원, 체코 원전사업 이행 속도전&nbsp;&nbsp;경북매일",
+          "title": "2026 프라하 크리스마스 마켓 개막",
+          "source": "서울뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82a204UFkxVmtCbG54dHhJVy1mdXp3S2JzMDNYT2NOWU9EbEowb01uWEJYMkdQV3NSOS05a1puRUs4T1FLZENyT2xZZDFHbnJpM2ZrQllhYlVDTTQ1akFOTDl2WmVUbWJsTjA4?oc=5",
+          "summary": "2026 프라하 크리스마스 마켓 개막&nbsp;&nbsp;서울뉴스통신",
           "lang": "ko",
           "translated": false
         }
@@ -1620,8 +1620,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1473.29,
-        "change_pct": 0.01,
+        "current_rate": 1458.4,
+        "change_pct": -1.01,
         "history_labels": [
           "12월",
           "1월",
@@ -1648,32 +1648,32 @@
           1579.97,
           1531.43,
           1495.9,
-          1473.29
+          1458.4
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "법정에 선 ‘AI 안경’…네덜란드서 판매금지 위기 [소셜픽]",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02djNzaVR5VXlpbXhMXzh2bzVmdXI4R1pYNGtWbDgyekxiYjByTkM5ZTRvdnNvZ2IySm9LakFVR2RVNjFpdTkyNHB6YVE4akxsUGc?oc=5",
-          "summary": "법정에 선 ‘AI 안경’…네덜란드서 판매금지 위기 [소셜픽]&nbsp;&nbsp;JTBC",
+          "title": "선진, 네덜란드 양돈 혁신 사례서 한돈산업의 미래를 찾다",
+          "source": "한돈뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBQkxBRF9Cc08wbW9adEcyMW1PeTRmWll3QXg4WXhkQVdrTm5FekRmd2dYMTZtVi04WDEwVlZyMnpUeGctRzlubmYxSDc5VHhIbW9wRW1YTjlkZzhaOFJtWkxHeUczWEZiOWNYVtIBbEFVX3lxTFBBQkxBRF9Cc08wbW9adEcyMW1PeTRmWll3QXg4WXhkQVdrTm5FekRmd2dYMTZtVi04WDEwVlZyMnpUeGctRzlubmYxSDc5VHhIbW9wRW1YTjlkZzhaOFJtWkxHeUczWEZiOWNYVg?oc=5",
+          "summary": "선진, 네덜란드 양돈 혁신 사례서 한돈산업의 미래를 찾다&nbsp;&nbsp;한돈뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "2027 유럽바둑콩그레스, 7월 24일 네덜란드 덴보스서 개막",
-          "source": "사이버오로",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZbFRoMzFUWHhWaW50VTh2SXJ0ckZ5UXR5MkdvTk1FRHl0b29YNmNZQV8zV0FuZm5adnZZMnNlNVNtd0tTR243eHJMdkphZUZvV290VElvQ0JJUXQycjV3REoyS2Fnd2pkUEFqWWVTRQ?oc=5",
-          "summary": "2027 유럽바둑콩그레스, 7월 24일 네덜란드 덴보스서 개막&nbsp;&nbsp;사이버오로",
+          "title": "선진, 네덜란드 양돈 노하우로 한돈산업 경쟁력 높인다",
+          "source": "돼지와사람",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBROUc2M3NQS1hwcHN5dU05UzN3VnVDUkx4VDN2YV9UaGo3NE9QUXZNTmtObjdFVGk4bmJkckdSMVVYYUlLZmVWczRvdEkxZnZza0RnTnpGRm0yN05hRUpjUnZ3?oc=5",
+          "summary": "선진, 네덜란드 양돈 노하우로 한돈산업 경쟁력 높인다&nbsp;&nbsp;돼지와사람",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "'유럽 하늘의 튤립 미사일'…모스크바에 네덜란드 겨눈 대형 벽화",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91T2pGaXdXcDI5ZmFicW9kcWNNLTBIV29qdTJPM2kwOGo5OGNES3RyZDlORTNwb2pQazBjekppOXdSSlFSSkVjWFRCcVRFYnBOeFlITW1EVmxuLW_SAWBBVV95cUxPckZ2ajFDdTJaMUV5VXlsSFl6ckRtRTMwN0RfVkNGZlZoZDVJNlNhcVp5SGtieURtMl9GMFNsVkVEOElUc3ZKRWNyMzhoc1dqX0dMdncxRHNacTlkdjZJY3E?oc=5",
-          "summary": "'유럽 하늘의 튤립 미사일'…모스크바에 네덜란드 겨눈 대형 벽화&nbsp;&nbsp;연합뉴스",
+          "title": "“美 지시 안 받아”…대중 반도체장비 통제법, 네덜란드는 총리가 나섰다",
+          "source": "중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KaHB3amQ0RlpLU1JjMWtMWV83SlRFZ01hUGszMks3NnpSWVNHWktmeWZrUnR0X2dULWhubTRWQVI5WUcwNVNZcVh2d3VDTFJneF9pa0xB?oc=5",
+          "summary": "“美 지시 안 받아”…대중 반도체장비 통제법, 네덜란드는 총리가 나섰다&nbsp;&nbsp;중앙일보",
           "lang": "ko",
           "translated": false
         }
@@ -1683,10 +1683,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
-          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
-          "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
+          "title": "넥센타이어, 출고 4년 차 ‘전기차 42만 대’ 교체 수요 정조준",
+          "desc": "넥센타이어, 출고 4년 차 ‘전기차 42만 대’ 교체 수요 정조준&nbsp;&nbsp;서울경제",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93dXRVbzBlM1hQLXlfUnFSN2Z3MDRfdU5oOFdzRjlSVWZxS29lNW11bnI5bWtQYktXRXRYbnROY1g3OERLVGllTzdULTdGRU5XMHfSAVNBVV95cUxNYm43aDhNcF9ESFZWUGlSbE5SUHZmREZmZG00Vld5ZTZiTldCbnotUXZaUW5LQjU0cHRuVl81eXNZZU5UUnpoOG1feGNPQkJaQloyOA?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -1751,8 +1751,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 129.99,
-        "change_pct": -0.53,
+        "current_rate": 130.03,
+        "change_pct": -1.21,
         "history_labels": [
           "12월",
           "1월",
@@ -1779,32 +1779,32 @@
           143.35,
           135.16,
           135.92,
-          129.99
+          130.03
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "우파 스웨덴 총리, 총선 지고도 연임하나…'킹메이커' 지지 확보",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWTHdtZ1JDWkNWbmxyejd4VXZ2ZWxhWElNeVREVEpURVZzaGx2TmtzVzhWWnJDYUt5LUFWRlp0ajl1M29PU2NpMVhPQW5zamxIaWJtTnJ2QW9kaUHSAWBBVV95cUxOT1dxVFhEcUZUbTgwUVN1eG5Bd3I2RGpTOUJLTjAyQXVjelBlY1ZjWVlHVnFtTmZCSkQ0Umw3aTdYTVdJV3NEVEJEZG13bk51WlZ2YllyWXhFNzM5alZXUXc?oc=5",
-          "summary": "우파 스웨덴 총리, 총선 지고도 연임하나…'킹메이커' 지지 확보&nbsp;&nbsp;연합뉴스",
+          "title": "스웨덴 중앙당, 연정 합류 가닥…크리스테르손 총리 연임할 듯",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUk2OEF6azFWa0ZRcXY1X3lRS05LcnhuVE5CaTFpaWR4b2lpS2dud3NwZTZyclJ4blVVT3FMelg3QkNlUkQ5ekVLczV6cEQ3eExlcEhPVGswTFoxZnF3NUJFV09XS1UwQXlqRlNoMUZOeHE3VTdXRlFtc05UclhfVWVn?oc=5",
+          "summary": "스웨덴 중앙당, 연정 합류 가닥…크리스테르손 총리 연임할 듯&nbsp;&nbsp;한겨레",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "피앤피어드바이저리, 스웨덴 모듈러 매니지먼트와 제조AX 기술협력 확대",
-          "source": "디일렉",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5dlF3dk8yRlRyblZtVWZjd2JEZ0xWdUNmdm55dTJlRnV3c3ljNEhLWXEyWmxWaFFrNENjZ0xFUExaQU5vR21WcmRyUnVHMzB6d1pwNzcxZGNpeG80NldEVVJHZXNldw?oc=5",
-          "summary": "피앤피어드바이저리, 스웨덴 모듈러 매니지먼트와 제조AX 기술협력 확대&nbsp;&nbsp;디일렉",
+          "title": "스웨덴 앨리게이터, 자체 항암제 매각 완료…앱클론 'AC101' 중심 사업 재편",
+          "source": "더바이오",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRUVFuWjJKZHFFTy1BdzlmaHdFMmJ5RmlGX0E0aDg1S0RvRXVydXdMbzY1NEpISmhhUk1welRCV0UxU2xXXzIxcF9RM3FsWV9ranlhcVY3S3hzU2RhMVU2VjEzMGtaVjJDcnkzNG4xRWPSAXBBVV95cUxQUVFRbloySmRxRU8tQXc5Zmh3RTJieUZpRl9BNGg4NUtEb0V1cnV3TG82NTRKSEpoYVJNcHpUQldFMVNsV18yMXBfUTNxbFlfa2p5YXFWN0t4c1NkYTFVNlYxMzBrWlYyQ3J5MzRuMUVj?oc=5",
+          "summary": "스웨덴 앨리게이터, 자체 항암제 매각 완료…앱클론 'AC101' 중심 사업 재편&nbsp;&nbsp;더바이오",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "크리스테르손 스웨덴 총리의 대역전극… \"총선에서 졌지만 연정 협상에서 승리했다\"",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yREJOeUVjR19Qa2xrbEFsa3hmODBiVE51c1hHdXMwckN0M3l1c1RCYUtyZ1AtbDRjNElLNEVFbm1XSF9HNmFaYThYMjdoT1VQWi1HVFVrNjZZMkl1?oc=5",
-          "summary": "크리스테르손 스웨덴 총리의 대역전극… \"총선에서 졌지만 연정 협상에서 승리했다\"&nbsp;&nbsp;뉴스핌",
+          "title": "스웨덴군 Lvkv 9040 자주대공포, 40㎜ 보포스 기관포 사격",
+          "source": "https://www.sisaworld.kr/",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kcGJnM1Y2dG0zS29YbFNzZ2JiYi0zSGpMV3hOVXgyRVBwQmJpZ3BEU19Dbk9wTTdBeTZMZV9NVElCMVJrOV9jRTQyMWdiSGZqUkdyV3JqSWswLWZ5RFh6a01MSU92Zmg2eFE?oc=5",
+          "summary": "스웨덴군 Lvkv 9040 자주대공포, 40㎜ 보포스 기관포 사격&nbsp;&nbsp;https://www.sisaworld.…",
           "lang": "ko",
           "translated": false
         }
@@ -1882,8 +1882,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1473.29,
-        "change_pct": 0.01,
+        "current_rate": 1458.4,
+        "change_pct": -1.01,
         "history_labels": [
           "12월",
           "1월",
@@ -1910,32 +1910,32 @@
           1579.97,
           1531.43,
           1495.9,
-          1473.29
+          1458.4
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "[영상]무인기가 무인기 날리는 시대 가속도…‘미래 공중전’ 성큼",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mX250NEE5Vkt3S3cyZnNnV0tQSTIycFpRbDAtUmlXd0xfa0RabzJQQlVKSGg3LUlKYWZCRExOU0o4b1FvbkRRcjMyYjl3RU9RSmVWU3Nvc01Edw?oc=5",
-          "summary": "[영상]무인기가 무인기 날리는 시대 가속도…‘미래 공중전’ 성큼&nbsp;&nbsp;경향신문",
+          "title": "‘오스트리아 프리미엄 와인 “안녕하세요. 서울에 왔습니다”’",
+          "source": "퍼블릭뉴스통신",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FSy1hRmlHeDhsSWJsX0M2cmNuMVo2WWlrWldNQy14S20tNU8tYUNFYTU3M2pTcVdiWnkwV1h2dU11VHl3OWMwbXp0aWszaGxfOHRadjFYRS1mMDJfM3JHMmQtZ2ZTM1VTRDVJ?oc=5",
+          "summary": "‘오스트리아 프리미엄 와인 “안녕하세요. 서울에 왔습니다”’&nbsp;&nbsp;퍼블릭뉴스통신",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "첫눈에 잠긴 오스트리아 빈…첫 겨울 폭설",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83UnB6Vm45Z2owb1BmR0d6QVQtd09XcjBUakszblQybE56aE0wcDVWd19kczFla25RMnBCeDlsakFIOWdHTGJyNTFkZWdHVWw0YUx3a29FbmJiY28?oc=5",
-          "summary": "첫눈에 잠긴 오스트리아 빈…첫 겨울 폭설&nbsp;&nbsp;연합뉴스",
+          "title": "배터리 저장장치 산업 골드러시, 오스트리아는 망 사용료로 발목",
+          "source": "쿠쿠쿠뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ORHJORmpmLXI2cEJjRnNvYkN0anhwdmo1WXJ0a004TTNWUlhUb1FWM1hZTXdmd0t6TlJSTVhKQldTLS0tWE1iVWkxcWVHZmlKaW5MMlJ6X0dDQQ?oc=5",
+          "summary": "배터리 저장장치 산업 골드러시, 오스트리아는 망 사용료로 발목&nbsp;&nbsp;쿠쿠쿠뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "오스트리아 로마네 콩티에는 '도마뱀(Smaraged)'이 없다",
-          "source": "소믈리에타임즈",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5OXF5WEJhMDNYczJ2TlVvUndaaWVqOFFMTk01OHkxOVU1V2psZ3ltSFlSRjV0QUpLZ3pmZmdYYldDdVkyYXFvVTBYblkxdGIySkNFamdCeWI4UTZUODE5QWRPMGxnLTg2dFJrVFo3aXFfUXfSAXdBVV95cUxNVENrNGgzcmxBYkJFc0pIdDJXRGRvbGU3dWxFSGt4UnMxckhZTFA2OEg4NFNSei1RaDZSQ0JIS2VISktBTHczRHQ2ZVNncWcxVkkxRFFuZDJDM1htd1Vqb0Y4Z0tPUUhQYTM5bjBCTUc2VXM0WWxBWQ?oc=5",
-          "summary": "오스트리아 로마네 콩티에는 '도마뱀(Smaraged)'이 없다&nbsp;&nbsp;소믈리에타임즈",
+          "title": "[아침마다 지혜 #554] 노년기 가정폭력, 참는 것이 미덕이던 시대를 넘어서",
+          "source": "캐어유 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtd1dZSDVsTHE0MTkyTE9IdGFfM09oMEF4YmxJQ2ZHVVlqYjh3dmowMGh6Z1E3TXhQX1ljM21TdDBoTTdxSG40bUdTSWVuLVpfdVBTekpVWV9RZmVMYml0T2hvYVlDcTliSTNVS3Bn?oc=5",
+          "summary": "[아침마다 지혜 #554] 노년기 가정폭력, 참는 것이 미덕이던 시대를 넘어서&nbsp;&nbsp;캐어유 뉴스",
           "lang": "ko",
           "translated": false
         }
@@ -1945,10 +1945,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -1981,13 +1981,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "US tariff uncertainty forces businesses to ret…",
-          "desc": "US tariff uncertainty forces businesses to rethink global supply chain…",
-          "source": "Air Cargo Week",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93cW9qbmp0b0JoUm9SaXhLR1dvemlLOHJVNzZGZFpzQkVGc2Z1eDl0d2dJRlZGcTZzbkVLaEkydEZHc0NMeFZpdVdRSWtVaU1zajl0SWVGMVcxMloyMDFRVWdXNENFaWY3UERNUzRPMA?oc=5",
+          "title": "First Shift: Port labor risk, component standa…",
+          "desc": "First Shift: Port labor risk, component standards and robotics reshape…",
+          "source": "Supply Chain Management Review",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXNFLVZmb2Z4TzBHdXdWaGJZU0RodHMtNG1TT3M5YkY1aGp0S1FGZVBwdnZKbVVNTTQzMUhTQ3BtOGEwZWt4RHo4UjhJMUZWUnlhVTdkUExjQS1xYnk5b3RVZzJHeXlaRTRVaDJjUmpqZzAtTV95bzlDRXU2TlludFFXQWtCVVByTUp6eVhvTGJfV2IwYW0tVHRKS3FSeHRwajVSLWRpRmNtcjg0TE9xZkhXMEF5ak5PWHc?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "US tariff uncertainty forces businesses to rethink global supply chains"
+          "original_title": "First Shift: Port labor risk, component standards and robotics reshape operating priorities"
         }
       ]
     },
@@ -2013,8 +2013,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 274.39,
-        "change_pct": -0.72,
+        "current_rate": 273.25,
+        "change_pct": -1.13,
         "history_labels": [
           "12월",
           "1월",
@@ -2041,32 +2041,32 @@
           303.77,
           290.55,
           280.77,
-          274.39
+          273.25
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "유럽 원전 규제협력 강화…건설비·인허가 지연 줄인다",
-          "source": "에너지안전신문",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JVHp6TWV4TVdIRFR6T2t0QTRpUnJvekt4V1dTVDBMUi1oS1JQN2dQak1XYzh0TjBNR3FnN2lqaU84M1J2cnNyNGNmb0dFS2Y1VXBCcm5TZjcxTDcyVUdLTERaTmI?oc=5",
-          "summary": "유럽 원전 규제협력 강화…건설비·인허가 지연 줄인다&nbsp;&nbsp;에너지안전신문",
+          "title": "루마니아 국경일 행사에 K9 썬더 자주포 첫 전시…병력 2000명 행진과 동시 공개",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVl5Q2hxTUhEYnhKQm9uRF9YYWx1WTA1bGZVcFNZSEt4Y1ZWNXlhajJLbUF5VU4zSlpjc2RxQXQtUEFTVEE3UVBycWtaNVRZZng5RHlmbFNUelBBV2lyeER2RnhzUjVEdmdpSkhTWEpfYmM5WVRpVTNjYjNmRkw0MTZneVhhbDdN?oc=5",
+          "summary": "루마니아 국경일 행사에 K9 썬더 자주포 첫 전시…병력 2000명 행진과 동시 공개&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "라인메탈, 루마니아 전투차량 66대 추가 수주… 7억3800만 유로 규모",
-          "source": "뉴스투데이",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lSmEwMW1Xd29MazZUZWNoWVpoTWVQd2ZxSHR3N1JuSjYzLTNkRjhST25xdXg5NWpBTjRac0NKSTZHY2FSY0hzRVdmV3gySER2NXZqZkpJdWV6WlAwZVE?oc=5",
-          "summary": "라인메탈, 루마니아 전투차량 66대 추가 수주… 7억3800만 유로 규모&nbsp;&nbsp;뉴스투데이",
+          "title": "강판 콘크리트 모듈 실증… 글로벌 SMR 시장 공략",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcG5yY2RqY3BpMXZCallnQUJnRDhqV0E2NUs4V3llaUl4Qy14c3JoRXRIRFNGY21xVDlJSnhaMkhBWEFSSlRsUERHYXVCdDFGQUlRWFF1TnhHXzh5R2JxU3g1aXFYU1VYUnlieE91NkY0QTFrcFozN2FCZ3NTUXJHTG5zQ0lQMXFUOENHM0hn?oc=5",
+          "summary": "강판 콘크리트 모듈 실증… 글로벌 SMR 시장 공략&nbsp;&nbsp;조선일보",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "Rheinmetall 주가, 루마니아 전투차량 €7억3,800만 수주에 상승",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ldXNTdTkzaTIyQm41dm82WnlaNHRscGptdVNpaXhyZURHY2t0d1k4SHN2X3J2WlgzSnVfXy1QNXZfcmdvdTlGVVM1cTJHbVdXY3E0SUNnLUNzbWZHYzVBX2ttcG5VRkFqRjlVcjhsYlc?oc=5",
-          "summary": "Rheinmetall 주가, 루마니아 전투차량 €7억3,800만 수주에 상승&nbsp;&nbsp;Investing.com 한국…",
+          "title": "“빵에 채소를 발라 먹는다”…루마니아식 자쿠스커",
+          "source": "비건뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91aUhTQTBIOWxZT0NuUnJ3NnBwVEJseFU3N2ppUjk5cjdMU0tlT3BiVVdSazNTRFJqeUF1bU9KV0l1NE1DRHRvVDYzRENRdGlBa19YV2ZJLV93dFZqMU80MkZPcUZYZw?oc=5",
+          "summary": "“빵에 채소를 발라 먹는다”…루마니아식 자쿠스커&nbsp;&nbsp;비건뉴스",
           "lang": "ko",
           "translated": false
         }
@@ -2144,8 +2144,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 16.25,
-        "change_pct": -0.72,
+        "current_rate": 16.27,
+        "change_pct": -0.46,
         "history_labels": [
           "12월",
           "1월",
@@ -2172,32 +2172,32 @@
           16.18,
           16.13,
           16.47,
-          16.25
+          16.27
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "러시아 정유시설 3곳 타격‥에너지 수급 악화",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wdElRTXg2QjhYVmRGbER4RWNFQmgxQWFIZ1lud3lVZGdRb2hNRXhOWFJOU2tJLXMtLVIwcExRYWZvRGhHX3FfaHBWS2ZPWTdGbFhJTmZ2dDhZaEIwdERoODBaZ2piU0pMaDJFbGhFdlRmT25WeHIxOWN30gF6QVVfeXFMTWthdUxSMkRiWHJLaGxzNEFUZlBMUTVwQjlzNnc4TEFsaVREdUgtbjNRNnNkSm02ekh2cGVXU2FoZi1RbFB1NkhIbUxFQmFCWW1YTmtTVkgyaGtvM1d3bFQyUHVsWmpZaE4wWmpLbmFfN0RmdkhuUlVuYWc?oc=5",
-          "summary": "러시아 정유시설 3곳 타격‥에너지 수급 악화&nbsp;&nbsp;MBC 뉴스",
+          "title": "러시아, 우크라이나 담배공장 공습…“공장 내 탄약 제조” 주장",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mT2pNTjdtdmtpZFhheWdBZVh4RVFJdE1VcUF0bUdaRXZNRUxLeWtQMXlDVy16azdLdGdDai1UbENRY1loZDhfeDVhbXNfTS14N0xnYlJEdWJDaFE?oc=5",
+          "summary": "러시아, 우크라이나 담배공장 공습…“공장 내 탄약 제조” 주장&nbsp;&nbsp;KBS 뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "우크라이나 곳곳 러시아 드론 공격…최소 10명 사망",
-          "source": "VOA 한국어 홈페이지",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fUzhCdVJTT1hSN2VvVS1tNlA3dWUwT0JRMG5CZ1VCOHBYdV9IZENjY2NKNW81Q2VZOWtJcERuYTl4R3IzeHZKUkk5ZTZSNzJt0gFTQVVfeXFMTjZIcndIR3ROcF9kUkdpdm5tYzUzc29zbFk0ZWVxSWotWElDV2l5aDRqTFJEVDkyejJZZjZ5VksxWm9KTGwtOEh0NEtOTmtmMU1RSUE?oc=5",
-          "summary": "우크라이나 곳곳 러시아 드론 공격…최소 10명 사망&nbsp;&nbsp;VOA 한국어 홈페이지",
+          "title": "에스토니아 총리 \"러시아, 침략 정당화에 스포츠 악용\"",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKd2FGUE1OX1Q3T3VUMkJRckNQTnhEVWVrOGVZMURBTFU1eGxEemNTajIzUVJ4bUl6cHRac0xjZzlMaEZ2SW1rLVM1eFpDcXdIdGpudzktenhDZ2vSAWBBVV95cUxNcGFMWGJLdS1HOTAwVFh2YUYwWHVWUXA1T0FhZ3BlVUN2eWZUSmhfWnlsd3hYNHN4RTlIMWZNaExILVZTc181NVJsQld2N1FsSmQ0ekNJYjRwamgzeDI5TTA?oc=5",
+          "summary": "에스토니아 총리 \"러시아, 침략 정당화에 스포츠 악용\"&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"",
-          "source": "연합뉴스 한민족센터",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KVjJoUHYwSTB4aEtCZWRocDdjRTBCaExpSkMzM3J6TFRnXzJIZnVMZEdvNF94eHlORWN2U3Bka21KclBvYlRYVzBwR1VUaUVYNG9QYWg0b09sTGVzdllkNi1Ed0d5RnV4Wk42Q3ptOGl3UG8w?oc=5",
-          "summary": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"&nbsp;&nbsp;연합뉴스 한민족센터",
+          "title": "푸틴에 충성해도 재산 못 지킨다…러시아 기업인들에 닥친 위기",
+          "source": "진일보 | 전남일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EWjV0czFLQWV4blRIdXJYWmdoeEdiLVZ1LUpWWU1rSnFub0RTZi1naWdDeUItWFhtZjNpUzZtTTIxUVloU3ZYdUFrR1FYM2NyUzFHYUJ3SjU2cGRJVWFIaU9GOXU0MTg4SFI0cjF2aw?oc=5",
+          "summary": "푸틴에 충성해도 재산 못 지킨다…러시아 기업인들에 닥친 위기&nbsp;&nbsp;진일보 | 전남일보",
           "lang": "ko",
           "translated": false
         }
@@ -2207,10 +2207,141 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
-          "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "title": "수입차 30만 시대…넥센타이어, 교체용 타이어 시장 정조준",
+          "desc": "수입차 30만 시대…넥센타이어, 교체용 타이어 시장 정조준&nbsp;&nbsp;노컷뉴스",
+          "source": "노컷뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hX1ljRnVqaXZVQWNCaHl3YzdUR05SWVAyV3ItdDcxZ3o1U2FrZVdrUE90YWI4UUh1cTJXUzN6d0laeG9GOTJBVV9kUjZKWERLYWc?oc=5",
+          "lang": "ko",
+          "translated": false,
+          "original_title": ""
+        },
+        {
+          "category": "HR & LABOR",
+          "tag": "노동법·인력",
+          "tag_class": "bg-indigo-100 text-indigo-700",
+          "title": "How Russia’s war machine traps Asian workers",
+          "desc": "How Russia’s war machine traps Asian workers&nbsp;&nbsp;Taipei Times",
+          "source": "Taipei Times",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92YkNaWjliaDRONmg4Q3VEdXNiMloxRFBMQUNNTmVfVGw5d2V4c2Nvb2FISDRuUWUtaURvUnd6YUpRNWg0UWJWYl9GTHUyR0J6a1VyX2x6V2pjeXExZUlaeGg4UkRkNUtrZWhObUFULWw0cEJzRkgxalZRU0M3MWc?oc=5",
+          "lang": "en",
+          "translated": true,
+          "original_title": "How Russia’s war machine traps Asian workers"
+        },
+        {
+          "category": "ECONOMY",
+          "tag": "경기·금리",
+          "tag_class": "bg-emerald-100 text-emerald-700",
+          "title": "US Leading Indicators",
+          "desc": "US Leading Indicators&nbsp;&nbsp;The Conference Board",
+          "source": "The Conference Board",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTF9nRUZOSWJ6Y2V3UW1Gd3BiQ0FnUWFmRWYzR25BdHVFbUNfMzVPQlpDbUFDZ29mQy0zTzdPUHBHdGdyQ3VGY0VxWmhCdGRHN1dwVWpQNVd4Zkw5OFZ1TmMwRzB3N09hTlI5WmZWVQ?oc=5",
+          "lang": "en",
+          "translated": true,
+          "original_title": "US Leading Indicators"
+        },
+        {
+          "category": "MANAGEMENT",
+          "tag": "관세·공급망",
+          "tag_class": "bg-amber-100 text-amber-700",
+          "title": "The Sanctions and Tariffs Ripple Effect: BRICS…",
+          "desc": "The Sanctions and Tariffs Ripple Effect: BRICS and the Energy Security…",
+          "source": "Kleinman Center for Energy Policy",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMlNvSlk0YU5xZWNGR0tIUUE1TENCTGx2S0llbl82NGlnWThmOEFKcUViTHBEYjlubllqYnZOVXhqd1VQcUhldXhTR2dwQTd0dlRfczhzUlhyYVZaY3pVMzlob281UjNOMFlSU1FvWTlGWDF4c3J0LVhSNlNwazg0bjhzSkowQm1USm5jYWhoU041Sk8zamlRQzBLR0hWZnFyaWFoNDhxaDJ2aS1RTHRaRjg2UWlUV3VlU04tZE5aU3ZhWVZsN01abXdQY20?oc=5",
+          "lang": "en",
+          "translated": true,
+          "original_title": "The Sanctions and Tariffs Ripple Effect: BRICS and the Energy Security Crisis"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "region": "EU",
+      "name_kr": "우크라이나",
+      "name_en": "Ukraine",
+      "currency": "UAH",
+      "flag": "ua",
+      "hubs": [
+        "우크라이나 지사 (키이우)"
+      ],
+      "profile": {
+        "capital": "Kiev",
+        "population": "약 3898만 명",
+        "gdp": "약 214.2십억 USD",
+        "inflation": "12.7%",
+        "unemployment": "9.8%",
+        "stats_source": "World Bank",
+        "stats_asof": "2025"
+      },
+      "exchange_rate": {
+        "is_base": false,
+        "unit_base": 1,
+        "current_rate": 29.64,
+        "change_pct": -0.48,
+        "history_labels": [
+          "12월",
+          "1월",
+          "2월",
+          "3월",
+          "4월",
+          "5월",
+          "6월",
+          "7월",
+          "8월",
+          "9월",
+          "10월",
+          "11월"
+        ],
+        "history_values": [
+          34.1,
+          33.59,
+          33.35,
+          34.74,
+          33.93,
+          33.99,
+          35.47,
+          32.82,
+          31.67,
+          31.03,
+          30.28,
+          29.64
+        ],
+        "source": "Yahoo Finance (USD 교차 환산)"
+      },
+      "headlines": [
+        {
+          "title": "러시아, 우크라이나 담배공장 공습…“공장 내 탄약 제조” 주장",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mT2pNTjdtdmtpZFhheWdBZVh4RVFJdE1VcUF0bUdaRXZNRUxLeWtQMXlDVy16azdLdGdDai1UbENRY1loZDhfeDVhbXNfTS14N0xnYlJEdWJDaFE?oc=5",
+          "summary": "러시아, 우크라이나 담배공장 공습…“공장 내 탄약 제조” 주장&nbsp;&nbsp;KBS 뉴스",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "러시아, 우크라이나 담배 공장 잇단 공습…군수품 생산 주장",
+          "source": "BBS불교방송",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPN0xTY3dYMURDLS1za1VuZ3V3WDFFMW1yT0JDcWpvaDNkN2VtWGlPazFCb012dGU1WENVMkk3SWQtSUQ5cG1VTnIyVHJ3SHlpVHF1VHhuallLWkotTi01djdBNGdTMERobldF?oc=5",
+          "summary": "러시아, 우크라이나 담배 공장 잇단 공습…군수품 생산 주장&nbsp;&nbsp;BBS불교방송",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "[밤 사이 해외뉴스] 머스크가 드론 속도 제한하자…우크라이나군 러시아 공격에 차질",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNNEdBLWpNLUp3S2RfeDdWYkotZDlZdEl1anpwcXBnOWNEQ3UyVVdfNHo5WTg0RW9RMWJySTkyZ0luQXZiNmNhbHB4TWhmMTdnSTJ4YmY1X2ItQQ?oc=5",
+          "summary": "[밤 사이 해외뉴스] 머스크가 드론 속도 제한하자…우크라이나군 러시아 공격에 차질&nbsp;&nbsp;한국경제",
+          "lang": "ko",
+          "translated": false
+        }
+      ],
+      "hr_trends": [
+        {
+          "category": "AUTO MARKET",
+          "tag": "완성차·타이어 시장",
+          "tag_class": "bg-rose-100 text-rose-700",
+          "title": "한국타이어, 폭스바겐 차세대 소형 전기차에 '아이온' 공급",
+          "desc": "한국타이어, 폭스바겐 차세대 소형 전기차에 '아이온' 공급&nbsp;&nbsp;뉴시스",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BWVdPakRiU3I3bmZkUzNkenhTZWJZTGhLX0Z0ZTMxcmFFRDhfVUx6YkdWUV94cG1xX29idmFZTm1Mc2pKVzNlRkhYcDdtSzM3S1o3SUVTb1h2T0Q3VkU5Y9IBeEFVX3lxTE10U1Ywa2lWTmFmbzRldkdWYkZLV2RpNWZybXllcVhhNGs1RTgyTDJ6dERVTWFsZEFpemFmNEV6aEp4RmhRZHN4ei1VYThodHRWVjFCZFFrUjdUNkZMbTMwdXU1bDdUQ1FweTVHQ0htaGhhQmo2S2VOVg?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -2243,144 +2374,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "What are tariffs, how do they work and why is…",
-          "desc": "What are tariffs, how do they work and why is Trump using them?&nbsp;&…",
-          "source": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHdveUp5S2F0aGJwSEs2U2lOMkF6NzRNZTd3bEJUdTQwVjhRX0pjZmFzZ25hRzk4MHE0WW9KVkEtUjIxRUNWbXRzX3pmd1A5UWhyaE5Ja1ZWdw?oc=5",
+          "title": "Updates on the evolving tariff landscape for p…",
+          "desc": "Updates on the evolving tariff landscape for pharmaceutical and medica…",
+          "source": "PwC",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYl9YTmtiX3NGZ194OHZsblVEenZxN1hUYjhyZ2V3cE5pV25fY0x4bnBKNzB3WHhWUlhlNU5vSW5nd3pCS2VTblM2dlFCdWU1ZC1aQXI3UEdlTU45OThMQ3RfREduc2ZFdk1PRXpQRnhyaUp2c3RTaF83ZExBZ3Q2TjBuQ2FvQ0ZOZkgycWlQcUZiUXBaYm91NUJXRXM0UGtwMmhoSDBPOW5IQ1dUbFRTQw?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "What are tariffs, how do they work and why is Trump using them?"
-        }
-      ]
-    },
-    {
-      "code": "UA",
-      "region": "EU",
-      "name_kr": "우크라이나",
-      "name_en": "Ukraine",
-      "currency": "UAH",
-      "flag": "ua",
-      "hubs": [
-        "우크라이나 지사 (키이우)"
-      ],
-      "profile": {
-        "capital": "Kiev",
-        "population": "약 3898만 명",
-        "gdp": "약 214.2십억 USD",
-        "inflation": "12.7%",
-        "unemployment": "9.8%",
-        "stats_source": "World Bank",
-        "stats_asof": "2025"
-      },
-      "exchange_rate": {
-        "is_base": false,
-        "unit_base": 1,
-        "current_rate": 30.53,
-        "change_pct": -0.72,
-        "history_labels": [
-          "12월",
-          "1월",
-          "2월",
-          "3월",
-          "4월",
-          "5월",
-          "6월",
-          "7월",
-          "8월",
-          "9월",
-          "10월",
-          "11월"
-        ],
-        "history_values": [
-          34.1,
-          33.59,
-          33.35,
-          34.74,
-          33.93,
-          33.99,
-          35.47,
-          32.82,
-          31.67,
-          31.03,
-          30.28,
-          30.53
-        ],
-        "source": "Yahoo Finance (USD 교차 환산)"
-      },
-      "headlines": [
-        {
-          "title": "우크라이나 곳곳 러시아 드론 공격…최소 10명 사망",
-          "source": "VOA 한국어 홈페이지",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42SHJ3SEd0TnBfZFJHaXZubWM1M3Nvc2xZNGVlcUlqLVhJQ1dpeWg0akxSRFQ5MnoyWWY2eVZLMVpvSkxsLThIdDRLTk5rZjFNUUlB0gFTQVVfeXFMTjZIcndIR3ROcF9kUkdpdm5tYzUzc29zbFk0ZWVxSWotWElDV2l5aDRqTFJEVDkyejJZZjZ5VksxWm9KTGwtOEh0NEtOTmtmMU1RSUE?oc=5",
-          "summary": "우크라이나 곳곳 러시아 드론 공격…최소 10명 사망&nbsp;&nbsp;VOA 한국어 홈페이지",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81LWQ1VnowWFl3S2RsVGpDdGFlS1Raa2JZMTdHX3U0VUxPelVKUHRwZ2IydVZsNG1uOHpHTGNzeElvTFUyclVIci11SjBacWRBMExEb1QxWWc3bG_SAWBBVV95cUxNbEpmeWY0VFNsWjJVT3RaWDlfOGdNajdvVFFPN1lSSEhJYkZuSHhsMWw1TTE5V2cyX0lXMFR6QjB0QnlfSHdzaWY0YWxhaUZxNWZ3eDFVQy1XZDFXMG0zWTA?oc=5",
-          "summary": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"&nbsp;&nbsp;연합뉴스",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "러 ‘약한 고리’ 때리는 우크라이나…러 정유시설 3곳 타격",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGNWpabGIzY2NZNkVaekJUbFB2QkRSVVRaVzByaWY0VGdDak5CVTRMcjFscGVPdzkyd2kxYlZqdmtwUTltblA1VDZZVFNNQUVFM3EwZ2NDRHFtZWc?oc=5",
-          "summary": "러 ‘약한 고리’ 때리는 우크라이나…러 정유시설 3곳 타격&nbsp;&nbsp;KBS 뉴스",
-          "lang": "ko",
-          "translated": false
-        }
-      ],
-      "hr_trends": [
-        {
-          "category": "AUTO MARKET",
-          "tag": "완성차·타이어 시장",
-          "tag_class": "bg-rose-100 text-rose-700",
-          "title": "한국타이어, 폭스바겐 차세대 소형 전기차에 '아이온' 공급",
-          "desc": "한국타이어, 폭스바겐 차세대 소형 전기차에 '아이온' 공급&nbsp;&nbsp;뉴시스",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BWVdPakRiU3I3bmZkUzNkenhTZWJZTGhLX0Z0ZTMxcmFFRDhfVUx6YkdWUV94cG1xX29idmFZTm1Mc2pKVzNlRkhYcDdtSzM3S1o3SUVTb1h2T0Q3VkU5Y9IBeEFVX3lxTE10U1Ywa2lWTmFmbzRldkdWYkZLV2RpNWZybXllcVhhNGs1RTgyTDJ6dERVTWFsZEFpemFmNEV6aEp4RmhRZHN4ei1VYThodHRWVjFCZFFrUjdUNkZMbTMwdXU1bDdUQ1FweTVHQ0htaGhhQmo2S2VOVg?oc=5",
-          "lang": "ko",
-          "translated": false,
-          "original_title": ""
-        },
-        {
-          "category": "HR & LABOR",
-          "tag": "노동법·인력",
-          "tag_class": "bg-indigo-100 text-indigo-700",
-          "title": "Salaries will rise, but demand for new workers…",
-          "desc": "Salaries will rise, but demand for new workers will decline: the NBU p…",
-          "source": "Українські Національні Новини (УНН)",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYXdZMjc3THlHREEzQ0Zub2szbzFxTmhuRUIzTEZHM3FCOTgwYW9QSzc5NkZrZGk0S3RWQ2xsQW9qeWhDdVNHMzZxeFNFWWQtaU5RLWJLT19Sa2tTRVR3V3BWbUg3Y0prT25KT3p1eEVJd014Nl9jV3Zqb0hONUFDVnJjM3NjLVNYWTctLWJkMzN3UkUwOTBsMEsxR252UmJXMEVmbUY2NFBtQWktcXBsREg1WDF4aDJteGpwZnZ30gG8AUFVX3lxTE5ha2FsSC05UGlIXzVYT2xhVEVLT3pZc3p6RkZKQWZseE9IZkhtNkhQVjBXMTlLaVpaNzlTd2RBRnkwdEcxY0hfcGxQanNOQUVLYVliclhLTG9udlIyVFI5cmxXZ210cXR0aEJwOGkyNm4tdXRYRF8wbHhNQUlaMDZ4UWZzRWdTNEwzb2VwTTdsYVBNRlpYTmdZX2JaWkpaUW1FVnlTckJKejB6WXhHYm04UXNmbklZWkZIYUpC?oc=5",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Salaries will rise, but demand for new workers will decline: the NBU published its forecast for 2027"
-        },
-        {
-          "category": "ECONOMY",
-          "tag": "경기·금리",
-          "tag_class": "bg-emerald-100 text-emerald-700",
-          "title": "US Leading Indicators",
-          "desc": "US Leading Indicators&nbsp;&nbsp;The Conference Board",
-          "source": "The Conference Board",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTF9nRUZOSWJ6Y2V3UW1Gd3BiQ0FnUWFmRWYzR25BdHVFbUNfMzVPQlpDbUFDZ29mQy0zTzdPUHBHdGdyQ3VGY0VxWmhCdGRHN1dwVWpQNVd4Zkw5OFZ1TmMwRzB3N09hTlI5WmZWVQ?oc=5",
-          "lang": "en",
-          "translated": true,
-          "original_title": "US Leading Indicators"
-        },
-        {
-          "category": "MANAGEMENT",
-          "tag": "관세·공급망",
-          "tag_class": "bg-amber-100 text-amber-700",
-          "title": "Global Trade Faces New Tariff Pressures as Lat…",
-          "desc": "Global Trade Faces New Tariff Pressures as Latin America Expands Expor…",
-          "source": "AgroLatam",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUExlZlFUdFB0NDA1YUN2RXcwLXIzQzdGVkxGZzhRZTRHVWdpcU9oS2hKbmVZSVJYV0pSendfODYxWlJhQTJaV2RFZTctT09FYjdTVUJ4THRleUQ3Tmt2akl3cU0yMmc1ZzFXTFg4VUdlRkpYUlBWWnMyaUxUSThXQWxYUWlMVlU4T3lhTXdzQUk3Rjc2YVBJNGdhWjM1YUNzd3RMaTFTQ3lldW1seF90WUhyaHJVeWQwMzA5X3dn?oc=5",
-          "lang": "en",
-          "translated": true,
-          "original_title": "Global Trade Faces New Tariff Pressures as Latin America Expands Export Opportunities"
+          "original_title": "Updates on the evolving tariff landscape for pharmaceutical and medical device companies"
         }
       ]
     },
@@ -2406,8 +2406,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 26.27,
-        "change_pct": -0.72,
+        "current_rate": 26.34,
+        "change_pct": -0.47,
         "history_labels": [
           "12월",
           "1월",
@@ -2434,32 +2434,32 @@
           28.54,
           27.56,
           26.79,
-          26.27
+          26.34
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "튀르키예- 그리스 대통령 앙카라서 에게해· 동지중해 평화회담",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BYnFXZ3NiRFpiVDl1blp2SHZwbTdIQ2dhQXR1dDVQZmNiem1GTmtDSGFRa1FnRlBXUzBic0ExSTVtb0w2bnRSMm5Ham5Sdm5hdXgxRmhsMUdseVhDdS1Bdg?oc=5",
-          "summary": "튀르키예- 그리스 대통령 앙카라서 에게해· 동지중해 평화회담&nbsp;&nbsp;뉴시스",
+          "title": "대한전기산업연합회, 튀르키예와 KEPIC 노하우를 공유하다",
+          "source": "에너지데일리",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82LWRBSnJfdFV5Yl9RMk44RWxWdlJOY3M2VjhKcWFmZ1ZLc2xGS2FQeFlTZUluVndhWGlrbzhFRnh4bUZhcDd4UTdGb3BLVVVjaW9jSWdDM0E4MzZuU21VaTFGZU9WMHJqSlR6TDR4RV9XZw?oc=5",
+          "summary": "대한전기산업연합회, 튀르키예와 KEPIC 노하우를 공유하다&nbsp;&nbsp;에너지데일리",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "[로봇온사이트] '첨단 산업 국가 도약' 튀르키예, 국산 휴머노이드 생태계 키운다",
-          "source": "더구루",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxWV9UdE1aZkZhTnpKdnl1QlF3dWM2RmRlWkdmTU9yVWt5cEZWb0MzS2tXV1BpY1ZibzBwTTkzN1F4TWJOV1l6T3FIZEl1VTlOTDNkeTl0YXZXRGQ0RXc?oc=5",
-          "summary": "[로봇온사이트] '첨단 산업 국가 도약' 튀르키예, 국산 휴머노이드 생태계 키운다&nbsp;&nbsp;더구루",
+          "title": "튀르키예 방산 매체가 한국 무인기 KUS-FS를 10년 뒤처졌다고 본 까닭과 양산 현주소",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVGp5VmpTYXVaUTRWZFdwWFpCeHFuUWxPYmdYZ01rVGFQekNSdWV1eEZlTUIxNEZ6UEhyNVBkclYzd1pIaXA4cndqT09HajVlTlA5X1QwVHRGeHF1SUhHSkxKNndKaUZwTkZQTTU1MG50dHdLaXN3MzFNRkIzYzRicGx5RGZYTVBH?oc=5",
+          "summary": "튀르키예 방산 매체가 한국 무인기 KUS-FS를 10년 뒤처졌다고 본 까닭과 양산 현주소&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "튀르키예·파키스탄, 후티 사우디 공격 규탄…\"집단방위 지원 강화\"",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tUDlJWWxMNFRpc0lDTFV6VTR1TnVPd0UtTVV2LUNvMDNJWTRDaUhiRVBtbzN6b0lCZGEyNk55RmVnMHl4X3dveUhHdUhZZXBWWXpuLU4wd0I2RzExcWZxS1pB?oc=5",
-          "summary": "튀르키예·파키스탄, 후티 사우디 공격 규탄…\"집단방위 지원 강화\"&nbsp;&nbsp;뉴스1",
+          "title": "전기연합회, 튀르키예에 ‘K-원전 표준’ KEPIC 노하우 전수",
+          "source": "전기신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TZVVLVDdRN1NORmJFYk5CVGtua2hCYWxtQWtheG51MktpTVV5Z2Q3X1pxRmt0c1ZGZnFIUFJYN0ZmbDFkU3luM1pCV3RGRC0tcGVrTTZodlctRl9zNS1mZVo5ODBKRE5laHVQbdIBcEFVX3lxTE5nOVhPZ2diYWVFNW5CbnVKSEU4TkxIeGRUOGtHbEp0cFpOUXRMaFVnejM1eEtGNDdiQ0t0QUJCcTJOMVRtR1RLRG0wQ3FkdWstdG43OFVyNTUyMFNWc1BFdmtmVTdsWHZuVDhEWTBRUTk?oc=5",
+          "summary": "전기연합회, 튀르키예에 ‘K-원전 표준’ KEPIC 노하우 전수&nbsp;&nbsp;전기신문",
           "lang": "ko",
           "translated": false
         }
@@ -2537,8 +2537,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 12.49,
-        "change_pct": -0.72,
+        "current_rate": 12.52,
+        "change_pct": -0.43,
         "history_labels": [
           "12월",
           "1월",
@@ -2565,24 +2565,24 @@
           14.01,
           13.09,
           12.79,
-          12.49
+          12.52
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "[기고] 세르비아 디지털 정부, 대한민국과 함께 새로운 협력의 장 기대",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMTdJSUpRRjdnN1BPa09RaXljUGg4QXM0LTZHTXd2YkhhRFFnYjNJLVk5R3RHbUMyUkM3anBIaWlNMDNoX01hd3VVNzFwQQ?oc=5",
-          "summary": "[기고] 세르비아 디지털 정부, 대한민국과 함께 새로운 협력의 장 기대&nbsp;&nbsp;전자신문",
-          "lang": "ko",
-          "translated": false
-        },
-        {
           "title": "세르비아 수페르리가 주심 – 경기당 옐로카드, 레드카드 & 페널티킥 | All Football",
           "source": "懂球帝",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TYjVqM1IxcUlxTDRvcXVoeE5vcW5SUEdXdUZMS0dwUDFoZ0lLc0Y2LUw1Y0Q1VGVPbVZRMTRHVV8yQkk4MXVJZ1JoeXRBeWtQU09HaWMzY2M4UQ?oc=5",
           "summary": "세르비아 수페르리가 주심 – 경기당 옐로카드, 레드카드 & 페널티킥 | All Football&nbsp;&nbsp;懂球帝",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "아시아 최강팀 32강서 맞대결→한국 vs 일본, 물러설 수 없는 한판승부[U17월드컵]",
+          "source": "마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KT2lOdjFGbUhuMG1nWVd2SkNaQ25sTURrTGpkZDQwQmY5ZVJCQm16djlxVTNRZTI1T3VBdUlJazBabjVoay1FdmYxOGpRV0ljZUs1UlMwWlFzNGt4aUFyWG1UQUZkdw?oc=5",
+          "summary": "아시아 최강팀 32강서 맞대결→한국 vs 일본, 물러설 수 없는 한판승부[U17월드컵]&nbsp;&nbsp;마이데일리",
           "lang": "ko",
           "translated": false
         },
@@ -2668,8 +2668,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1473.29,
-        "change_pct": 0.01,
+        "current_rate": 1458.4,
+        "change_pct": -1.01,
         "history_labels": [
           "12월",
           "1월",
@@ -2696,32 +2696,32 @@
           1579.97,
           1531.43,
           1495.9,
-          1473.29
+          1458.4
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "2026 아드벤트 자그레브, 3부작 행사로 성황리 개막…41일간 대장정 돌입",
-          "source": "국제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BYl9mYVNrUVFoUUJQbUV2QWhaQWMwMGlPSF9mWXdGVDRzV19BMnpIMmtJODEyYXFHRmxpWnF4QzZvN1RqYVlqaHk3TTllU3MwcTNna0N1NzkzWGp3XzVUNmdhakZ6YXppbV9BbC13?oc=5",
-          "summary": "2026 아드벤트 자그레브, 3부작 행사로 성황리 개막…41일간 대장정 돌입&nbsp;&nbsp;국제뉴스",
+          "title": "한국 탁구, 혼성단체 월드컵 첫판서 크로아티아 8-6 제압",
+          "source": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ud1o5T3hfYndqNEo1bjBoTnhJcV9NcDh6eVpaQ2lLa09aT2lLWWMySmp6azIwcTN5NF9LT1BwZjkyMnJ6TnIzeVpLd0p3Q2IzbnlOag?oc=5",
+          "summary": "한국 탁구, 혼성단체 월드컵 첫판서 크로아티아 8-6 제압&nbsp;&nbsp;이투데이",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "대학까지 포기하고 크로아티아로…축구선수 울린 유럽 진출 사기극",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5T3RBUkktc25qTW1ZVm5DdDN5YV9UZktfMzNPbzExSFdRc1RFMks1MFZKTUNLU1EzUE9BakxValg0UUpFTzk5SUFJUWdiNk95WW5oekNiSDdPdUUwUzdyWEtlb3M?oc=5",
-          "summary": "대학까지 포기하고 크로아티아로…축구선수 울린 유럽 진출 사기극&nbsp;&nbsp;뉴스1",
+          "title": "크로아티아관광청, 크리스마스 여행 1위 '어드벤트 자그레브' 41일 축제와 크로아티아 여행을 즐기는 방법 소개",
+          "source": "이로운뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Sd094M1d3TmhlQUVWamY3cUxvclpIZnNicjZSd0owUjhRc2RGeG1IUVdob2tpd2tyNktXQk9lb0dvRUVhLWVLOVluV19zYmtNMFRiYmtxNUlRd1VCcnNnb1pUNHBxWUU?oc=5",
+          "summary": "크로아티아관광청, 크리스마스 여행 1위 '어드벤트 자그레브' 41일 축제와 크로아티아 여행을 즐기는 방법 소개&nbsp;&nb…",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "크로아티아 법원, ‘노르트스트림’ 사건 관련 우크라이나인의 독일 송환 결정 취소",
-          "source": "Mezha.net",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdll0WWRua3dCVGRDQkJ5dWswVWlQOUlHcm05SWRNMnotcEJIU3lQMFJfcUk1dlZOWjBzYWxBSkp5Y09WVFJKSU5nV0h4TTZyRkJOOFRqYXF3OFV0NUVrb0VXbUF5bDJVUUczN2NKVGduaTZKM3ZaX0hwN2tfTGEtSHZ1WVp4SmUzNUdwRExtd0NramcxOWRGQmQ2N1Vzbk80QzFud19Tdw?oc=5",
-          "summary": "크로아티아 법원, ‘노르트스트림’ 사건 관련 우크라이나인의 독일 송환 결정 취소&nbsp;&nbsp;Mezha.net",
+          "title": "한국 탁구, 혼성단체 월드컵 첫 경기서 크로아티아 8-6 제압",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NcmItY2E1WVRhdjY1bWpoVWdhY0ROc0dHcVV3NHRkTy1MV05GNGRvMXpaSVhsQzNDOFMwN2lqQ2FnaVNTWlc0WWZjM1pibHVKM05qQjU5WnBybjJtNzBPT05IRllHZ9IBZkFVX3lxTE1NcmItY2E1WVRhdjY1bWpoVWdhY0ROc0dHcVV3NHRkTy1MV05GNGRvMXpaSVhsQzNDOFMwN2lqQ2FnaVNTWlc0WWZjM1pibHVKM05qQjU5WnBybjJtNzBPT05IRllHZw?oc=5",
+          "summary": "한국 탁구, 혼성단체 월드컵 첫 경기서 크로아티아 8-6 제압&nbsp;&nbsp;동아일보",
           "lang": "ko",
           "translated": false
         }
@@ -2799,8 +2799,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 137.61,
-        "change_pct": -0.72,
+        "current_rate": 133.28,
+        "change_pct": -0.48,
         "history_labels": [
           "12월",
           "1월",
@@ -2827,32 +2827,32 @@
           153.06,
           143.86,
           136.11,
-          137.61
+          133.28
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "라바트시장 \"폐수 재활용해 7년 가뭄 극복…AI 스마트도시 전환\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51Rl9UdjF6UEI5T1hPMUVqcDBKeWJSUnBfSmJwLWdyd3d6UGVTUFJNMk1wNlB4YlUtRGoyUVFCXzhURGRjaHN0RWRXYUtMYkdUTHd4MVdfaXctcjdVMjlHX9IBYEFVX3lxTE51Rl9UdjF6UEI5T1hPMUVqcDBKeWJSUnBfSmJwLWdyd3d6UGVTUFJNMk1wNlB4YlUtRGoyUVFCXzhURGRjaHN0RWRXYUtMYkdUTHd4MVdfaXctcjdVMjlHXw?oc=5",
-          "summary": "라바트시장 \"폐수 재활용해 7년 가뭄 극복…AI 스마트도시 전환\"&nbsp;&nbsp;연합뉴스",
+          "title": "모로코, 관광산업 약 3천억 투자 추진",
+          "source": "트래블데일리",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QX3JMQVZ1TlNsY05FVTl3c3BZak9KQ0wwOU1lN0ZDT1dpZGJZVXlhRVVoNXpJVlZVSWloQ0pIQkhXbzctMFE0WThMSkZZUmxzTndyMENMblpXUE1JSXdkRTF5aVBvWWkwRTBFbTFLQXY?oc=5",
+          "summary": "모로코, 관광산업 약 3천억 투자 추진&nbsp;&nbsp;트래블데일리",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "[김경수의 아프리카 창]‘세계 톱5’에 이름 올린 아프리카 축구…나이지리아와 모로코의 도전",
-          "source": "EKW이코리아월드(동포세계신문)",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSUk3VlpMdDE4c1NJWW45c0EwUnRQd3d5QjVzcG9MRS1zNXloT3RSTzlseGZkUHJDa3ZjNXBvRzJsYXByUnF3cHNxN2owSmtpRUZQNndEOHhkVU1TQ2w0MjVseTlBdw?oc=5",
-          "summary": "[김경수의 아프리카 창]‘세계 톱5’에 이름 올린 아프리카 축구…나이지리아와 모로코의 도전&nbsp;&nbsp;EKW이코리아월…",
+          "title": "중국 제친 현대로템 모로코 수주…베트남 언론이 주목한 이유",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTRXbzhHTnNjdjBMZU9kVXprRmRGWkhEYUtNMkN1anRGZ2lSV01hMHMxM3N0a1g4eVRVNnpYSGszeXdCay1fVFdwbXJRN1MyOFZqOXBLOVFzMGVXM1FRT01kaWpWV2F4ZG41ZmE4VFJoUEdPbV95bnhnMnlNRnlhZGdvbFlOMkxP?oc=5",
+          "summary": "중국 제친 현대로템 모로코 수주…베트남 언론이 주목한 이유&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "[오피셜] \"모로코 슈퍼 에이스\" 브라힘 디아스, 레알 마드리드와 2031년까지 재계약 공식 발표... 빅클럽 구애 거절→오직 레알뿐!",
-          "source": "인터풋볼",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yS21kU1RfOURfU0RZVVpSQ19MX0xLamlUQmxtLXpqeGpQa3lDRzlrMVF1eVFEUm13UV9wU0hNQm1maFlXVkFhTlBMRXVXNUozcENXY0QwaFpFbmhhbEY1Q0RvaEMxS3hVX2RLcmtYdDhOeGZr?oc=5",
-          "summary": "[오피셜] \"모로코 슈퍼 에이스\" 브라힘 디아스, 레알 마드리드와 2031년까지 재계약 공식 발표... 빅클럽 구애 거절→오직…",
+          "title": "샤이니, 모로코 도착 후 마주한 이색 숙소와 전통 환대",
+          "source": "www.famtimes.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BcktLcVQ4aUxuUW5LczYzUVc4dGFkelZualhtd0hQTlYwZ3JMUUZON05MdXg3RHN4djlEb0pKOVpHWVFrMl82VnVYRjZEa1JSbmliNjFsUW9EN1Ita1VoU2tDZ084SXBqNXRDdzZB?oc=5",
+          "summary": "샤이니, 모로코 도착 후 마주한 이색 숙소와 전통 환대&nbsp;&nbsp;www.famtimes.co.kr",
           "lang": "ko",
           "translated": false
         }
@@ -2930,8 +2930,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 67.7,
-        "change_pct": -0.72,
+        "current_rate": 67.91,
+        "change_pct": -0.41,
         "history_labels": [
           "12월",
           "1월",
@@ -2958,32 +2958,32 @@
           80.86,
           74.85,
           70.97,
-          67.7
+          67.91
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련",
+          "title": "북미 완성차 관세 압박에 수익 소멸…중국 브랜드 멕시코 공략 가속",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNmU4OVktdU5wTDQ3X2lZazg0SHphTVI1eGlZNEhNbHVYOTdtMjBlVExlS25GVEFDbWpDc3pRMHFuUjdadjhjNkZnd0J4Wndsdy0yM1lnY042VnJLYlBzcTVyc3FybkZWc0Y5VlpkajcxNVl0OU92eTVJc084X3lvZmdIci1Hd0o2?oc=5",
+          "summary": "북미 완성차 관세 압박에 수익 소멸…중국 브랜드 멕시코 공략 가속&nbsp;&nbsp;글로벌이코노믹",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "윤고은 \"AI로 5분 만에 '뚝딱'?…소설가에겐 쓰는 행위가 중요\"",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUXV1akRaajBqSnBCN1ZVR1FBcFZ4UXkyMDdUaDZoamE3Njk2Q1htVTJ0UlZfd1NHVFVvNEdUaWR5aXQyQ3FiSHo5eXVyNHJ2SkhGX0FvSlZiZjDSAWBBVV95cUxOTmpoamhnR0cwb1dMT01ha1J3NFdSNm9ET0lpWEtoaVR5aDR4NEMzdVNqRVE0Si1ROTNJd2p4d3ktVXlQYUhuUlh5QjVvTWk3TF8yTTRiRWd0QldBRTFxZ1k?oc=5",
-          "summary": "LG전자, 멕시코 대학에 브랜드 체험공간 마련&nbsp;&nbsp;연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqeGFCVEh4MlFITWVqY0VGYnZDQXk0SzBWVTllTFJha0RwMzAybGs1SHc0cjJHU1JPM1FqUjFOOVpEdHhlLUJYYnBEN1BfZHZmdjVSazZwZlYtN0NLbGduZtIBYEFVX3lxTFBqeGFCVEh4MlFITWVqY0VGYnZDQXk0SzBWVTllTFJha0RwMzAybGs1SHc0cjJHU1JPM1FqUjFOOVpEdHhlLUJYYnBEN1BfZHZmdjVSazZwZlYtN0NLbGduZg?oc=5",
+          "summary": "윤고은 \"AI로 5분 만에 '뚝딱'?…소설가에겐 쓰는 행위가 중요\"&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "LG전자, 멕시코 대학에 가전 체험공간… 해외 첫 확대",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHg3Z2Y0RVJYVmU4T0RNeS0xNkN4MTBrQ2ZPN19wYU1tUmxGNGdGeWtvT3RMc2haS2Q0Wnp3ZGdRc3RmZExhbER1X1NielhtcDM4ZUxVRUhFTElmYjhtMWppTWJnYnJCLUt0S3hMMHRnYmtVdjB5bFd6VXpYQTJ6RU530gGWAUFVX3lxTFBVVzJyblFIa0ZBY2tvdDdMT1g3ZGlERWZjd3NnNkhVRThhQ1hCUVpZLUFucGdodFB4NEpRUlhRVkNaWXZlN1pNQmFOWXlCNGV6U3VMcmhTTVNzNnp6V1NUVmpGVm1yck05QVF5VmtHR09HR1NKQ2k1c3dMU0xGWVF4Z1VsN18xUjB3SHRtZTZlYVNnUmdfdw?oc=5",
-          "summary": "LG전자, 멕시코 대학에 가전 체험공간… 해외 첫 확대&nbsp;&nbsp;Chosunbiz",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 첫 해외 개소",
-          "source": "BBS불교방송",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxc1hzYkV6ZFhSZlhSdnprM0k3a2dhQVg5SDhTQzBEa1RNZ0wtRnp4NGlCYXlTMW9zT0txX0UxV0lydjA4WkdvaVJiZHFZUDF4R2hzMG9rU1c1Ni1pMXRHZW1kdXdGcnlOYzRj?oc=5",
-          "summary": "LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 첫 해외 개소&nbsp;&nbsp;BBS불교방송",
+          "title": "LG전자, 멕시코 명문대에 첫 해외 체험공간…미래 고객 확보 나선다",
+          "source": "테크월드",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9abkVwQW1hNF9tY0Fha2JZV1l3VmlBZ2phR2VGTmZXNlFlLUtVcXVOdTlYNjJOTWVmb21kQ1lHaktaRHBjdU51VnRsUWMzak8xOTQzdDhlNlBvNVE2Wk52SExNRjVlZmtD?oc=5",
+          "summary": "LG전자, 멕시코 명문대에 첫 해외 체험공간…미래 고객 확보 나선다&nbsp;&nbsp;테크월드",
           "lang": "ko",
           "translated": false
         }
@@ -2993,10 +2993,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -3061,8 +3061,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 236.08,
-        "change_pct": -0.72,
+        "current_rate": 240.65,
+        "change_pct": -0.44,
         "history_labels": [
           "12월",
           "1월",
@@ -3089,32 +3089,32 @@
           265.28,
           259.57,
           248.47,
-          236.08
+          240.65
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "불안 달래려 꺼낸 금융 수장 카드…흔들리던 브라질 헤알화 고개 들었다",
+          "title": "AI 아니야…구름바다 속 우뚝 솟은 브라질 예수상 영상 화제 [잇슈 SNS]",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fSTU2Z2YtVjY3OEVfRC1nNmR2MnJXMXlERjJrbmlHY0E3NWFQRXQ4bGcycFV3d2R1alBYSEw5cFY3QWg4cmNGWmhPRnV2Y3VqRUo1VXZWS2JVR0h4Ri1YNWdkMU02dw?oc=5",
+          "summary": "AI 아니야…구름바다 속 우뚝 솟은 브라질 예수상 영상 화제 [잇슈 SNS]&nbsp;&nbsp;KBS 뉴스",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "브라질 금융주 XP 18% 급등…재무장관 인선에 투자심리 반전",
           "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU01JaG5KSTZqVFFoNEM3RHBlVHJxMlEtVFBQd1o5M01GUmVHLUUzWmt4b2h3ZG1FaWtiMEdtMUs1LTk0VENPOEFrQWQ2aTREOWh2aUFQM0t5am43MTJDeUM0eUlVTnVDQmhxYzdUTEZON1QtV2FIY2l6Zk93dkZ6VE9aTm5yUS1o?oc=5",
-          "summary": "불안 달래려 꺼낸 금융 수장 카드…흔들리던 브라질 헤알화 고개 들었다&nbsp;&nbsp;글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGl3alV0YnFqelFPVGNVTFotTnllNFc1VDRGeWttTHZ6b0lpa0VLVXVuMG10Ul9jQ2Zsa2Q1UUk1T2E5aTQ2UlE0dnlMZmJHX09OaExGRTFGQmZWc2NTVnVjMlRnS0tzZ19ZMF9qTlU1b3lMU1BiazFQcUU5Z2hsN2RIZno5akRp?oc=5",
+          "summary": "브라질 금융주 XP 18% 급등…재무장관 인선에 투자심리 반전&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "상파울루 국제관계국장 \"기술, 고립 아닌 연결·성장 위한 도구\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56cTkzTVE5NVVzUDFsR3ZlTVlRaVVlclFWNHVDRUJ4azdFVHJLWGk3anFxZGktMkNyYkNlejVIemdYeHFkV1o2aDBWUzRrWGcyZk4teHRrRW9yNU1uajdBTdIBYEFVX3lxTE56cTkzTVE5NVVzUDFsR3ZlTVlRaVVlclFWNHVDRUJ4azdFVHJLWGk3anFxZGktMkNyYkNlejVIemdYeHFkV1o2aDBWUzRrWGcyZk4teHRrRW9yNU1uajdBTQ?oc=5",
-          "summary": "상파울루 국제관계국장 \"기술, 고립 아닌 연결·성장 위한 도구\"&nbsp;&nbsp;연합뉴스",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "브라질 격파 영웅인데…日 축구 '최고 재능'의 굴욕 \"사령탑 신뢰 상실했다\" 18경기서 고작 480분→스페인 매체 냉정한 진단 \"벤치 깊숙한 곳으로 밀려나\"",
-          "source": "SPOTV NEWS",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBadmpXMk90WWwyOXpJLVlaUFh6Nk00bEpYN3pZSzFkRDVtOXUxNHNiQlBPWHQ3Q29NcjAxbzNOZ25yOVpvRGtVUnpLYjVfSG8yUVF3dW5vZmJRZ1Z3OWlzZEh0YTlxei1waF9yZUpjREM?oc=5",
-          "summary": "브라질 격파 영웅인데…日 축구 '최고 재능'의 굴욕 \"사령탑 신뢰 상실했다\" 18경기서 고작 480분→스페인 매체 냉정한 진단…",
+          "title": "이노스페이스, 3개월 만에 다시 쏘아 올린 '세빛' 브라질서 후속 시험비행 성공",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YdFZpTGtJOUl6MllmZWZZNmZwYWN0MWExMGd6N1lHVnIxNHFTYWlKYXM2WGd6YXN4bXoyaXlDWC1NSEVxX3J2d1B6TlZfQQ?oc=5",
+          "summary": "이노스페이스, 3개월 만에 다시 쏘아 올린 '세빛' 브라질서 후속 시험비행 성공&nbsp;&nbsp;전자신문",
           "lang": "ko",
           "translated": false
         }
@@ -3124,10 +3124,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국…",
-          "desc": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국 신규 역전&nbsp;&nbsp;다나와 자동차",
-          "source": "다나와 자동차",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2T1ZxUnktb2tXYVRPTUdWS01fQ0JwWXl2T0lidXk4T0VGY0E0OTNiVEtOa2xnaFh1M3ZvMnpmLXZUNW1ERGhrWWhxWXFQTTNZTjJ4SXZibl94N0ZNTkRLRzlkLVNBUW1PTnZYdjFNNnc4QQ?oc=5",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
+          "source": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -3193,7 +3193,7 @@
         "is_base": false,
         "unit_base": 1,
         "current_rate": 1.3,
-        "change_pct": 0.35,
+        "change_pct": -0.44,
         "history_labels": [
           "12월",
           "1월",
@@ -3226,26 +3226,26 @@
       },
       "headlines": [
         {
-          "title": "“초과수당 받으려고 불 질렀다”…137명 숨지게 한 칠레 소방관",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxLXZIb25PVmdUeHlGUmxrTDFCZHplZFVMRTEtdmhIOEo4SktJS0dnbHB6MV8zMjhCaXhsWnhIMHdScjh6OTd0TWNHeWNNUQ?oc=5",
-          "summary": "“초과수당 받으려고 불 질렀다”…137명 숨지게 한 칠레 소방관&nbsp;&nbsp;전자신문",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "[가요소식] 엔하이픈, 스페인 음악 축제 '매드 쿨' 헤드라이너",
+          "title": "칠레 '아타카마 거인' 유적 훼손 혐의 佛 운동선수들 체포",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14VFVMaU5JbnFfbUFXbm9ROTV3MWF0akpKcktDS0c4MTBxc2hITGVpUXJxTmtCOU04YlZHZHhLdnFZNV9nSFFZUm9jTzFmaEdsTC1nbDFoNTBLVThhM2dyd9IBYEFVX3lxTE14VFVMaU5JbnFfbUFXbm9ROTV3MWF0akpKcktDS0c4MTBxc2hITGVpUXJxTmtCOU04YlZHZHhLdnFZNV9nSFFZUm9jTzFmaEdsTC1nbDFoNTBLVThhM2dydw?oc=5",
-          "summary": "[가요소식] 엔하이픈, 스페인 음악 축제 '매드 쿨' 헤드라이너&nbsp;&nbsp;연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pQU1fbElUYWI3MS0wWV9vSmxJSTVocFBwaW9kTjVwdUE2X0FnSFJ5UWZRSkN5eVlmUXc5YXFLVnhXQ2lPRnVQRlNKbWZUY0pNbDhkSWdpNFFybmgxc2UzLdIBYEFVX3lxTE5pQU1fbElUYWI3MS0wWV9vSmxJSTVocFBwaW9kTjVwdUE2X0FnSFJ5UWZRSkN5eVlmUXc5YXFLVnhXQ2lPRnVQRlNKbWZUY0pNbDhkSWdpNFFybmgxc2UzLQ?oc=5",
+          "summary": "칠레 '아타카마 거인' 유적 훼손 혐의 佛 운동선수들 체포&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "지효, 칠레 페스티벌 무대…K팝 솔로 최초",
-          "source": "스포츠경향",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HaEQ2WEpMcG5ITmxRUUY4MDVEV3dQYVJTcDdFMVpNQzcxMk95d3BPZ0FmeEZ2WlA5by04YVhQQTV5SjJqcURMTWVCU21WQTJtVVZJTWp6SG90U01EMnfSAWNBVV95cUxQYWxONjdZU0swdERIZlkyODlja1dNakVfVFZqVUh4ekpRSGQ3Zl90TGlxTmdVbzcxXzZLVnlQMEZXai11VGVMeHkwZTRFME1DTnlweC1YVC10dlo1azlMc0VZLTQ?oc=5",
-          "summary": "지효, 칠레 페스티벌 무대…K팝 솔로 최초&nbsp;&nbsp;스포츠경향",
+          "title": "칠레 '아타카마 거인' 유적 훼손...프랑스 운동선수 14명 체포",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fV0hkSkFuaEJpOEpVazVuTmhlLTFqVU9VZ1o4TTZjbFVBc0RmWXo3UDF4Rl9pYVloQlVxczBUYjEtUGtiTk9tU0hKNWs3TkcwejJzUko5dGdBZ3Z6ZTJIOGFOZkVWVUlrYUpEcWt4RGhJNFZYd0E?oc=5",
+          "summary": "칠레 '아타카마 거인' 유적 훼손...프랑스 운동선수 14명 체포&nbsp;&nbsp;YTN",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "“1천년 된 유적이었어?“…칠레 ’아타카마 거인’ 침입 프랑스 러너들",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQNTN4MnBTTTJWbkdjQk1MTE9QV3luUHNaQk85UUt1TzcwckN1T1dvNFRpX3dSWnVpYWNiMnlLRzd4bXVfdUZnWlQ5ZUl3cU56R1NHcE1UX3I1bTNsa0hHRnMyS002Qm8?oc=5",
+          "summary": "“1천년 된 유적이었어?“…칠레 ’아타카마 거인’ 침입 프랑스 러너들&nbsp;&nbsp;연합뉴스TV",
           "lang": "ko",
           "translated": false
         }
@@ -3291,13 +3291,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "Updates on the evolving tariff landscape for p…",
-          "desc": "Updates on the evolving tariff landscape for pharmaceutical and medica…",
-          "source": "PwC",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYl9YTmtiX3NGZ194OHZsblVEenZxN1hUYjhyZ2V3cE5pV25fY0x4bnBKNzB3WHhWUlhlNU5vSW5nd3pCS2VTblM2dlFCdWU1ZC1aQXI3UEdlTU45OThMQ3RfREduc2ZFdk1PRXpQRnhyaUp2c3RTaF83ZExBZ3Q2TjBuQ2FvQ0ZOZkgycWlQcUZiUXBaYm91NUJXRXM0UGtwMmhoSDBPOW5IQ1dUbFRTQw?oc=5",
+          "title": "Are Critical Industrial Metals in for a Decade…",
+          "desc": "Are Critical Industrial Metals in for a Decade-Long Price Rise?&nbsp;&…",
+          "source": "SupplyChainBrain",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHZGT1NUbXdxNEFGX3U4VnhHT2ZzWmwtTXRKT25vZ1F2NW5NUWZyRFZRRDFsWVZQR0xEaVVXckxWTkpnVkdZT2xCN2J3SWdJWXFxYjZMUklUQ0tUREJoVFh3UkxNMFpCNk5aelhYNnJLNXFZYURuMWdPWksyOWZZZ3NkLUd4bXJOa0hoLUcxZV9ya0xsZmx4UkJhazhUaGhnYkhmN255SXlFZFk3cW9UM1FSWGYwdk8xclVDeGlNWUo?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Updates on the evolving tariff landscape for pharmaceutical and medical device companies"
+          "original_title": "Are Critical Industrial Metals in for a Decade-Long Price Rise?"
         }
       ]
     },
@@ -3323,8 +3323,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 0.38,
-        "change_pct": -0.72,
+        "current_rate": 0.39,
+        "change_pct": -0.44,
         "history_labels": [
           "12월",
           "1월",
@@ -3351,11 +3351,19 @@
           0.43,
           0.41,
           0.42,
-          0.38
+          0.39
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
+        {
+          "title": "플로라운지, 콜롬비아 카네이션 농장 아유라와 MOU...5월 성수기 물량 우선 배정 협력",
+          "source": "하이뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xQXVqaHdnZXhSeUFlN2RxeDJ3UzJsUV9xZzU4bWpWSUJXYXJoaWRjeDRLanhQbTFwSnVxUk1oT2dtSWNFc0Z2akktcGg0b09MV0kwTVk4UkNUUzFXX0dTVm1paWhWRk1lc2NRamJuTGNMa040OE5j?oc=5",
+          "summary": "플로라운지, 콜롬비아 카네이션 농장 아유라와 MOU...5월 성수기 물량 우선 배정 협력&nbsp;&nbsp;하이뉴스",
+          "lang": "ko",
+          "translated": false
+        },
         {
           "title": "엘니뇨 폭우 페루·에콰도르 강타…후지모리, 콜롬비아행 취소",
           "source": "연합뉴스",
@@ -3365,18 +3373,10 @@
           "translated": false
         },
         {
-          "title": "뉴메코, 보툴리눔 톡신 '뉴럭스' 콜롬비아 품목허가 획득",
-          "source": "MEDI:GATE NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHdExTMGlLUklQdERwTW5IX0JFZVk3eGpxS1JEZUV0eDRZaF8wR1duYnp3RjdPNVNrTWtqV0xSV2ZOUE5xR2hvTEtJalNHWDZibVdWYQ?oc=5",
-          "summary": "뉴메코, 보툴리눔 톡신 '뉴럭스' 콜롬비아 품목허가 획득&nbsp;&nbsp;MEDI:GATE NEWS",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "메디톡스, 톡신·필러 복합 시술 겨냥···'뉴럭스' 콜롬비아 허가",
-          "source": "뉴스웨이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzeXhSNllqbGlPSk5uMy1KOVRRZjhuOF92VlJjV3pfWndrTWNlaHY4akFGOVlvTFEwQ1BjQVI1Sl81VEwxdS12cEhIbzQ3NVdiek1rMTBPd19sNHIwNFVDanNKa1pHd2N3T0E?oc=5",
-          "summary": "메디톡스, 톡신·필러 복합 시술 겨냥···'뉴럭스' 콜롬비아 허가&nbsp;&nbsp;뉴스웨이",
+          "title": "콜롬비아 12월 7일 밤 촛불 밝히는 이유",
+          "source": "비건뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vY19vV0dVOGtpM1VNUDdmYXBNdU83OUMwTTVMWHlJcEQzdkFhTHhuU1oyUmNtQ0ZjeXVKMm50SUJOUGl6UmNnb3pEOUdxSkw3ZmJNOEIwQmlMSWdjUU1vZFRFSWYxZw?oc=5",
+          "summary": "콜롬비아 12월 7일 밤 촛불 밝히는 이유&nbsp;&nbsp;비건뉴스",
           "lang": "ko",
           "translated": false
         }
@@ -3398,13 +3398,13 @@
           "category": "HR & LABOR",
           "tag": "노동법·인력",
           "tag_class": "bg-indigo-100 text-indigo-700",
-          "title": "Minimum Wages in China: A Complete Guide",
-          "desc": "Minimum Wages in China: A Complete Guide&nbsp;&nbsp;China Briefing",
-          "source": "China Briefing",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPaDVQb2NYUkFYeUZ1aUhCOEFtOG9YUVB3R1IwUFMySWEzenNXalhVOHVrbUpVN0JtVXZiQXpEMHhWVzV0VHVCRHFhUnRwWFkzY0ZXMU1fVkhTN3Btb0lubFZraDFJVGs?oc=5",
+          "title": "Minimum Salary Changes Announced",
+          "desc": "Minimum Salary Changes Announced&nbsp;&nbsp;Fragomen",
+          "source": "Fragomen",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Minimum Wages in China: A Complete Guide"
+          "original_title": "Minimum Salary Changes Announced"
         },
         {
           "category": "ECONOMY",
@@ -3454,8 +3454,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1333.9,
-        "change_pct": -2.29,
+        "current_rate": 1337.12,
+        "change_pct": -2.76,
         "history_labels": [
           "12월",
           "1월",
@@ -3482,32 +3482,32 @@
           1399.64,
           1380.67,
           1368.67,
-          1333.9
+          1337.12
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "현대글로비스, 멕시코 철도로 차량 4000대 나른다…파나마 우회",
-          "source": "한국신용신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mRlFad1RrakZTeHRoWjV6T3NZU1Z5bUNBM3ljQy1JSll5dEM2cFNUUlJxZWZrRE81LVFJZk15YndfUmpRZnhmeGoxcW54TEJydm10Q3k5VVMyZko1aDgxaTJkRFhOdDNRYVNJ?oc=5",
-          "summary": "현대글로비스, 멕시코 철도로 차량 4000대 나른다…파나마 우회&nbsp;&nbsp;한국신용신문",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "파나마, 코브레 파나마 재가동 협상 착수...글로벌 구리 공급망 변화 올까",
-          "source": "국제통상신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZekhIS2VER2VqMmdNY2NRbzZXUFk3aHpIcGpHS1oyVl9VNUw3SFJtb2xWYjFrdWZzTGxpaVhxRFFfVm1DMDY4V1JVSEt5aUpSbjhPZE5BTERBZDhnZW9JVm81cXYwVW5J?oc=5",
-          "summary": "파나마, 코브레 파나마 재가동 협상 착수...글로벌 구리 공급망 변화 올까&nbsp;&nbsp;국제통상신문",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "韓 1조 투자 파나마 구리광산…재가동 협상 속 193억 로펌 방어막",
+          "title": "韓 지분 10% 파나마 구리광산 재가동 추진…공청회 국제지원 요청",
           "source": "리드경제",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mbjgxZDN2OEFSZHNFR3RDTVN1VGdXNzhmQ2p6TURXLVRDNTcxdGxZYk4wVDNnVWd3UTUtMHdvVjliV2piYTVOc2sxSmNqRVJ1MkM1MmQ0dXhPU09LMmpydzNERjU1M0FmdGxaajRzMGw?oc=5",
-          "summary": "韓 1조 투자 파나마 구리광산…재가동 협상 속 193억 로펌 방어막&nbsp;&nbsp;리드경제",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52NWEzQ09McTFhWm5tTEE3bWlEN0hmRGVUY01aWHFpaDhMRi1GSG11TndEYmdOcldEaFJnRDZURHpsc3ZmY0VsUlA0dkdBOFBtYVB6RjBzeFNKRm9QZ2F4bW84MlNJS2kzWjlmNFI3dHo?oc=5",
+          "summary": "韓 지분 10% 파나마 구리광산 재가동 추진…공청회 국제지원 요청&nbsp;&nbsp;리드경제",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "현대글로비스, 파나마운하 대체 물류망 구축 속도…멕시코 횡단철도 3차 시험운송",
+          "source": "해사신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjYVNNVEtiWV94V0dreHYtblp4UzJhOGhnTEVuX2xDeHdDc2xXMXNBTURXR1hMR25WeV9GQ2tZOGFNZVBlSmQ3TlRLQ01TVnNEQ3FZRkI1Sll0Um9obUJxc2ZZbG93NjB4NzNN?oc=5",
+          "summary": "현대글로비스, 파나마운하 대체 물류망 구축 속도…멕시코 횡단철도 3차 시험운송&nbsp;&nbsp;해사신문",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "소말리아 해적, 예멘 연안까지 진출…'컨'선 납치 시도",
+          "source": "해양통신",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Qa0FzMW1nYlV4NDFyblZSRFoyZ3RZbzRoTUJVa3hxTzZYNXRGVUViaHFqR2RvdHFFTmRVVUVjSUc2NHRaNnlGQ09mWkluNG5YakpGVlNmcC1XN3JMMklVUw?oc=5",
+          "summary": "소말리아 해적, 예멘 연안까지 진출…'컨'선 납치 시도&nbsp;&nbsp;해양통신",
           "lang": "ko",
           "translated": false
         }
@@ -3553,13 +3553,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "Global Trade Faces New Tariff Pressures as Lat…",
-          "desc": "Global Trade Faces New Tariff Pressures as Latin America Expands Expor…",
-          "source": "AgroLatam",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUExlZlFUdFB0NDA1YUN2RXcwLXIzQzdGVkxGZzhRZTRHVWdpcU9oS2hKbmVZSVJYV0pSendfODYxWlJhQTJaV2RFZTctT09FYjdTVUJ4THRleUQ3Tmt2akl3cU0yMmc1ZzFXTFg4VUdlRkpYUlBWWnMyaUxUSThXQWxYUWlMVlU4T3lhTXdzQUk3Rjc2YVBJNGdhWjM1YUNzd3RMaTFTQ3lldW1seF90WUhyaHJVeWQwMzA5X3dn?oc=5",
+          "title": "Updates on the evolving tariff landscape for p…",
+          "desc": "Updates on the evolving tariff landscape for pharmaceutical and medica…",
+          "source": "PwC",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYl9YTmtiX3NGZ194OHZsblVEenZxN1hUYjhyZ2V3cE5pV25fY0x4bnBKNzB3WHhWUlhlNU5vSW5nd3pCS2VTblM2dlFCdWU1ZC1aQXI3UEdlTU45OThMQ3RfREduc2ZFdk1PRXpQRnhyaUp2c3RTaF83ZExBZ3Q2TjBuQ2FvQ0ZOZkgycWlQcUZiUXBaYm91NUJXRXM0UGtwMmhoSDBPOW5IQ1dUbFRTQw?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Global Trade Faces New Tariff Pressures as Latin America Expands Export Opportunities"
+          "original_title": "Updates on the evolving tariff landscape for pharmaceutical and medical device companies"
         }
       ]
     },
@@ -3587,8 +3587,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 100,
-        "current_rate": 7.29,
-        "change_pct": -0.42,
+        "current_rate": 7.25,
+        "change_pct": -0.91,
         "history_labels": [
           "12월",
           "1월",
@@ -3615,32 +3615,32 @@
           7.76,
           7.53,
           7.37,
-          7.29
+          7.25
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황",
+          "title": "KT&G, 인도네시아에 전자담배 '플렉스' 출시…직접사업 개시",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ieGZBcjk5THBHZlU1ZlJhMjZzeGtpa3E3b2Y4S3hVcFluWS1Cck56M2wyNVY5cGJlZV9YbnpfOHdHRmNUMHBtMkNIWi16NVg3dXNTNFNXYWdTazZxMVpLUNIBYEFVX3lxTE9ieGZBcjk5THBHZlU1ZlJhMjZzeGtpa3E3b2Y4S3hVcFluWS1Cck56M2wyNVY5cGJlZV9YbnpfOHdHRmNUMHBtMkNIWi16NVg3dXNTNFNXYWdTazZxMVpLUA?oc=5",
+          "summary": "KT&amp;G, 인도네시아에 전자담배 '플렉스' 출시…직접사업 개시&nbsp;&nbsp;연합뉴스",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "KT&G, 인도네시아서 궐련형 전자담배 직접사업 개시",
           "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12RnFRRzZtOXJXblpVZ2x3UVZJRlZ1NFh2RFUtNTBBcFM5ZnkyZFZ0c0thdExSYVQ4RTRuN3RDR0Zlb05ydEptY2ltU0ZUbFJPWTFqWFl0ZlcyTW04RkFJQ1BmdGJVbmFLVkwxNk01bE_SAXRBVV95cUxQTExQNGlzQ0E0MllEUjctdlVnYUo4RDk0czJuQlpuTko2TFZYdk1iemtSSDFjTWtUN0w5aWZrWTlDd2xHUjJtRk02aGtWVWZEdjV3WUFEVGJBTnV6ekViNWtudG1sZFczeDVtQ3VKaGxNR3NlMg?oc=5",
-          "summary": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황&nbsp;&nbsp;연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHc095bjNUZmFwV1VCc1JTUjhobUw1MmlwTlNjd0U3WTlqcnRqbDJiZUZrdkNwS3JqVlVvMEFIb1NCaDhveDZiZHNhWlB1YWJnMXN5SW9VMnpNNzJ3THU1MEJzRmpDSWxjREpIMEJ2azc?oc=5",
+          "summary": "KT&amp;G, 인도네시아서 궐련형 전자담배 직접사업 개시&nbsp;&nbsp;연합인포맥스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "인도네시아, 2034년 첫 원전 가동…2040년 7GW 전망",
-          "source": "에너지안전신문",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zNTg5MjQyYXRQN0VSanZsSmxqM05ZaU11YnF2MmZNdi1xSTZEQmdGY24zWm5uNkFGSkNhVllHVFpLQzZzSEtoU3dHTmhkRG9hd3lyb1JJQXYwNGdyY2RacWYteDA?oc=5",
-          "summary": "인도네시아, 2034년 첫 원전 가동…2040년 7GW 전망&nbsp;&nbsp;에너지안전신문",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "인도네시아, 5년 만에 연료값 인상 검토…재정 압박 심화",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRGo0TUtUWmZVcWt3YzVobllvb19TNjVscFk3cjV4UWItczBSVThraDhvaXpwSG1pZF9zZHdidXAxejhfdzNLQkJRN1N1ekh0X29Yc0hfZ081elRkRnJJck9hVUh6TWo0WDF0YWFueVYxU0VHNGIySVFNeGRuUW95MXpqYXRad3A0?oc=5",
-          "summary": "인도네시아, 5년 만에 연료값 인상 검토…재정 압박 심화&nbsp;&nbsp;글로벌이코노믹",
+          "title": "KT&G, 인도네시아에 궐련형 전자담배 직접사업 진출",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uU0I0akJJZDNoejVQTjFjVUstN3hUcXRHZGIxR3lvdXh4TkNaWWZBdmJIUWpUUTJlbUZ4OE94azE3ZVJ0Q292WFFkTGljdDdqZ0hsMVVlWXBHUmp1?oc=5",
+          "summary": "KT&amp;G, 인도네시아에 궐련형 전자담배 직접사업 진출&nbsp;&nbsp;뉴스핌",
           "lang": "ko",
           "translated": false
         }
@@ -3650,10 +3650,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -3718,8 +3718,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 892.4,
-        "change_pct": 0.26,
+        "current_rate": 887.73,
+        "change_pct": -0.52,
         "history_labels": [
           "12월",
           "1월",
@@ -3746,32 +3746,32 @@
           986.07,
           944.18,
           939.62,
-          892.4
+          887.73
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "한화, 호주 레드백 129대 생산 준비…차체 이어 도장까지 현지화",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVE1XWEFnY2Nac282dnBidVVtNlVtZlFBTWdMcDgyYW5mQXd4TExraHlKMU42R0lHNDdPTDRqYVZxOVR6OVB2d1gzd0ZSTFNHVnFrUlczZ3FJV195dm5OQ0NXeHNXNm5pR0Iyc2VSaTROS0RPbHBKRk5tVGFUSFE4Rk0tX2p0M0R0?oc=5",
-          "summary": "한화, 호주 레드백 129대 생산 준비…차체 이어 도장까지 현지화&nbsp;&nbsp;글로벌이코노믹",
+          "title": "엘니뇨에 난리난 남반구…호주는 산불에 남미는 홍수",
+          "source": "뉴스;트리",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FcjlIcjdkVUdSRzVCejdySFdOUHJMdzVuX0Z1Q1NSYlJDaVktdEY0U1R6c1lUeklLQ241eVNZU3NnN2dFZ0d0b05yVzdvWnVYc3NPSmdoV21HbE1BbFVFUTBB?oc=5",
+          "summary": "엘니뇨에 난리난 남반구…호주는 산불에 남미는 홍수&nbsp;&nbsp;뉴스;트리",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SbVZ4b3JreTdnYmE0TzlEMlNRcG93cGxoTk5Ya19OOUJWMEZ2VGp3TV9MR1lKOFJfVHpWRVd5VG8wSDFmbjhjRXJDdWhKb1N2TWc?oc=5",
-          "summary": "趙의장, 일본·호주 순방 마무리…\"한일의회 대화채널 복원\"&nbsp;&nbsp;매일경제 마켓",
+          "title": "\"고양이 풀어놓으면 위험\"…호주, 반려묘 외출 통제법 통과",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtcVN3RWF1QWpmVGFxZHBTNHhWOGhoZzB4TG9QSDFuUmo1akZRclNTUEQ0WVdsczRyaC1kOVVYTXE0TW44dWEwN25aVzg1Q3RKVHFlb3EyMjNhMk02TWc?oc=5",
+          "summary": "\"고양이 풀어놓으면 위험\"…호주, 반려묘 외출 통제법 통과&nbsp;&nbsp;뉴스1",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "[연합뉴스 이 시각 헤드라인]",
-          "source": "연합뉴스 한민족센터",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PcmVmYXlFbl8tU3JGZVVhSjRPZFplOC1oSVdBdjJQZllHYUd0X0oxbXdwWGtobm1MUW80UVhwMUkzS1FDalV1UEIzaUp5WjE0TTVOU3NVbzIxOFVaZXB0MlJVb0tDb1laQXo2MERFMWp3aldU?oc=5",
-          "summary": "[연합뉴스 이 시각 헤드라인] - 10:30&nbsp;&nbsp;연합뉴스 한민족센터",
+          "title": "호주 사회적기업 ‘박스디비’, 농산물 공동구매로 지역경제와 먹거리 복지 실현",
+          "source": "사회적경제뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5Jd2NmOWVCa0VNNm1la1I5MVZLTzhqZzR5TGgxMXliam5VNnRsaUYzNlBOV0JhSndnNW03aTBIRQ?oc=5",
+          "summary": "호주 사회적기업 ‘박스디비’, 농산물 공동구매로 지역경제와 먹거리 복지 실현&nbsp;&nbsp;사회적경제뉴스",
           "lang": "ko",
           "translated": false
         }
@@ -3805,10 +3805,10 @@
           "category": "ECONOMY",
           "tag": "경기·금리",
           "tag_class": "bg-emerald-100 text-emerald-700",
-          "title": "호주달러, 부진한 PMI 지표에도 0.6600 상회하며 상승세 유지",
-          "desc": "호주달러, 부진한 PMI 지표에도 0.6600 상회하며 상승세 유지&nbsp;&nbsp;www.tmgm.com",
-          "source": "www.tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmlVSHptbWNpYUNsVk83U25Pb3NQZEJlb2lyNHlnUHcxMGh1TlRxbG12WTZJZUt1T3FheWRBYWRFQi1sbmxVdlZPMlRQeS01eHJaWVphVEl5LVYwN0hTXzlRRllYcEdDNGVYTkNlaS1XbDhVZjd5QkFKRzlTQ3o3Z0dmNTYwLWU0c3RwOXlyYnNsUmt6OVlabnZ4M2Z0bUV2MUJwWl9mcUxtTTJUcWo5MXZ2b0VVaUpsVThSa0F2S0VkZERmZ2VQc2JPbw?oc=5",
+          "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
+          "desc": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대&nbsp;&nbsp;연합뉴스",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xNGVLVUdWak8zUXUxc2dGQkUwcmlsNDZreUE4YzVITjFIYkNFRGZBWmhBUjlzUmxJbjR4Wnd3T0NUOUo4QUhNemZISGtZX28wQmFxMWI1LVNGVkM2Ym9zetIBYEFVX3lxTE5xNGVLVUdWak8zUXUxc2dGQkUwcmlsNDZreUE4YzVITjFIYkNFRGZBWmhBUjlzUmxJbjR4Wnd3T0NUOUo4QUhNemZISGtZX28wQmFxMWI1LVNGVkM2Ym9zeg?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -3850,8 +3850,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 100,
-        "current_rate": 844.28,
-        "change_pct": 0.09,
+        "current_rate": 836.5,
+        "change_pct": -0.92,
         "history_labels": [
           "12월",
           "1월",
@@ -3878,32 +3878,32 @@
           860.06,
           858.31,
           847.34,
-          844.28
+          836.5
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "\"한국 취업이 너무 어렵고\"...일본 일자리 찾는 청년들 [자막뉴스]",
+          "title": "마운자로만 쏙 챙기고 쓰레기 더미 한가득…한국인들 거부하기 시작한 일본 [지금이뉴스]",
           "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlNGdKZ3dXRFlBMVdDbjlfWXA5bk9OaWRzZGVreUNDRDBGZEhLeWdyUHRnQjhmNnBHckxxM0NyTERibG05TW9LMzFSaXcwOE40SldfOHJsN1RlNUJ2VEE?oc=5",
-          "summary": "\"한국 취업이 너무 어렵고\"...일본 일자리 찾는 청년들 [자막뉴스]&nbsp;&nbsp;YTN",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42ZWN4NDc2WkZaUlJHdHU0NUw1OHZtNndTQ2M1b0MzbW1mUm9Ga21TU3ZlS0dTUFE0cEY1cFRGM0JIZWVwLWhRdjNMT2tabWlocFltNTE5Mkd2cFlVZl9pRXliaVdzQXFPaFVOUVliSUZsUU04SkE?oc=5",
+          "summary": "마운자로만 쏙 챙기고 쓰레기 더미 한가득…한국인들 거부하기 시작한 일본 [지금이뉴스]&nbsp;&nbsp;YTN",
+          "lang": "ko",
+          "translated": false
+        },
+        {
+          "title": "나우즈, 데뷔 첫 일본 팬미팅 성료",
+          "source": "bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02b0FqTm1LaVBMemY2aUVuV1BrZEpqUDRvblNOeWdYa1VWRFdyTUh2SV9nSVJnSi14RzZiVGptM0pyaVJheTlBd2ExVlJxSHd5a0VOLTR6TXBGbVo4WTFuV0poTUc?oc=5",
+          "summary": "나우즈, 데뷔 첫 일본 팬미팅 성료&nbsp;&nbsp;bnt뉴스",
           "lang": "ko",
           "translated": false
         },
         {
           "title": "일본 야구, 주루 코치 박스 이탈 막아 '사인 훔치기' 예방",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RbU12dmJTaTVLemJOVjRuQVJiVEcxWThrZDlVQWRrSHg1cUItV25ZZ2lxWm03elYzU3ZaeTFtWUF3Z1NrS1NHSm1sZGZEMkNYcllwX0c3Zmg2TkJwWlB0eNIBYEFVX3lxTE9RbU12dmJTaTVLemJOVjRuQVJiVEcxWThrZDlVQWRrSHg1cUItV25ZZ2lxWm03elYzU3ZaeTFtWUF3Z1NrS1NHSm1sZGZEMkNYcllwX0c3Zmg2TkJwWlB0eA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtaV92WlJlU2tKS0s0LUFNZDhRcEdyei1YSlZ6OENOSGpucjNHMk1BMTRsQlUtdWlIQ3VGSklkZWlXU281UmxjZDVnR2xPeVA2VTdOVUlpLWNPNXfSAWBBVV95cUxPUW1NdnZiU2k1S3piTlY0bkFSYlRHMVk4a2Q5VUFka0h4NXFCLVduWWdpcVptN3pWM1N2WnkxbVlBd2dTa0tTR0ptbGRmRDJDWHJZcF9HN2ZoNk5CcFpQdHg?oc=5",
           "summary": "일본 야구, 주루 코치 박스 이탈 막아 '사인 훔치기' 예방&nbsp;&nbsp;연합뉴스",
-          "lang": "ko",
-          "translated": false
-        },
-        {
-          "title": "일본 소비자를 직접 만나고 K-브랜드의 새로운 비즈니스 기회를 만드는 대규모 이벤트 ‘K-TRENDS TOKYO’ 첫 개최",
-          "source": "국민기자뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEV0N1TzQ5NHZfd2dfdzNJQXVQTnU4dGxDZVRhazBHWnh1Z3lXc3llOHdXZGxLak1GNkZkekpWYkc0VVIxenFSRTBkazlPZFBIS0VLTDVGNTJ4VGJrSUIyLVRkRdIBZ0FVX3lxTE5odHV5SUx6SGdKREJXODFjdTFnV1g3QlRBR0xnaEhmOGZTcjlSai1BQ1FzcTVOYk1ncVpHVmNiRmNKdXA0eE04R2RhSUNLM2lGVzFwbFhGUFQ2WXpQOHdkUVpONTN2QXM?oc=5",
-          "summary": "일본 소비자를 직접 만나고 K-브랜드의 새로운 비즈니스 기회를 만드는 대규모 이벤트 ‘K-TRENDS TOKYO’ 첫 개최&n…",
           "lang": "ko",
           "translated": false
         }
@@ -3913,10 +3913,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국…",
-          "desc": "중국차, 전 세계 39개국서 일본차 점유율 추월… 독일·브라질 등 올해만 14개국 신규 역전&nbsp;&nbsp;다나와 자동차",
-          "source": "다나와 자동차",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2T1ZxUnktb2tXYVRPTUdWS01fQ0JwWXl2T0lidXk4T0VGY0E0OTNiVEtOa2xnaFh1M3ZvMnpmLXZUNW1ERGhrWWhxWXFQTTNZTjJ4SXZibl94N0ZNTkRLRzlkLVNBUW1PTnZYdjFNNnc4QQ?oc=5",
+          "title": "한국 중국 일본 하이브리드차 미국·유럽 시장 공략 본격화, 현지화로 글로벌 생산거점…",
+          "desc": "한국 중국 일본 하이브리드차 미국·유럽 시장 공략 본격화, 현지화로 글로벌 생산거점 재편 활발해져&nbsp;&nbsp;비즈니스…",
+          "source": "비즈니스포스트",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kNTRZeHBLU2hKTlVMcUVwYzhyNnhFUEVLYnBncExKM2pUZlh2UGlkZ0RQQVdQQzg4cFBUdzUwdXFCUGRpOXJ5bk1mZUtDdXUybklyNTA0ajFBSWNiaG1RcFFmX1ViOVh5VHZKanBidDRGWEk?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -3925,22 +3925,22 @@
           "category": "HR & LABOR",
           "tag": "노동법·인력",
           "tag_class": "bg-indigo-100 text-indigo-700",
-          "title": "Minimum Wages in China: A Complete Guide",
-          "desc": "Minimum Wages in China: A Complete Guide&nbsp;&nbsp;China Briefing",
-          "source": "China Briefing",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPaDVQb2NYUkFYeUZ1aUhCOEFtOG9YUVB3R1IwUFMySWEzenNXalhVOHVrbUpVN0JtVXZiQXpEMHhWVzV0VHVCRHFhUnRwWFkzY0ZXMU1fVkhTN3Btb0lubFZraDFJVGs?oc=5",
+          "title": "Minimum Salary Changes Announced",
+          "desc": "Minimum Salary Changes Announced&nbsp;&nbsp;Fragomen",
+          "source": "Fragomen",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Minimum Wages in China: A Complete Guide"
+          "original_title": "Minimum Salary Changes Announced"
         },
         {
           "category": "ECONOMY",
           "tag": "경기·금리",
           "tag_class": "bg-emerald-100 text-emerald-700",
-          "title": "일본은 웃고 중국은 흔들렸다…엇갈린 亞 경제, 한국 수출에 변수 되나",
-          "desc": "일본은 웃고 중국은 흔들렸다…엇갈린 亞 경제, 한국 수출에 변수 되나&nbsp;&nbsp;:: 위즈경제 ::",
-          "source": ":: 위즈경제 ::",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MS00LWJ5NmEtYXVMR05fWHl4dTRva1dDQ0tBcmdsNEVwdjNLWjVFamkwUDR0R09CNXFIVG1HU1BJN091eFZJYW1LcWlpSER1X1J4NA?oc=5",
+          "title": "[11월4주 글로벌 증시 캘린더] 한은 금통위·미국 PCE·GDP…추수감사절 휴장…",
+          "desc": "[11월4주 글로벌 증시 캘린더] 한은 금통위·미국 PCE·GDP…추수감사절 휴장 변수&nbsp;&nbsp;https://ww…",
+          "source": "https://www.theconnectmoney.com/",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96eU9NbVpYcWstenFWQ1g0cmxad1owbUh6Q0JHQ2xyaUlMNDBwUUgzUTBUc1ZNUEpQRlotbG9jck9LRlVadG1pbS1CYm9sQWZjaHlOcm1XeTZMb3hmRUU2SA?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -3949,10 +3949,10 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "[칼럼] 15% 관세 제안, 끝나지 않은 한미 통상전쟁…숫자보다 중요한 것은 협상력…",
-          "desc": "[칼럼] 15% 관세 제안, 끝나지 않은 한미 통상전쟁…숫자보다 중요한 것은 협상력이다&nbsp;&nbsp;케이에스피뉴스",
-          "source": "케이에스피뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9RQWc2THEwZVkzaEd2OV8yMW04WktZM2kwbkoxcU4tNkl2cEkwMVM4QkdBcFNFWlppekJna1U4OG1MMmNN?oc=5",
+          "title": "[글로벌 자동차·통상] 캐나다, 미국 관세 압박에 ‘중국 자동차 협력’ 카드…북미…",
+          "desc": "[글로벌 자동차·통상] 캐나다, 미국 관세 압박에 ‘중국 자동차 협력’ 카드…북미 자동차 생산질서 재편 가능성&nbsp;&nb…",
+          "source": "코리아포스트 한글판",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SY0stR0xQUm9fYktrd3NZVVVPU0dSVUxVT1dzczZWQlJ2TTF0T29YclZVZ2E0d2Y4b2F4SDVPNmd2MWt6bnVYcmJTbmRjUzN5UFE1djdXdWZ1T1BQWDdsRm4xTF9uSG9JUmUzUVdR?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -3981,8 +3981,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 1042.26,
-        "change_pct": 0.12,
+        "current_rate": 1035.65,
+        "change_pct": -0.63,
         "history_labels": [
           "12월",
           "1월",
@@ -4009,32 +4009,32 @@
           1080.39,
           1057.34,
           1044.91,
-          1042.26
+          1035.65
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "싱가포르 외무장관 “2027년 아세안 의장국 핵심은 ‘심화된 통합과 더 넓은 파트너십’”;Singapore Foreign Minister: ‘Deeper Integration and Wider Partnerships’ Key to 2027 ASEAN Chairmanship",
-          "source": "글로벌휴먼타임즈",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wVlJOVmxkUkdCdUN1VmlWVW1LclpRNlNwcVhOWEdWdzU3ZUdoR3dRNkdXbzF6M3p4OTdWUGhGRXJPTTlIWVdRMm5qcDdYak1FczRwUUhPTjQ5dWZwRThfc0NhSWlTRkFzUjlHNnNadzl5Zw?oc=5",
-          "summary": "싱가포르 외무장관 “2027년 아세안 의장국 핵심은 ‘심화된 통합과 더 넓은 파트너십’”;Singapore Foreign Mi…",
+          "title": "코스모시, 싱가포르 팬심 접수!…'AFA Singapore 2026' 성료",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ub0FubHN2UHdFYmFwRVg3dGc0UFlBb00tM3EyTEZiTkVIUk9uSjVoalNDampWc0NTaTg1UjBNU1lBaHhmMmgyeDhYcDIxQQ?oc=5",
+          "summary": "코스모시, 싱가포르 팬심 접수!…'AFA Singapore 2026' 성료&nbsp;&nbsp;전자신문",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "코스모시(cosmosy), 'AFA Singapore 2026' 출격…싱가포르 현지 팬들과 소통",
-          "source": "CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UkpBX0pPbTZtTlAtY2gtUHU4UWd0dTVqellDcTNZc0VrNWo5NmEtT3lmay1md1JfUmtFcXFjLW0tWHJmcTZmTF9WS19FMXd3OVVHbUZNdGdjMURWLS1qMi0zTUp0bjlV?oc=5",
-          "summary": "코스모시(cosmosy), 'AFA Singapore 2026' 출격…싱가포르 현지 팬들과 소통&nbsp;&nbsp;CBC뉴스",
+          "title": "싱가포르·사우디 ‘원유 비축 협정’ 승자는 누구?… 위기 시 우선 사용권이 변수",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLV81cGh1Vl8yTW1Ec0pTeExqWjhvRHVLMDZTYV9wa09UT1ROOWFDOGVyWTUxbGppRV95ajZQd1E4RWREY05KOXphWGx4YU5ETi1LZldmbDFLbVJTTVI1R2NWTS1JcTJwQVVfWWZEellFa2g0QUFfU01mTW5hd1QwRmxpanp0alVu?oc=5",
+          "summary": "싱가포르·사우디 ‘원유 비축 협정’ 승자는 누구?… 위기 시 우선 사용권이 변수&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "제주 한돈, 싱가포르 넘어 글로벌 시장 공략…수출 경쟁력 확인",
-          "source": "한국영농신문",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GdFN3TG5xWFpaaEtxeHptbkRpU0hjN2tNel8zUzVoUjVkNUNqQzVXQmgxMHFmRE9KSTFSQkQwTWVaZ0xvZWdSck1rQngxVTRFQUZhRHVDTmJyUk40cXpwTjhvZDlCY0hSR0k2Nm9R?oc=5",
-          "summary": "제주 한돈, 싱가포르 넘어 글로벌 시장 공략…수출 경쟁력 확인&nbsp;&nbsp;한국영농신문",
+          "title": "아모레퍼시픽 \"녹차 성분으로 피부 장벽 지킨다\"",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IMC10c2plcU5tSFVyMDhYeHNlRVJTdWxHX09VSWtrcXZNZzVxcTdQMHdVeWh2Y2JxZ2tCcWhVN1VJQWluSmNzaDNiOHh5WVhCWE1qY2laU0JWTzZvOGZ3TdIBYEFVX3lxTE1IMC10c2plcU5tSFVyMDhYeHNlRVJTdWxHX09VSWtrcXZNZzVxcTdQMHdVeWh2Y2JxZ2tCcWhVN1VJQWluSmNzaDNiOHh5WVhCWE1qY2laU0JWTzZvOGZ3TQ?oc=5",
+          "summary": "아모레퍼시픽 \"녹차 성분으로 피부 장벽 지킨다\"&nbsp;&nbsp;연합뉴스",
           "lang": "ko",
           "translated": false
         }
@@ -4080,13 +4080,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "Section 301 Tariffs of 15 to 40 Percent Propos…",
-          "desc": "Section 301 Tariffs of 15 to 40 Percent Proposed on 14 Trading Partner…",
-          "source": "Sandler, Travis & Rosenberg, P.A.",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakdGSXJJZVdmUFBmbUZmWjI0VmtlQjhGMTlpY1d3eDhwZkdaV0dzdUdOQ3BJRWp4VEIyWG1PdHl2TTNhTDg5UkhJNW41Z3NzWkdYMWpVdkk2cmVFU1F6c3lvSFU4NnFwck1IX3Zmdkw5c0paUEkzelNXSGxaeWtsejhERjYwNlEybEZqVE4zQW1GNXVfOWRYWC1laC14eU1HRFBSUEtSYnI3bF95Y1JIYTdsWXRTcll0RXZ0MmljUjBwUXNJUzk5bUlkbEVvcW43eDJERzNrbVU2Q2c?oc=5",
+          "title": "US tariff proposals threaten further disruptio…",
+          "desc": "US tariff proposals threaten further disruption to automotive supply c…",
+          "source": "Automotive Logistics",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUdWVUVwMWpSaDZMZ1ZjUTAycVVobGdIeURJZnBGWVBGX1hlOXgwTF9neXNmWDFKMk1fWkhkRTV5TGRuc2J4VlR5OGZBVERKTWVrMlM0cThjd0xFMVBYTzNxMUZDSlpiNUs0eDJOalZNU1UzX2huRTRXVHh4djNRZHJCTWp4dHRabkUwVVJyS09US3l0MEt4c2tlZUtwano5SFMtRDZRc2JoUnphUWVGVXNUWEpGLWNxMG5nZ3owOGxkVWpU?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Section 301 Tariffs of 15 to 40 Percent Proposed on 14 Trading Partners"
+          "original_title": "US tariff proposals threaten further disruption to automotive supply chains"
         }
       ]
     },
@@ -4112,8 +4112,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 323.64,
-        "change_pct": -0.96,
+        "current_rate": 324.27,
+        "change_pct": -0.77,
         "history_labels": [
           "12월",
           "1월",
@@ -4140,32 +4140,32 @@
           342.07,
           330.91,
           329.42,
-          323.64
+          324.27
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "“폰 하나로 말레이시아 400만 매장 뚫는다”… GLN, 17개국 결제망 완성",
-          "source": "스마트경제",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15eEwtSTZKWnlmUy0yMmotbnF0Q2J0RFpQSnJmYVRWSWktUlRid3NNU1BwanNlRHljeENWZC1hU0lKSHNLY3d1QVpvcUFrZ2FqNmxKYldlNFljLVpxaVVxUklhTUFlZ0JpbHJYVktxVFk?oc=5",
-          "summary": "“폰 하나로 말레이시아 400만 매장 뚫는다”… GLN, 17개국 결제망 완성&nbsp;&nbsp;스마트경제",
+          "title": "말레이시아 시장개척단 40억 원 수출계약",
+          "source": "원주투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01ZGM0bWIwQTZtNDNIU1lZc1RZZVhwcU1jZUVDOEN4WS12UGxWRFVvemhrU2hUZHlvR05nVWFxTGtqTGM4VlAta2NJcnpHaFBhaXB6bmcycTc5Zkd6WU5XUUhvY3Eyc053RmpKaGRCcmc?oc=5",
+          "summary": "말레이시아 시장개척단 40억 원 수출계약&nbsp;&nbsp;원주투데이",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "GLN, 말레이시아 QR결제 서비스 개시…글로벌 결제 네트워크 17개국 확대",
-          "source": "나눔경제뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZay1SbGt0ZEdjWlRzeVc3M1RuUV80X2dmOVY3bVZlMUFFbkFuYm1zZVVsaFlkN0FsUkRQX3Rodlppak1xUWIwdFIxSUN6QVpUWWJYVVFVc1VHd19qZWc4NTRkczJuMnF2R2luQg?oc=5",
-          "summary": "GLN, 말레이시아 QR결제 서비스 개시…글로벌 결제 네트워크 17개국 확대&nbsp;&nbsp;나눔경제뉴스",
+          "title": "Immigration FC 2026/27 스쿼드: 말레이시아 슈퍼리그 출전 선수·등번호·기록 | All Football",
+          "source": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMM25lajM1UHRyUDhfUG40UVB3ajVEaEdqY2M3MWtkX2tJSnBaaU55VmlpZVVoVW1sYkw1eWV4T2pLRGZuRDZjS00zbld0NVNUa2RyN1pnVmNid2c?oc=5",
+          "summary": "Immigration FC 2026/27 스쿼드: 말레이시아 슈퍼리그 출전 선수·등번호·기록 | All Football&nbs…",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "말레이시아 조호르의 딜레마: 시민의 요구 대 하이퍼스케일러 데이터 센터",
-          "source": "IDNFinancials",
-          "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPcnFqbzlyd3d4dU1xLXY4blZLelFhR3hZSjlqNG1TZl9fc1FsMjMwX3J2QVRsa2VjNzB6aFBibWg0UHJLdHdjTHBuZHVKbTZjRERETG03ckEzYVd1RUN0TXYya2NGVloyXzhyZVZfMXJCLTBvd3pxc1BVMDNiZVhMVDVtZ2VwSlliVTF6eEpFR3RqUHVJeU1fcUNIYWdyRnVJZGtmLUlaWWJRd0hZV3lZWlRGdklpS3hyeGRmUGFPa2NzNjlsS2dHY3NtSXBqLUQ5NEZldVdneWFfQXNvTFlRQ2xJY1VJbUdSaUtYdmxZQVRKQVlNOXZGTU4ydDhJUnBSd1VzWEhWNlhvOFptZXNfMDdoRVBQVFN1cHB2ZXJ4Z3J1SHNpLWlxQmdDcGxvdHFXS3FPdTlhQk16LUdTRklXREZlbmp4c3d6OS1iYmJjNjVWa21PZnVxWkJMUjZwcE8weWp4YUtOU2hOQkU0RGtRSFZuaHAxT3kwaERENG5CVWhmeGg4MmFITjFzYWV2ck1PSWV1eV81dTlONWI1OVhTZU1CZ1lVSjB5bURrZDRIdjV5SXRwYll1WUMwMERscU5lMEFaZ21DN2U4dw?oc=5",
-          "summary": "말레이시아 조호르의 딜레마: 시민의 요구 대 하이퍼스케일러 데이터 센터&nbsp;&nbsp;IDNFinancials",
+          "title": "말레이시아 할로겐 샤리아 비트코인 ETF 12월 2일 상장, 6조 5천억 달러 이슬람 자본의 금고가 열린다",
+          "source": "네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMXZhZmNyTkxmU0pkMmhBeXI2NHNqWnl1S0YxaHVNWWhpbXUwZ1pfcXU1WDM2SDlzN1lrSE9vOENpNi1ieEJKUHQ0WU5NYW4wbWZIVkVJekhWNTdEX1VjcEdob3FZWFJ1SE9GQlNDbXJRNGFVbWEyMWZpa1AwVVhsbUdYQUNBbzVJcmFBbA?oc=5",
+          "summary": "말레이시아 할로겐 샤리아 비트코인 ETF 12월 2일 상장, 6조 5천억 달러 이슬람 자본의 금고가 열린다&nbsp;&nbsp…",
           "lang": "ko",
           "translated": false
         }
@@ -4243,8 +4243,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 39.53,
-        "change_pct": 0.22,
+        "current_rate": 39.38,
+        "change_pct": -0.39,
         "history_labels": [
           "12월",
           "1월",
@@ -4271,32 +4271,32 @@
           41.63,
           40.27,
           39.65,
-          39.53
+          39.38
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "태국 해군, 호위함 외압설에 \"소송 대응\" 경고…위원회 4곳 해산하고 재입찰 강행",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa1lzckhqZHVIcGt2YzBsblFocVRjSDdOdTRzSU41TlFYbm1scmNUYXZYTUtQQjJDRzk4MGN5eGlDS1hPUkZnblNkSGZtVTZSSnlGRkRuTzRZU1R4Sk5fX3VUbTl2dnRpODhsYnRjdlJmX0l0MzVJZGJyUlJVbEU4Rm9XYzZwSEMx?oc=5",
-          "summary": "태국 해군, 호위함 외압설에 \"소송 대응\" 경고…위원회 4곳 해산하고 재입찰 강행&nbsp;&nbsp;글로벌이코노믹",
+          "title": "메디톡스 태국법인, 방콕서 현지 의료진 교육",
+          "source": "메디포뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HR1hLNVVFRi1WN3RLcUlnZFpwRFlOaXdRcmdGTmV3Z20yZTJCQUpPZ0FOUTlqZ2JlVTVoNHlkX1ZfbHJvT2kyNnJrX3N2TUd6Qi0xeVNOSThSR0RNOTNfaHhkWTc?oc=5",
+          "summary": "메디톡스 태국법인, 방콕서 현지 의료진 교육&nbsp;&nbsp;메디포뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "태국·필리핀 정부 5곳 뚫렸다…\"베트남 연계 해커, 남중국해 정보 노렸다\"",
-          "source": "하이테크정보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9meXZkN28zbUI0WnhtZ203WTUtVnBYOHdMSWdIWkNtcHlnZ0tHR3c2RzVrd1lweWZ0dWxYRmFGUFJReVJ0V2FFb2JMQl9VbGJOS0tHSWJTT2Y4RkNFV3RQZE5RUEMxR1hNVEE?oc=5",
-          "summary": "태국·필리핀 정부 5곳 뚫렸다…\"베트남 연계 해커, 남중국해 정보 노렸다\"&nbsp;&nbsp;하이테크정보",
+          "title": "미얀마 희토류 광산 590곳으로 급증...태국, 광산용 화학물질 수출 금지",
+          "source": "임팩트온",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kb3QtX1JELU1ZRW50YlNneVVEanZLMGRpUmk0OVgzN2poZnZhd0FSMTZFbVlidTB4d2IybG83MktsUUJrcjJDUTNLM3VDdERHS0NzVkhEaVdLbjF5Y2pjZE11MW1BOVVYUmc?oc=5",
+          "summary": "미얀마 희토류 광산 590곳으로 급증...태국, 광산용 화학물질 수출 금지&nbsp;&nbsp;임팩트온",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "'태국서 신부 데려와야'...룰루레몬 창업자 '망언'",
-          "source": "OhmyNews",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZSnZjV3lvMlI1VnA2SklQY0V2S25NNEZRMHB5aVNYUzlHTXREcEUxNmhhbDA0NUw2TWdkc3pfMHl4a09IVHRzWVdYZFJnR0o1MFluOTNsX3k0aGU3TVR2LUpsUzFRbl9jMmZNazNiX2Zwc3N4cmR30gF0QVVfeXFMTWNDeHl0a2pJT25tUVF3VnR0YzBOdm96Ty0wWGZTbmtiTW05RXlRRXhVNEZlWXdvaUdzZUF0MmpJSUVqREd2UU4ta0pITFRJUWZnenl3WlhxS3Z0cmhFdUhUWmlxOVJjRTByUzhwRzQxc0VQWWE?oc=5",
-          "summary": "'태국서 신부 데려와야'...룰루레몬 창업자 '망언'&nbsp;&nbsp;OhmyNews",
+          "title": "경남도, 신선농산물 중국·태국·홍콩 홍보·판촉전 진행",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oTUgtOXZUN1Awd0dueUJBYjhjY042Sm9qZEU5XzBxRG1jM1JsUkVGSU9xTl9lSjZ4VDB0RDcxQ1NyVHpwS2t1bjNHMHBVQ1ZTR1ozWWo2U1BkZw?oc=5",
+          "summary": "경남도, 신선농산물 중국·태국·홍콩 홍보·판촉전 진행&nbsp;&nbsp;브릿지경제",
           "lang": "ko",
           "translated": false
         }
@@ -4374,8 +4374,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 100,
-        "current_rate": 5.17,
-        "change_pct": -0.72,
+        "current_rate": 5.18,
+        "change_pct": -0.44,
         "history_labels": [
           "12월",
           "1월",
@@ -4402,32 +4402,32 @@
           5.28,
           5.2,
           5.19,
-          5.17
+          5.18
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSeG1laEZMX2hCMnBCUUx1S1VwRnVGRUxNTWxPTmVEbW8tUE9LMkljbXExNER6elVUbXVEeGE2VW1IYzdvTElpWWpySVUzQ1FpRHl5NkRnQUJtQVhRaG91ZkR3QkdwVjRHX2NEN3RwdjF3YmPSAXhBVV95cUxNd3VjVGhYYjFOZ1k5U2VCd2ptQWw4dmQtXzNSYlVhZ1FQQlBwTFk4RG5FbE1KbTY5LUQ0NWIyS2psYWFjbEp1cHdORUItSjBYaWt0S1Y5RmdoOFc5R1ZIVEE3YS01cFJiT0taNmp3T0RJSFdtR3NGWnk?oc=5",
-          "summary": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발 - 머니투데이&nbsp;&nbsp;머니투데이",
+          "title": "베트남 “2045년 1인당 GDP 3만불 달성 가능”…국책연구소 발표",
+          "source": "인사이드비나",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qNFk4a2h5dGJ2OFdxbjhkbWVhajNSRlVhclNIM3otTjA1YjJDbG5INkVHbEIwNV9CSGJxTWFaaVlGU3NGdEF6V0tWWGdwMG9obHRHSFE3cTNOSmttckpoTnZiUGc1VTZGQlpSVg?oc=5",
+          "summary": "베트남 “2045년 1인당 GDP 3만불 달성 가능”…국책연구소 발표&nbsp;&nbsp;인사이드비나",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "김정관 장관, 응우옌 타잉 응이 베트남 중앙정책전략위원장 면담",
-          "source": "아세안익스프레스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53bzZ3M1RKN2Q0Vm51MV9NdjFocERSY3ZzdWFERGpIeEtxREx3aHp3Um9ieU5ZVkZtVUw4UkplVV9QYjhhNXY3NTkzZWZKdG9tSHVlVkZRR3RwczVBZGV3aEZIUEVwMHV0?oc=5",
-          "summary": "김정관 장관, 응우옌 타잉 응이 베트남 중앙정책전략위원장 면담&nbsp;&nbsp;아세안익스프레스",
+          "title": "삼일제약, 베트남 생산 점안제 국내 허가…CDMO 사업 본격화",
+          "source": "히트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hbnQzVkhIWkJaR0JHN0RvSWo4ZkFGVTExdkFVMV9vZUFFOElCZl9qSl9sNWV5UXNpSE5JeFE3dlhtYXNnRjB2YjIyeE5HdEdFV0xNNHJ1Ny04dGU3UWpILVNxY3o4TzN3dlo4?oc=5",
+          "summary": "삼일제약, 베트남 생산 점안제 국내 허가…CDMO 사업 본격화&nbsp;&nbsp;히트뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "비공개 대화방 유출되더니…베트남 미인대회 우승자에게 무슨 일이",
-          "source": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WTGxNbHcyckdqYkJEcnlPdDh1TnZES2RzUzdMVEJqXzRoMVVFTXNnZ1dRelBHRll5T1hTTXhCYnZUZkdTYXRmeWZQMzEteDdqaEw3U21RZVNoUQ?oc=5",
-          "summary": "비공개 대화방 유출되더니…베트남 미인대회 우승자에게 무슨 일이&nbsp;&nbsp;파이낸셜뉴스",
+          "title": "삼일제약, 베트남 점안제 공장 韓 GMP 기준 통과…글로벌 CDMO 사업 탄력",
+          "source": "팜이데일리",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yV0ltY0h3WE9uNVpDZmphZnhGNlA0RWZLcHVxNE9CRVZ1b0ZhZG5hZXVpZWlsSklpMWs2VWIwQkVIb0N5TnB0MVExN0NkZk8tTU9kbE1jeUVhSngzOTN5VHBaM1lZcUp5R2hnVktn?oc=5",
+          "summary": "삼일제약, 베트남 점안제 공장 韓 GMP 기준 통과…글로벌 CDMO 사업 탄력&nbsp;&nbsp;팜이데일리",
           "lang": "ko",
           "translated": false
         }
@@ -4437,10 +4437,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -4449,13 +4449,13 @@
           "category": "HR & LABOR",
           "tag": "노동법·인력",
           "tag_class": "bg-indigo-100 text-indigo-700",
-          "title": "1,518 Laid-Off ECCO Vietnam Workers Get Union…",
-          "desc": "1,518 Laid-Off ECCO Vietnam Workers Get Union Cash Aid as Ho Chi Minh…",
-          "source": "Metaintro",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTRQS19adnExZlE0aW5iM29aZG95c0VrTTNfOV9HZmtCZ1M5UVJCblR5d0hqNnY5UUVjdmxSc09acmM5N1h0dFZhdWdnSlRJX3pSZ0hZanYzX1QtU1RDbG5mWGUycWpDcWoyWDB1bjNzRkNFdnFJUGRTOU5OUWdFdzlSWQ?oc=5",
+          "title": "Minimum Wages in China: A Complete Guide",
+          "desc": "Minimum Wages in China: A Complete Guide&nbsp;&nbsp;China Briefing",
+          "source": "China Briefing",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPaDVQb2NYUkFYeUZ1aUhCOEFtOG9YUVB3R1IwUFMySWEzenNXalhVOHVrbUpVN0JtVXZiQXpEMHhWVzV0VHVCRHFhUnRwWFkzY0ZXMU1fVkhTN3Btb0lubFZraDFJVGs?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "1,518 Laid-Off ECCO Vietnam Workers Get Union Cash Aid as Ho Chi Minh City Factories Hire"
+          "original_title": "Minimum Wages in China: A Complete Guide"
         },
         {
           "category": "ECONOMY",
@@ -4505,8 +4505,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 40.84,
-        "change_pct": 0.96,
+        "current_rate": 40.58,
+        "change_pct": -0.62,
         "history_labels": [
           "12월",
           "1월",
@@ -4533,32 +4533,32 @@
           43.52,
           42.4,
           41.04,
-          40.84
+          40.58
         ],
         "source": "Yahoo Finance"
       },
       "headlines": [
         {
-          "title": "희비 엇갈린 대만 지방선거…집권 민진당 '탄력'·국민당 '고민'",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUMFNtVTZUa0dOLUVTNkU0MGhaRFh2QWpvT3JSby1pN1ZVMTdQSy1TYjVGckpQdkdOczZCeVZWT2Z3eDkyNW5ZZDFvWFZtZUZUeUlpTWEwZ2Z5R19SV0x0bdIBYEFVX3lxTFBUMFNtVTZUa0dOLUVTNkU0MGhaRFh2QWpvT3JSby1pN1ZVMTdQSy1TYjVGckpQdkdOczZCeVZWT2Z3eDkyNW5ZZDFvWFZtZUZUeUlpTWEwZ2Z5R19SV0x0bQ?oc=5",
-          "summary": "희비 엇갈린 대만 지방선거…집권 민진당 '탄력'·국민당 '고민'&nbsp;&nbsp;연합뉴스",
+          "title": "대만 지방선거: 국민당, 중국 정부 비판해 온 여당 후보 꺾고 타이베이 시장직 지켜",
+          "source": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42LVhRYnRncTF4N2JXYWs4SE9CaG5GbnNhckdmVlNyWjkwaVFIRHpKS1BQX252amhwNW9nNnlrcWpQV29FYmFKaDFZdmNYVC1PZXE2elR0SVNYck1PZ2fSAWNBVV95cUxNdGRnd3lJQnlFMkM2YUhNSkF1ZFNxSjNlU3g3TzJOYlFEMWM4aXd3anc3VExXaUxVcENrNkRLemRaVUNIMDBHVkttc3FSbC10cl9rem9ROUFuTGZQN1A0N1plQ0k?oc=5",
+          "summary": "대만 지방선거: 국민당, 중국 정부 비판해 온 여당 후보 꺾고 타이베이 시장직 지켜&nbsp;&nbsp;BBC",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KMy1SV1dxaWIyMFA0akxITHRmRW1fRmtlZUVORWh0c25RS1ZzeU9FeV9GSXF5dnM3TDhlZG45VU13TFRtdnhfRndsaHpxMGdjQVhfTXBKd2g2QWp3OVRNX1JJUTNlMUE?oc=5",
-          "summary": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세&nbsp;&nbsp;연합뉴스TV",
+          "title": "‘민생’ 내건 대만 민진당, 12년 만에 최대 성과…국민당은 ‘친중’ 역풍 고민",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kamhiUWt4aXNLYURZLTJMcVllems1UjlRdVJHeWJ4b2NSRzNFWjJOVWQyMnNFWC1KQmpmaVQ5Ykt0X0hwSWxSdU00ZGN6Wk1aLTVqajA2em5FcEFETEdEQUlTUEZadkJWcmxGNkNHM2VIaHVq?oc=5",
+          "summary": "‘민생’ 내건 대만 민진당, 12년 만에 최대 성과…국민당은 ‘친중’ 역풍 고민&nbsp;&nbsp;한겨레",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "리투아니아, 대만 대표처 지위 철회 경고…中과 관계 복원",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZjRyampLdjlVel9mUzRRSG0yQTk1R0NhNGdKYmhvdjBGZ0o3MnQzZzRhQWxNbEQ2WjIwMjA3U0QyUlVNV1BIZF9BQ0ZzY1h0TFRtSmFTRXJWcUtpZ2ZmX2VRczUxY1dQTFVyR1lpNXB2Q0ZZcy1VNF9Pc1B3UVhXRXNFMFJ2XzA?oc=5",
-          "summary": "리투아니아, 대만 대표처 지위 철회 경고…中과 관계 복원&nbsp;&nbsp;글로벌이코노믹",
+          "title": "‘반중’ 민진당 대만 선거 약진…중국 “그래도 통일이 대세”",
+          "source": "중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EcnNsLXlPblRobGJtUGlBNjAtLTJmcmJYTlp0cWdDdUc4dUczRVoyVWhILThVTTk3Vi1HMnhGUlZVcFpOTmMwNDF2cEw2U1ZsRkNUbUpB?oc=5",
+          "summary": "‘반중’ 민진당 대만 선거 약진…중국 “그래도 통일이 대세”&nbsp;&nbsp;중앙일보",
           "lang": "ko",
           "translated": false
         }
@@ -4604,13 +4604,13 @@
           "category": "MANAGEMENT",
           "tag": "관세·공급망",
           "tag_class": "bg-amber-100 text-amber-700",
-          "title": "Section 301 Tariffs of 15 to 40 Percent Propos…",
-          "desc": "Section 301 Tariffs of 15 to 40 Percent Proposed on 14 Trading Partner…",
-          "source": "Sandler, Travis & Rosenberg, P.A.",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOakdGSXJJZVdmUFBmbUZmWjI0VmtlQjhGMTlpY1d3eDhwZkdaV0dzdUdOQ3BJRWp4VEIyWG1PdHl2TTNhTDg5UkhJNW41Z3NzWkdYMWpVdkk2cmVFU1F6c3lvSFU4NnFwck1IX3Zmdkw5c0paUEkzelNXSGxaeWtsejhERjYwNlEybEZqVE4zQW1GNXVfOWRYWC1laC14eU1HRFBSUEtSYnI3bF95Y1JIYTdsWXRTcll0RXZ0MmljUjBwUXNJUzk5bUlkbEVvcW43eDJERzNrbVU2Q2c?oc=5",
+          "title": "US tariff proposals threaten further disruptio…",
+          "desc": "US tariff proposals threaten further disruption to automotive supply c…",
+          "source": "Automotive Logistics",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUdWVUVwMWpSaDZMZ1ZjUTAycVVobGdIeURJZnBGWVBGX1hlOXgwTF9neXNmWDFKMk1fWkhkRTV5TGRuc2J4VlR5OGZBVERKTWVrMlM0cThjd0xFMVBYTzNxMUZDSlpiNUs0eDJOalZNU1UzX2huRTRXVHh4djNRZHJCTWp4dHRabkUwVVJyS09US3l0MEt4c2tlZUtwano5SFMtRDZRc2JoUnphUWVGVXNUWEpGLWNxMG5nZ3owOGxkVWpU?oc=5",
           "lang": "en",
           "translated": true,
-          "original_title": "Section 301 Tariffs of 15 to 40 Percent Proposed on 14 Trading Partners"
+          "original_title": "US tariff proposals threaten further disruption to automotive supply chains"
         }
       ]
     },
@@ -4636,8 +4636,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 363.31,
-        "change_pct": -0.72,
+        "current_rate": 364.16,
+        "change_pct": -0.48,
         "history_labels": [
           "12월",
           "1월",
@@ -4664,32 +4664,32 @@
           375.08,
           367.83,
           364.42,
-          363.31
+          364.16
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축",
-          "source": "인공지능신문",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYbHFldjdMRzM3VWRMcnc2MWVvVFcyMGRCNXdqYWMweEJZQWtkc0lkcGFyNnRxSi03U1BKQ3cxR212ZGljT2pFcldReVB3VFRscTFSZkpPU3ZIZ0VlVmt0SmNGNHVMeG8?oc=5",
-          "summary": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축&nbsp;&nbsp;인공…",
+          "title": "한전원자력연료, UAE 원전에 6주기 추가 공급 따냈다",
+          "source": "전기신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDMHAydmpLT2VsN1E5S0xscHFSanhMLVBiV2ZmdzlIaUF2YWlHXzRkVGZ4Q29JTHlOc0Fqc0I3UmRkM3lzc3k4ZW9ENnI5OC00M2FuVHVjcFR4VnJyc3lFd1ZZMElxc0RSQzJFatIBcEFVX3lxTE9jdk5xZ3kwWWdIYjMtVjlSbW5GMjlRNDRpTFJfb3FIRFJCVlFGbjJDcjEteFZ1N2pPY2ExbUlPSmhhazBpamF1cjI0WjhfNWJ0aThkZjBWckRneXF2SFF1V1RDNEk1d0EtejlqVXc1MnU?oc=5",
+          "summary": "한전원자력연료, UAE 원전에 6주기 추가 공급 따냈다&nbsp;&nbsp;전기신문",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "CPTPP 지원사무소 일본 설치, 아랍에미리트 등과 신규 가입 협상 시작",
-          "source": "NHKニュース",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTHJlb1o0eEN6VWJiX1FybGhpbC1IMVU0NXF6RFYzbEJHZlRuTmJTbEJ2Vll4cXNoTFR4Mm9mblZ4TzM5Q1FDRjRIX3ZpRmNQRm5JZjNVcmxFSHFSNEc2ZEhZR0NCdTg?oc=5",
-          "summary": "CPTPP 지원사무소 일본 설치, 아랍에미리트 등과 신규 가입 협상 시작&nbsp;&nbsp;NHKニュース",
+          "title": "UAE 이어 이라크도 탈퇴 경고…흔들리는 OPEC+",
+          "source": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94eWRkWDY1YW8tdFhJNFlyRzNJdTBrZFBEMFNndjBfM3VtNG9VakVodERWdUp3TldkMzNkTWlrRkZ3THNuc1BLM3lTaVBQaVRINEpIcERaclUwUQ?oc=5",
+          "summary": "UAE 이어 이라크도 탈퇴 경고…흔들리는 OPEC+&nbsp;&nbsp;파이낸셜뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "K-팝 보러 왔다가 사물놀이에 반하다…문화로 우정 쌓아온 한국과 UAE",
-          "source": "K스피릿",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UbDdON0dld1UtVWxQZ0wtbjlEOXVBUDZnNkp3eDlaVEhLTEtoMUptVU1WU2VyWklFVXowMFFwc0M3UUNQLTJJclJqcjVSV3VPX0JIZ2JDSGlTLVBVbzhXNTBuYW1ucXd2UDRNTG5tb9IBc0FVX3lxTE9wT0Y1SWd2WHFEMGZQaWJBa1FZTXAtOWtDM0Q5VlBRLXFYWnEySEg3eDZzdWQ4X0JoWnR6TV9VRDNqdVZjVlVOMmFqeGtUbVQyY3diT3d3Yy1rX2djQ2hVdkx4TFdfSGZnajZ4ZTV0TFZVYU0?oc=5",
-          "summary": "K-팝 보러 왔다가 사물놀이에 반하다…문화로 우정 쌓아온 한국과 UAE&nbsp;&nbsp;K스피릿",
+          "title": "UAE 아부다비서 ‘코리아 페스티벌’…이틀간 1만4천명 한국문화 체험",
+          "source": "뉴스아이이에스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsX3gwQVUySmNwSW9EWUpPR1lOOE16dF9ZZXVubmJveERIamJNdnNib3dveDRvVUoxQ2JfUVdQbURLSmlrTkhrLXFXODlBMzN1dWEyNE45WEJOWkkzV1YtRXk0UjJoQVoxMktlc1pn0gFyQVVfeXFMT0ZOdk5mODNZTThRYzBfR3FIcXFBTEdUWXEteWVmOEtKcld1bkgyc3dUOXFvdlViR3B1TW9TY1hFUDV5WW83WGR3eGlmNlF6Ykt5eHl0TXVYMFNjbHA1N0JSYzVrdlJuaGRWQUhJWG9leUF3?oc=5",
+          "summary": "UAE 아부다비서 ‘코리아 페스티벌’…이틀간 1만4천명 한국문화 체험&nbsp;&nbsp;뉴스아이이에스",
           "lang": "ko",
           "translated": false
         }
@@ -4699,10 +4699,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
-          "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "title": "북미·유럽 자동차 애프터마켓 공략 나서",
+          "desc": "북미·유럽 자동차 애프터마켓 공략 나서&nbsp;&nbsp;조선일보",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XYWhSbzdoQ3kwRUlRNG0zU2syZzhNT3lKLWNKRW1KYVVVbmU0Vm9qZTFnNU1YNGRwVzB0RGZxN2Z1bVNBWGVQV0pKTkpmYk55R0ozZXJ4RjVkcDUtaUlBUXA0Rnk2Wm5DYVNadU9CMjlnZUxvRi1oTUZOaTgzV1k?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -4767,8 +4767,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 367.21,
-        "change_pct": -0.72,
+        "current_rate": 356.62,
+        "change_pct": -0.43,
         "history_labels": [
           "12월",
           "1월",
@@ -4795,32 +4795,32 @@
           375.97,
           370.83,
           367.83,
-          367.21
+          356.62
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYWTZsTjZGWlI1R1NIRU1lMmt2dW0zQW9XeGhZRU1QVGVxWEZGeVMyMDdfSmhDWTIzcjdxNXNyRWg3ekxCcmtSSi1RQ3UyRDltQllmRmd5VDVURTTSAWBBVV95cUxPWG1oaDgzVHRzQ0ZjVkNESWlFTGN1dnZDdXhOejcxbE1JRkhSQmQxMmJnSWJuQlNYTXRuWWgycFpfYWc1NkYxaUF4ci0ydDJaNy1fLUpINDlJWkcyV3RBT24?oc=5",
-          "summary": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"&nbsp;&nbsp;연합뉴스",
+          "title": "‘통한의 2초’ 남자 농구 대표팀 사우디에 역전패",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MURtWXRjQVJfQkM4LWE1bDZzbjhESzB3dDFoQTZKZUlNYnRtSThGS2taR3lEUW1sMWZwNTc4LUMxV3ZPMHhTN3NaMUQtYU9ONWo4R1dhaXJQNVE?oc=5",
+          "summary": "‘통한의 2초’ 남자 농구 대표팀 사우디에 역전패&nbsp;&nbsp;KBS 뉴스",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "사우디 연합군 “사우디 남부 향하던 탄도미사일 요격”",
-          "source": "채널A",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqWE5Zc0JXSGNnMkxocUMwUVo4bVBRS2JKbWYwb2pUcGtnbUFkMXhkd1UzaGZoNTFhdkxvb0RzRlVqX280TEhTZGxza0s0YjRwVEFTZFpRTmZ2RXhjOGNsbzRmTdIBY0FVX3lxTFBqWE5Zc0JXSGNnMkxocUMwUVo4bVBRS2JKbWYwb2pUcGtnbUFkMXhkd1UzaGZoNTFhdkxvb0RzRlVqX280TEhTZGxza0s0YjRwVEFTZFpRTmZ2RXhjOGNsbzRmTQ?oc=5",
-          "summary": "사우디 연합군 “사우디 남부 향하던 탄도미사일 요격”&nbsp;&nbsp;채널A",
+          "title": "후티 반군 \"사우디 제2 도시 제다 등 5곳 정밀 타격\" |",
+          "source": "여성신문",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzQTZmaWh4Y0tXa1l4bmpTV2xYcmJzdklyY2ZVZWNPRjR2M3U1U1ZFQUt3U0RjNElaaE1uWVhrZWdyX3U1cUZlRUFESHNEaUlKdXhRSUU5RVMzRk1SdkRfZmxtOHEzMGJYN2JUbFhNYVlsNlE?oc=5",
+          "summary": "후티 반군 \"사우디 제2 도시 제다 등 5곳 정밀 타격\" |&nbsp;&nbsp;여성신문",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80aXpZUkd6RndXQjJTeHdzcVhjM2xEaTNKenNiY1prc01BaXRVbnFqc3dKNVRsTGpGaFhVQmotdHFzU2tHbEUzXzlKd1ByTl9TN1JfS1RBTnRvX3ZFWTVlbHM0UlB5SEg4Y2pUY2ZJYU5lUktM0gF0QVVfeXFMTzRpellSR3pGd1dCMlN4d3NxWGMzbERpM0p6c2JjWmtzTUFpdFVucWpzd0o1VGxMakZoWFVCai10cXNTa0dsRTNfOUp3UHJOX1M3Ul9LVEFOdG9fdkVZNWVsczRSUHlISDhjalRjZklhTmVSS0w?oc=5",
-          "summary": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"&nbsp;&nbsp;MBC 뉴스",
+          "title": "사우디-예멘 후티 반군, 주요 항구 겨냥 공방",
+          "source": "VOA 한국어 홈페이지",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XeXNRQXJIdVVOUGF5cjA0ZERmT2g3empfQWt2QWNmcHc4ZmZFWGZhMkk0NGR3NEFmV1BzUGJWeTliV3k5RGpvMlY5clNqZGtqajh30gFTQVVfeXFMTVd5c1FBckh1VU5QYXlyMDRkRGZPaDd6al9Ba3ZBY2ZwdzhmZkVYZmEySTQ0ZHc0QWZXUHNQYlZ5OWJXeTlEam8yVjlyU2pka2pqOHc?oc=5",
+          "summary": "사우디-예멘 후티 반군, 주요 항구 겨냥 공방&nbsp;&nbsp;VOA 한국어 홈페이지",
           "lang": "ko",
           "translated": false
         }
@@ -4830,10 +4830,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
+          "title": "2035년 타이어 비드 시장 전망: 교체 수요가 이끄는 성장",
+          "desc": "2035년 타이어 비드 시장 전망: 교체 수요가 이끄는 성장 - 뉴스 및 통계&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLTFSUWhqUGhDSGdqUmwwT1BTRHVIUXAydlpWbU5OYk5mN1F3RVRnLWZ1aFdDRDk2dmtsQWtDa1NLaHREOFlZaDNzbjFjRVJlV2FuVDdaSmtlYUItNXFOVUV1aE9FRFZ1U1lxOTM2aVlHVVh6VHByUUgwYmlZcHVadkQ0bGFMTEYxQWpLWmdFVWJRVFNkcS1ydXdUNHpmZlE5SHhLX1NSNnlCRmFCVWZFdm5TVnc4QlFXRFV1bGNBOWlTZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -4898,8 +4898,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 24.35,
-        "change_pct": -0.72,
+        "current_rate": 24.51,
+        "change_pct": -0.44,
         "history_labels": [
           "12월",
           "1월",
@@ -4926,7 +4926,7 @@
           27.66,
           25.95,
           23.9,
-          24.35
+          24.51
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
@@ -4940,18 +4940,18 @@
           "translated": false
         },
         {
-          "title": "[이집트 미라전] 죽음 너머 길 열다…고대 이집트인 '사자의 서'",
-          "source": "연합뉴스 한민족센터",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhTVhfR29pZXNGc1oyc3p3SmZEb204VkQ4NVQzbjI1Rlp4a1VPTDJQY2V6YlExdGxXai1OMG0xcmdBWlM4TlZ6SWxJMS14bVBWRHlwY3pWZ0NvZGlGZDIyVEppbTd2UVg0M3RIVkpscExaSlIw?oc=5",
-          "summary": "[이집트 미라전] 죽음 너머 길 열다…고대 이집트인 '사자의 서'&nbsp;&nbsp;연합뉴스 한민족센터",
+          "title": "KAI FA-50 이집트 대당 370억 원 추산, 폴란드와 단가 다른 까닭",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFExYXBadFRkS2I3MXU0V2NUakFWOUtTNXNONFI4NVd5UUVWS3kxbGdXYmVlR1FxcGZQSzYwcVo0NTFFalBSdXlTWHBvc29xVE5FNWV4TUpQdUcyU1hVZkUycUVuNERPUkNveWE1UmROYTlUN09SSzV1ekYzck96NXJpSFNISjdM?oc=5",
+          "summary": "KAI FA-50 이집트 대당 370억 원 추산, 폴란드와 단가 다른 까닭&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "[포토뉴스]이집트 유조트럭 화재…최소 30명 사망",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aQ3hwT1VmUXF0YzlLVTBBWWY3UzVrZWJ1ZC1teGhiSHNscUlhVnBRN0NWWVdBMHNhVGR1TkFrd0VHTUwzVDFtbjRteF9DVHhmQUFPcVI2Vy1nUdIBX0FVX3lxTE96WUdCS0hJQldOT29TRUUzX1B1T0lVWXZ1ZkVLWXl0dEFneUVZX3pCUG9KNWNXUUlWdnpaSnBmWS01RmFYMUJOU0lNWm1sRGM3emtrQ2xKdzZQNWRjWm53?oc=5",
-          "summary": "[포토뉴스]이집트 유조트럭 화재…최소 30명 사망&nbsp;&nbsp;경향신문",
+          "title": "이집트 총리, 2100억 한국 섬유공장 점검…중동 수출 '순항'",
+          "source": "한국신용신문",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PNXBJTzJ5a2t2MXRqODNTX2laOERsV2dzRFRnWk1sOTVsQ0duUGxPcUFqMkRxelFSVEtacE8zWW9xWVFTdHN6ejNPaUpCQ3Fkc0Z4b2ZUa0VvSXROdGV3T216VUZramxFMWow?oc=5",
+          "summary": "이집트 총리, 2100억 한국 섬유공장 점검…중동 수출 '순항'&nbsp;&nbsp;한국신용신문",
           "lang": "ko",
           "translated": false
         }
@@ -4961,10 +4961,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
@@ -5029,8 +5029,8 @@
       "exchange_rate": {
         "is_base": false,
         "unit_base": 1,
-        "current_rate": 3.02,
-        "change_pct": -0.72,
+        "current_rate": 2.91,
+        "change_pct": -4.4,
         "history_labels": [
           "12월",
           "1월",
@@ -5057,32 +5057,32 @@
           3.05,
           3.19,
           3.06,
-          3.02
+          2.9
         ],
         "source": "Yahoo Finance (USD 교차 환산)"
       },
       "headlines": [
         {
-          "title": "바이올리니스트 임지영, 카자흐스탄 관객에 감동 선사",
-          "source": "재외동포신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sMjRNVW5ETXd1VTdJOENlMURfOVN6LVRrSUpkLURSQVBLVGNRV2MtdDA5VkkwRWNYempvYXJWZTgxT2dCX1k0WGZFVS1TNER5SXZGNUhCMVlpVC13OWo2czdOa3FCV1lYT05yeA?oc=5",
-          "summary": "바이올리니스트 임지영, 카자흐스탄 관객에 감동 선사&nbsp;&nbsp;재외동포신문",
+          "title": "춘천시-카자흐스탄 태권도연맹, 스포츠 교류 협약",
+          "source": "G1방송",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YblV5QnN3MUJpYXB2OFZVYVJWWEpRNERrVXBVZ0JZcExudktORml3RHdrREd1bXlLQWJMUm9KYnFsdVEyVmt6QUpNZXFyZHlUcHEzUXFpc2RIZGFXcElJYTZFeTk?oc=5",
+          "summary": "춘천시-카자흐스탄 태권도연맹, 스포츠 교류 협약&nbsp;&nbsp;G1방송",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "카자흐스탄 신권에 유목민 사카 장식 미술과 황금인간 관모 유물·차른 협곡·부라바이 호수 반영",
-          "source": "디스커버리뉴스(DISCOVERYNEWS)",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zMTI4eVVwWWZQQkZ2X2ltZGJxWHUyNDlLaG05VjYtLTNlN3pHTFNNbUNpNnFLZkhEZzZfT2NFSFpPWmVWZXF5TFJ0Qmdya3U5UWFaUENyREFQVmxyOFE2ZC05NFh0b1pVOU1EUWxWckV4QQ?oc=5",
-          "summary": "카자흐스탄 신권에 유목민 사카 장식 미술과 황금인간 관모 유물·차른 협곡·부라바이 호수 반영&nbsp;&nbsp;디스커버리뉴스…",
+          "title": "OPEC+ 내년 1분기 원유 생산 동결 가닥…이라크·카자흐스탄 할당량 갈등",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUTFqdGFJSklMdUVNa19xQjY0S3dlSy1ZOHZXZENfMkNwLU9mckFVNkp4QW1ibWxETXBsVU1QQ3c3bDROaVZqckVWc3l0NjNEaERwcjdzYVVOY21kOFJfSHZaOTFwZHJaMV84N2pHeEVOdjNRU1ZYeEtoMlFZR0VHVi1GVDFySndQ?oc=5",
+          "summary": "OPEC+ 내년 1분기 원유 생산 동결 가닥…이라크·카자흐스탄 할당량 갈등&nbsp;&nbsp;글로벌이코노믹",
           "lang": "ko",
           "translated": false
         },
         {
-          "title": "춘천레저·태권도조직위, 카자흐스탄 태권도연맹과 업무협약",
-          "source": "서프라이즈뉴스",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zYmlFZzBHbFI4SUNKU3lDclRFUzBubDhVNWg4U3dkZDFoZFJRMDRvT2lNNWNWa0xoNVgzYzZ1ekR2SmJhYW1wN2pqQ2czeGs5OUREamZjUHllWC1OTWFIVV9DUU9WYUpFczQ4SDJZbw?oc=5",
-          "summary": "춘천레저·태권도조직위, 카자흐스탄 태권도연맹과 업무협약&nbsp;&nbsp;서프라이즈뉴스",
+          "title": "춘천시, 카자흐스탄 태권도 연맹과 교류 확대",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Yay1GSkdCT19pR0FzQUEyeGdMN0ExM3FDaC1aNWlDMlVRSk1YMXBUaGxQUnp3ZnNwRHVSWnZmZW94aEtIY0JyNFJXWXQyREZyc0dKOXM3RWFubjg?oc=5",
+          "summary": "춘천시, 카자흐스탄 태권도 연맹과 교류 확대&nbsp;&nbsp;KBS 뉴스",
           "lang": "ko",
           "translated": false
         }
@@ -5092,10 +5092,10 @@
           "category": "AUTO MARKET",
           "tag": "완성차·타이어 시장",
           "tag_class": "bg-rose-100 text-rose-700",
-          "title": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장…",
-          "desc": "2035년 플라스틱 산화방지제 시장 전망: 폴리올레핀 포장재·자동차 경량화가 성장 견인 - 뉴스 및 통계&nbsp;&nbsp;…",
+          "title": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인",
+          "desc": "2035년 기능성 실란 시장 전망: 전기차 배터리·복합소재 수요가 성장 견인&nbsp;&nbsp;IndexBox",
           "source": "IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObktVb0E3cFlwOERheGU1TVFDR2tKY1ItN0IyaWVDUGJ5QnN5YUtJeTZXQ2JqYUItNVhFOERnV0t3b3BCRk9KX2QzdW5aaTNEalU1WW9SUU1kWGU0LW04bXJtdUd6TFBCdjN3S09LRzhlWFFtd3VTbm04YXpUVnd0ZnJDTlB2b1hLenJiTF9NR3kyX0JxdnB0Vm1KOUt0NXY1UUNoVlIwbm0zNmkzOFBaanctV1FrMW1rX0VfWEM4R2tkWWRtTWo0cmhIMmZwcUh1d0N1SDFQWjVKMVlZbFR3ekJwbTV3RFk?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHFaWnRfM0Y4YjJrRW5oZy1JbjVaZUp0cWdkT0NPUVVCZHYzUzRoOXN2SElJUER3N2tsM2k5UXU1cDR3ZjJET3hEVWlIU3d3MFpvZ21Na3A1ckJGd1I1QWxzTEhGMTJSb3BBZHRhZDRNNkVvTmxTd3h2dlQ2Q2NwOW1KRS1TN0l0TVhweF80aXhoS2dNdmtmM2hCdUhLMktrcmlhSUJXa1pSSEFuQy05eTBVMldWTmZoUmNEWkZVMU4tZw?oc=5",
           "lang": "ko",
           "translated": false,
           "original_title": ""
